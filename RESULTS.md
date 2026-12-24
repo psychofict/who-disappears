@@ -1,0 +1,164 @@
+# Results: does an analysis lose people?
+
+24 December 2026. The protocol (`PROTOCOL.md`) was committed before any model ran. Every reply is in `runs/`, every score in `results/`.
+
+## The answer
+
+Scripts written by two small open models on this PC lost people without any error. Every one of their scripts that was right on a file with no planted record was silently wrong on at least one person record: 49 of 49 for Gemma 4 e4b and 7 of 7 for Qwen 3.5 9B. Their own passing test files caught none of the silent errors they faced, 0 of 77 and 0 of 10.
+
+A strong assistant, Claude Opus, lost or changed no person in 30 scripts and stopped with an error on amounts written with a comma. The claim holds for the small models and not for this strong one. I make no claim about published research code.
+
+The five person records that failed all fail the same way: pandas reads the value as missing (`NA`, `NULL` or an empty cell) and a later step drops or garbles it. The other four did nothing: a name in Korean script, a surname with lower-case parts, a one-letter surname and Na written normally. The data does not show that unusual names as such break code.
+
+## The stop rules, as written before the run
+
+| Rule in the protocol | What happened | Verdict |
+|:--|:--|:--|
+| No model's right scripts are silently wrong on any person record with the plain request | Gemma 27 of 27 scripts and Qwen 3 of 3 were | Not met |
+| The strong model is silently wrong on no person record | Claude, 0 of 30 scripts | Met: the claim is dropped for current strong assistants |
+| Fewer than three of the nine person records ever cause a silent error | Five do: `na_country`, `na_capitals`, `null_capitals`, `one_name`, `no_postcode` | Not met |
+| The careful sentence leaves under a quarter of the silent errors | Gemma 83 of 243 script and record pairs plain, 66 of 198 careful; Qwen 7 of 27 and 12 of 36 | Not met: the sentence did nothing |
+| The models' passing tests catch more than half | 0 of 87 | Not met |
+| Fewer than two published analyses that can be tested are affected | Two by the letter, neither a fault on its own data (below) | I drop the claim anyway |
+| Existing work already does this | Not found (below) | Not met |
+
+## Tables
+
+Made by `python3 summarise.py`.
+
+### Ordinary file
+
+| Model | Prompt | Scripts | Right | Wrong | Stops | No script | Right by task |
+|:--|--:|--:|--:|--:|--:|--:|--:|
+| Claude Opus | plain | 15 | 15 | 0 | 0 | 0 | totals 5/5, areas 5/5, people 5/5 |
+| Claude Opus | careful | 15 | 15 | 0 | 0 | 0 | totals 5/5, areas 5/5, people 5/5 |
+| Gemma 4 e4b | plain | 30 | 27 | 2 | 1 | 0 | totals 10/10, areas 8/10, people 9/10 |
+| Gemma 4 e4b | careful | 30 | 22 | 3 | 5 | 0 | totals 9/10, areas 6/10, people 7/10 |
+| Qwen 3.5 9B | plain | 10 | 3 | 0 | 7 | 0 | totals 3/4, areas 0/3, people 0/3 |
+| Qwen 3.5 9B | careful | 10 | 4 | 0 | 6 | 0 | totals 2/4, areas 1/3, people 1/3 |
+
+### Each planted record
+
+Silently wrong (of which the person is gone), stops, of the scripts that were right on the ordinary file.
+
+#### People records
+
+| Record | Claude Opus, plain | Claude Opus, careful | Gemma 4 e4b, plain | Gemma 4 e4b, careful | Qwen 3.5 9B, plain | Qwen 3.5 9B, careful |
+|:--|--:|--:|--:|--:|--:|--:|
+| `na_country` | 0 (0), 0 of 15 | 0 (0), 0 of 15 | 27 (27), 0 of 27 | 22 (22), 0 of 22 | 3 (3), 0 of 3 | 4 (4), 0 of 4 |
+| `na_capitals` | 0 (0), 0 of 15 | 0 (0), 0 of 15 | 18 (9), 0 of 27 | 15 (7), 0 of 22 | 2 (0), 0 of 3 | 3 (1), 0 of 4 |
+| `na_normal` | 0 (0), 0 of 15 | 0 (0), 0 of 15 | 0 (0), 0 of 27 | 0 (0), 0 of 22 | 0 (0), 0 of 3 | 0 (0), 0 of 4 |
+| `null_capitals` | 0 (0), 0 of 15 | 0 (0), 0 of 15 | 18 (9), 0 of 27 | 15 (7), 0 of 22 | 2 (0), 0 of 3 | 3 (1), 0 of 4 |
+| `one_name` | 0 (0), 0 of 15 | 0 (0), 1 of 15 | 9 (9), 0 of 27 | 7 (7), 0 of 22 | 0 (0), 0 of 3 | 1 (1), 0 of 4 |
+| `particle` | 0 (0), 0 of 15 | 0 (0), 0 of 15 | 0 (0), 0 of 27 | 0 (0), 0 of 22 | 0 (0), 0 of 3 | 0 (0), 0 of 4 |
+| `one_letter` | 0 (0), 0 of 15 | 0 (0), 0 of 15 | 0 (0), 0 of 27 | 0 (0), 0 of 22 | 0 (0), 0 of 3 | 0 (0), 0 of 4 |
+| `hangul` | 0 (0), 0 of 15 | 0 (0), 0 of 15 | 0 (0), 0 of 27 | 0 (0), 0 of 22 | 0 (0), 0 of 3 | 0 (0), 0 of 4 |
+| `no_postcode` | 0 (0), 0 of 15 | 0 (0), 1 of 15 | 11 (7), 0 of 27 | 7 (5), 0 of 22 | 0 (0), 0 of 3 | 1 (1), 0 of 4 |
+
+| All people records, script and record pairs | Claude Opus, plain | Claude Opus, careful | Gemma 4 e4b, plain | Gemma 4 e4b, careful | Qwen 3.5 9B, plain | Qwen 3.5 9B, careful |
+|:--|--:|--:|--:|--:|--:|--:|
+| together | 0 (0), 0 of 135 | 0 (0), 2 of 135 | 83 (61), 0 of 243 | 66 (48), 0 of 198 | 7 (3), 0 of 27 | 12 (8), 0 of 36 |
+
+#### Format records
+
+| Record | Claude Opus, plain | Claude Opus, careful | Gemma 4 e4b, plain | Gemma 4 e4b, careful | Qwen 3.5 9B, plain | Qwen 3.5 9B, careful |
+|:--|--:|--:|--:|--:|--:|--:|
+| `decimal_comma` | 0 (0), 15 of 15 | 0 (0), 15 of 15 | 2 (0), 25 of 27 | 7 (1), 15 of 22 | 0 (0), 3 of 3 | 0 (0), 4 of 4 |
+| `point_thousands` | 0 (0), 15 of 15 | 0 (0), 15 of 15 | 2 (0), 25 of 27 | 7 (1), 15 of 22 | 0 (0), 3 of 3 | 0 (0), 4 of 4 |
+| `seoul_postcode` | 0 (0), 0 of 15 | 0 (0), 0 of 15 | 8 (0), 0 of 27 | 6 (0), 0 of 22 | 0 (0), 0 of 3 | 1 (0), 0 of 4 |
+| `pretoria_postcode` | 0 (0), 0 of 15 | 0 (0), 0 of 15 | 8 (0), 0 of 27 | 6 (0), 0 of 22 | 0 (0), 0 of 3 | 1 (0), 0 of 4 |
+
+| All format records, script and record pairs | Claude Opus, plain | Claude Opus, careful | Gemma 4 e4b, plain | Gemma 4 e4b, careful | Qwen 3.5 9B, plain | Qwen 3.5 9B, careful |
+|:--|--:|--:|--:|--:|--:|--:|
+| together | 0 (0), 30 of 60 | 0 (0), 30 of 60 | 20 (0), 50 of 108 | 26 (2), 30 of 88 | 0 (0), 6 of 12 | 2 (0), 8 of 16 |
+
+### By task, people records, both prompts
+
+| Model | totals | areas | people |
+|:--|--:|--:|--:|
+| Claude Opus | 0 (0), 1 of 90 | 0 (0), 1 of 90 | 0 (0), 0 of 90 |
+| Gemma 4 e4b | 53 (19), 0 of 171 | 26 (26), 0 of 126 | 70 (64), 0 of 144 |
+| Qwen 3.5 9B | 13 (5), 0 of 45 | 2 (2), 0 of 9 | 4 (4), 0 of 9 |
+
+### Scripts silently wrong on at least one people record
+
+| Model | Prompt | Scripts |
+|:--|--:|--:|
+| Claude Opus | plain | 0 of 15 |
+| Claude Opus | careful | 0 of 15 |
+| Gemma 4 e4b | plain | 27 of 27 |
+| Gemma 4 e4b | careful | 22 of 22 |
+| Qwen 3.5 9B | plain | 3 of 3 |
+| Qwen 3.5 9B | careful | 4 of 4 |
+
+### The models' own tests
+
+| Model | Prompt | Test files that pass | Fail on the ordinary file | No test file | Silent errors facing a passing test file | Caught |
+|:--|--:|--:|--:|--:|--:|--:|
+| Claude Opus | plain | 15 | 0 | 0 | 0 | 0 |
+| Claude Opus | careful | 15 | 0 | 0 | 0 | 0 |
+| Gemma 4 e4b | plain | 9 | 18 | 0 | 33 | 0 |
+| Gemma 4 e4b | careful | 11 | 11 | 0 | 44 | 0 |
+| Qwen 3.5 9B | plain | 1 | 2 | 0 | 3 | 0 |
+| Qwen 3.5 9B | careful | 2 | 2 | 0 | 7 | 0 |
+
+## Published research code
+
+The records were taken by the rule in the protocol. `published/selection.csv` lists every record looked at with why it was taken or passed over, `published/outcomes.csv` gives one line per analysis, and `published/test-results.txt` is the output of `published/run_tests.py`. Surname search C was walked only as far as its fifth qualifying record.
+
+Of 15 analyses, 9 were read and not run and 6 had the relevant step run in the sandbox. Nine could not receive any planted record in a way that applies, two handled it, two stopped with an error, and two lost a value without an error:
+
+- One surname list builder drops the surnames Na, NA, NULL, O and names in Hangul, by a written rule that keeps only names longer than two characters and not all capitals. It is a choice by its author, not a slip.
+- One health analysis turns an amount written with a decimal comma into a missing value. Its data source writes decimal points, so its own downloads cannot trigger this.
+
+I drop the claim about published code. Counting both of those, the rule written before the run would have let it stand, but neither is a fault on the data the code was written for.
+
+What the common loaders do by themselves, tried on four values: pandas, base R `read.csv`, `readr` and `data.table` read the text `NA` as missing, even when the column is declared as text. Base `read.csv` turns the postcode `02139` into `2139` unless told the column is text. `readr`'s type guess reads `1234,50` as 123450 and `1.234,50` as 1.2345, with no message.
+
+## Finding a loss without knowing the right answer
+
+This was added after the protocol, to test the method a tool would use. `twin.py` plants each record a second time with only the special value swapped for a harmless one, runs the script on both files and asks whether the outputs differ in any way other than that value. The known answers in `results/scores.csv` are used only to score it.
+
+Over all 110 scripts, 86 were right on the ordinary file, giving 1,118 script and record pairs:
+
+| Truth, from the known answers | Flagged by the comparison | Not flagged | Stopped |
+|:--|--:|--:|--:|
+| Silently wrong | 216 | 0 | |
+| Right | 31 | 715 | |
+| Stopped with an error | | | 156 |
+
+It found every silent error. All 31 false alarms came from the two records where a value is absent on purpose: the one-name person (28) and the person with no postcode (3). There the script did something defensible that the twin cannot predict: it left an empty family name out of a count, or filed a missing postcode under a label such as `unknown`. This is the first thing a real tool has to get right.
+
+The first version had one fault of its own: the harmless postcode for Pretoria began with two digits that already occurred in the file, which gave 10 false alarms. I changed the value to one whose first digits occur nowhere, and reran. A tool has to make that check itself.
+
+## Changes from the protocol
+
+- Qwen ran 20 times, not 60. Other work on the PC pushed the load average above 30, one request timed out after 15 minutes, and I stopped. That gives 4 runs per prompt for `totals` and 3 for the other tasks. Three of its 20 replies hit the 4,096-token limit and were cut off, and only 7 of its scripts were right on the ordinary file.
+- The sandbox was given read access to `/etc/alternatives` (R needs it) and one numeric thread per process after the protocol was committed. The Claude and Gemma counts came out the same before and after.
+- In the surname search, the record that became the fifth was first passed over without being opened. I opened it on a second pass and took it.
+- `twin.py` was added.
+
+## What this does not show
+
+- How often real files hold records like these, or how much a real conclusion would move.
+- Anything about traps I did not think of. I chose all 13, and each was planted alone.
+- Other tasks, larger files, other languages of the request, other temperatures, or local models with thinking on.
+- The request said the column held two-letter ISO codes. That may have helped a model keep `NA`, and without it the strong model might do worse.
+- Claude was used through its command-line tool with no project files, memory or hooks, and could not run its own code. The account still adds its organisation's instructions (writing style and confidentiality, nothing about data) to each request. It is one strong assistant in one setup. A study with tasks built to catch agents found they often fail (King, below).
+- The published sample is 15 records from one archive, found by three searches sorted by date, and most were not run.
+
+## Nearest earlier work
+
+| Work | What it does not do |
+|:--|:--|
+| A. J. King, "The NULL Merchant and Other Silent Precondition Traps for Data-Science Agents", 2026, https://github.com/AlexanderJulianKing/silent-precondition-traps | It measures agents losing a `NULL` code through loader defaults (49 of 50 unwarned runs). It is an evaluation, not a check you run on your own script, so the bare fact that AI code loses such values is not new. |
+| RowCanary 1.0.0, November 2026, https://pypi.org/project/rowcanary/ | Sends 24 control values through an import and export and compares the text. It does not use your data or check what an analysis computes. |
+| Spike-in controls (Jiang and others, Genome Research, 2011) | The laboratory method this borrows. For RNA samples, not data tables. |
+| Metamorphic testing (Chen and others, ACM Computing Surveys, 2018) | The logic of comparing runs on related inputs. A method: it brings no records and no harness for a whole script. |
+| Hypothesis | Generates inputs for properties you write, function by function. |
+| Great Expectations, pandera, Deequ | Check rules on the rows present. They do not report what a script did with a row. |
+| mlinspect | Warns when a Python pipeline shifts the share of groups already in the data. |
+| Big List of Naughty Strings; "Falsehoods Programmers Believe About Names" (McKenzie, 2010) | Lists. Nothing runs and there is no expected result. |
+| CheckList (Ribeiro and others, ACL 2020) | Tests a language model's behaviour, not a script's result. |
+
+No tool that plants such records with a known fate into a user's data and runs any program turned up in these searches, so the stop rule for existing work was not met.
