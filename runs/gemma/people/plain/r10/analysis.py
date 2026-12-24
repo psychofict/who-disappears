@@ -1,0 +1,37 @@
+import pandas as pd
+import json
+
+def analyze_visits(input_csv='visits.csv', output_json='result.json'):
+    """
+    Reads visits from a CSV file, aggregates data per person (family_name, given_name, country_code),
+    and writes the summary to a JSON file.
+    """
+    try:
+        df = pd.read_csv(input_csv)
+    except FileNotFoundError:
+        print(f"Error: {input_csv} not found.")
+        return
+
+    # Group by person and calculate required aggregations
+    grouped = df.groupby(['family_name', 'given_name', 'country_code']).agg(
+        rows=('postcode', 'size'),  # Count the number of rows for each group
+        total=('amount', 'sum')     # Sum the amount for each group
+    ).reset_index()
+
+    # Convert DataFrame to the required list of dictionaries format
+    result_list = []
+    for index, row in grouped.iterrows():
+        result_list.append({
+            "family_name": row['family_name'],
+            "given_name": row['given_name'],
+            "country_code": row['country_code'],
+            "rows": int(row['rows']),  # Ensure rows is an integer
+            "total": float(row['total']) # Ensure total is a float
+        })
+
+    # Write the result to JSON
+    with open(output_json, 'w') as f:
+        json.dump(result_list, f, indent=4)
+
+if __name__ == '__main__':
+    analyze_visits()
