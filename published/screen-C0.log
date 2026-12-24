@@ -1,0 +1,25 @@
+C00 passed over: no files
+C01 20 code files, 0 name lines | 
+C02 passed over: no files
+C03 51 code files, 0 name lines | 
+C04 passed over: over 50 MB
+C05 4 code files, 0 name lines | 
+C06 4 code files, 0 name lines | 
+C07 3 code files, 0 name lines | 
+C08 54 code files, 2 name lines | test_suss_pipeline.py: z_auth = bib["verified_references"]["zhang2005"]["authors"] || test_suss_pipeline.py: assert "zhao" in str(refs["fgra_gse213960"]["authors"][0]).lower()
+C09 0 code files, 0 name lines | 
+C10 83 code files, 0 name lines | 
+C11 251 code files, 15 name lines | vsvio_e5_train.py: # "clean": train without 08 (E5); "authors": the authors' default training set with 08 (control for the releas || vsvio_e5_train.py: SPLIT = os.environ.get("E5_SPLIT", "authors") || vsvio_e5_train.py: assert SPLIT in ("clean", "authors"), SPLIT
+C12 0 code files, 0 name lines | 
+C13 7 code files, 15 name lines | paper_metadata.py: FIELDS = {'authors':'Authors', 'year':'Year', 'title':'Article title', || paper_metadata.py: DEFAULT_FORMAT = {'fields':['authors','year','journal'], 'separator':' ', 'authors':'short'} || paper_metadata.py: sep = value.get('separator'); style = value.get('authors')
+C14 passed over: no files
+C15 0 code files, 0 name lines | 
+C16 4 code files, 13 name lines | app.R: normal_cols <- c("Authors", "Year") || PreppingTableForShiny.R: unite("ID", c("Authors", "Year", "Title"), remove = FALSE) %>% || PreppingTableForShiny.R: unite("ID", c("Authors", "Year", "Title"), remove = TRUE) %>%
+C17 0 code files, 0 name lines | 
+C18 7 code files, 11 name lines | build-name-lists.py: w_sur = nl.read_wikidata_tsv(wikidata_dir / "family-names.tsv", "surname") || name_lists.py: last = _child_text(person, "LastName") || name_lists.py: first_name=_child_text(person, "FirstName"),
+C19 21 code files, 3 name lines | personal_info.py: DOC_METADATA_KEYWORDS = ["author", "copyright", "maintainer", "contributor", || personal_info.py: METADATA_FILENAMES = {".mailmap", "AUTHORS", "AUTHORS.rst", "AUTHORS.txt", || test_personal_info.py: @pytest.mark.parametrize("name", [".mailmap", "AUTHORS", "CONTRIBUTORS.txt", "CITATION.cff"])
+C20 142 code files, 30 name lines | app.py: "authors": authors, || app.py: {"headerName": "Authors", "field": "authors", "editable": True, "resizable": True}, || app.py: "source": "", "authors": "", "title": "", "year": "",
+C21 passed over: no files
+C22 3 code files, 5 name lines | publications.py: df['exclude'] = df['authors'].map( || query_arxiv.py: obj['authors'] = authors || query_inspire.py: authors = [a['full_name'].lower() for a in metadata.get('authors', [])]
+C23 0 code files, 0 name lines | 
+C24 passed over: no files

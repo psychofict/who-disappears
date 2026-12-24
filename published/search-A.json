@@ -1,0 +1,535 @@
+{
+ "query": "title:(country OR countries) AND resource_type.type:software",
+ "total": 266,
+ "hits": [
+  {
+   "id": 25068454,
+   "date": "2026-12-10",
+   "licence": "mit-license",
+   "title": "R code for: Who starts treatment for depressive symptoms in later life? A two-year longitudinal study of untreated older adults in 27 countries",
+   "files": []
+  },
+  {
+   "id": 25545269,
+   "date": "2026-12-22",
+   "licence": "cc-by-4.0",
+   "title": "Working poverty and refugees in five Middle Eastern host countries (1991–2021) — MATLAB replication and AR(1) sensitivity analysis",
+   "files": [
+    {
+     "key": "emelchor/working-poverty-refugees-v1.0.0.zip",
+     "size": 19993,
+     "url": "https://zenodo.org/api/records/25545269/files/emelchor/working-poverty-refugees-v1.0.0.zip/content"
+    }
+   ]
+  },
+  {
+   "id": 25534099,
+   "date": "2026-12-22",
+   "licence": "cc-by-4.0",
+   "title": "Eurozone productivity and spatial spillovers in 22 European countries (2005–2018) — MATLAB replication package",
+   "files": [
+    {
+     "key": "emelchor/eurozone-productivity-spatial-models-v1.1.0.zip",
+     "size": 1031896,
+     "url": "https://zenodo.org/api/records/25534099/files/emelchor/eurozone-productivity-spatial-models-v1.1.0.zip/content"
+    }
+   ]
+  },
+  {
+   "id": 25077067,
+   "date": "2026-12-11",
+   "licence": "cc-by-4.0",
+   "title": "Analysis code: adolescent overweight and co-occurring health behaviours in nine Pacific Island countries and territories",
+   "files": [
+    {
+     "key": "gshs_pacific_pipeline_12.20.26.R",
+     "size": 301850,
+     "url": "https://zenodo.org/api/records/25077067/files/gshs_pacific_pipeline_12.20.26.R/content"
+    },
+    {
+     "key": "supp_source_items_per_country.csv",
+     "size": 2542,
+     "url": "https://zenodo.org/api/records/25077067/files/supp_source_items_per_country.csv/content"
+    },
+    {
+     "key": "qc_who_vs_std_agreement.csv",
+     "size": 16883,
+     "url": "https://zenodo.org/api/records/25077067/files/qc_who_vs_std_agreement.csv/content"
+    },
+    {
+     "key": "supp_variable_crosswalk.csv",
+     "size": 14545,
+     "url": "https://zenodo.org/api/records/25077067/files/supp_variable_crosswalk.csv/content"
+    },
+    {
+     "key": "supp_harmonisation_table.csv",
+     "size": 10152,
+     "url": "https://zenodo.org/api/records/25077067/files/supp_harmonisation_table.csv/content"
+    },
+    {
+     "key": "supp_source_items_per_construct.csv",
+     "size": 921,
+     "url": "https://zenodo.org/api/records/25077067/files/supp_source_items_per_construct.csv/content"
+    }
+   ]
+  },
+  {
+   "id": 25462898,
+   "date": "2026-12-20",
+   "licence": "polyform-noncommercial-1.0.0",
+   "title": "Decentralised development and evaluation of machine learning models for estimating cardiovascular risk in 23 million individuals using nationwide health registers from four European countries: code and models",
+   "files": [
+    {
+     "key": "adrigabzu/decentralized-ml-cvd-risk-ehds-v1.0.0.zip",
+     "size": 5000232,
+     "url": "https://zenodo.org/api/records/25462898/files/adrigabzu/decentralized-ml-cvd-risk-ehds-v1.0.0.zip/content"
+    }
+   ]
+  },
+  {
+   "id": 25460577,
+   "date": "2026-12-20",
+   "licence": "mit-license",
+   "title": "Biodiversity Explorer: an interactive map of GBIF occurrences across the megadiverse countries",
+   "files": [
+    {
+     "key": "pablobernabeu/biodiversity-explorer-v1.0.0.zip",
+     "size": 3036350,
+     "url": "https://zenodo.org/api/records/25460577/files/pablobernabeu/biodiversity-explorer-v1.0.0.zip/content"
+    }
+   ]
+  },
+  {
+   "id": 25427849,
+   "date": "2026-12-19",
+   "licence": "mit-license",
+   "title": "AthenaP21/Chronotome: Chronotome 2.0.2: Duplicate review, institution matching and country publication lists",
+   "files": [
+    {
+     "key": "AthenaP21/Chronotome-v2.0.2.zip",
+     "size": 10653801,
+     "url": "https://zenodo.org/api/records/25427849/files/AthenaP21/Chronotome-v2.0.2.zip/content"
+    }
+   ]
+  },
+  {
+   "id": 25424700,
+   "date": "2026-12-19",
+   "licence": "cc-by-4.0",
+   "title": "Specifications, code and results for the carbon currency with a Carbon Development Fund: extensions of the model of a climate club among unequal countries",
+   "files": [
+    {
+     "key": "Zenodo_R6_Upload.zip",
+     "size": 695430,
+     "url": "https://zenodo.org/api/records/25424700/files/Zenodo_R6_Upload.zip/content"
+    }
+   ]
+  },
+  {
+   "id": 25406986,
+   "date": "2026-12-19",
+   "licence": "mit-license",
+   "title": "All-Cause Mortality and Disease Burden Attributable to High Temperature in Gulf Cooperation Council Countries, 1990–2023: Analysis Code",
+   "files": [
+    {
+     "key": "All_Cause_Mortality_GCC_1990_2023_GBD_Code.zip",
+     "size": 1422416,
+     "url": "https://zenodo.org/api/records/25406986/files/All_Cause_Mortality_GCC_1990_2023_GBD_Code.zip/content"
+    },
+    {
+     "key": "All_Cause_Mortality_GCC_1990_2023_Climate_Analysis_Code.zip",
+     "size": 9322,
+     "url": "https://zenodo.org/api/records/25406986/files/All_Cause_Mortality_GCC_1990_2023_Climate_Analysis_Code.zip/content"
+    }
+   ]
+  },
+  {
+   "id": 25372376,
+   "date": "2026-12-18",
+   "licence": "cc-by-4.0",
+   "title": "Replication code for: Parity and self-rated health among long-settled migrant women in eleven European countries: a comparison with native-born women",
+   "files": [
+    {
+     "key": "Parity_SRH_replication.zip",
+     "size": 20979,
+     "url": "https://zenodo.org/api/records/25372376/files/Parity_SRH_replication.zip/content"
+    }
+   ]
+  },
+  {
+   "id": 25365790,
+   "date": "2026-12-18",
+   "licence": "mit-license",
+   "title": "Sensitivity of CNS tumour mortality trends and country comparisons to ICD-10 case definitions in 26 European countries, 2003–22: a population-based study (analysis code)",
+   "files": [
+    {
+     "key": "rnmcln/cns-tumour-mortality-europe-v1.2.1.zip",
+     "size": 230148,
+     "url": "https://zenodo.org/api/records/25365790/files/rnmcln/cns-tumour-mortality-europe-v1.2.1.zip/content"
+    }
+   ]
+  },
+  {
+   "id": 25285409,
+   "date": "2026-12-16",
+   "licence": "cc-by-4.0",
+   "title": "Code and results for a carbon-currency climate club among unequal countries, with time and falling abatement costs (version 2)",
+   "files": [
+    {
+     "key": "Record3_zenodo_modell_mit_zeit_v2.zip",
+     "size": 1727269,
+     "url": "https://zenodo.org/api/records/25285409/files/Record3_zenodo_modell_mit_zeit_v2.zip/content"
+    }
+   ]
+  },
+  {
+   "id": 25287204,
+   "date": "2026-12-16",
+   "licence": "cc-by-4.0",
+   "title": "Data visualization for decision making on child and adolescent anxiety and depression signs in low and middle income countries",
+   "files": [
+    {
+     "key": "requirements.txt",
+     "size": 323,
+     "url": "https://zenodo.org/api/records/25287204/files/requirements.txt/content"
+    },
+    {
+     "key": "LICENSE",
+     "size": 1314,
+     "url": "https://zenodo.org/api/records/25287204/files/LICENSE/content"
+    },
+    {
+     "key": "Data_processing_MICS.ipynb",
+     "size": 436790,
+     "url": "https://zenodo.org/api/records/25287204/files/Data_processing_MICS.ipynb/content"
+    },
+    {
+     "key": "Data_processing_MICS.html",
+     "size": 2168119,
+     "url": "https://zenodo.org/api/records/25287204/files/Data_processing_MICS.html/content"
+    },
+    {
+     "key": "README.md",
+     "size": 4396,
+     "url": "https://zenodo.org/api/records/25287204/files/README.md/content"
+    }
+   ]
+  },
+  {
+   "id": 25238030,
+   "date": "2026-12-15",
+   "licence": "cc-by-4.0",
+   "title": "Internacia Datasets: reference data of countries, intergovernmental organizations, and country groups",
+   "files": [
+    {
+     "key": "datenoio/internacia-db-v5.4.0.zip",
+     "size": 11324835,
+     "url": "https://zenodo.org/api/records/25238030/files/datenoio/internacia-db-v5.4.0.zip/content"
+    }
+   ]
+  },
+  {
+   "id": 25218164,
+   "date": "2026-12-15",
+   "licence": "apgl-v3",
+   "title": "Regional Opportunity Finder: checked-number AI for finding new industries in countries and Indian states",
+   "files": [
+    {
+     "key": "keyur140/regional-opportunity-finder-kp26-v0.5.0.zip",
+     "size": 27156540,
+     "url": "https://zenodo.org/api/records/25218164/files/keyur140/regional-opportunity-finder-kp26-v0.5.0.zip/content"
+    }
+   ]
+  },
+  {
+   "id": 25179618,
+   "date": "2026-12-14",
+   "licence": "mit-license",
+   "title": "Transfer of adolescent suicidal ideation models across countries and survey waves: code and aggregate results (GSHS, 16 Asian countries)",
+   "files": [
+    {
+     "key": "Bangth2026/gshs-transfer-benchmark-v1.0.0.zip",
+     "size": 336521,
+     "url": "https://zenodo.org/api/records/25179618/files/Bangth2026/gshs-transfer-benchmark-v1.0.0.zip/content"
+    }
+   ]
+  },
+  {
+   "id": 25134006,
+   "date": "2026-12-12",
+   "licence": "mit-license",
+   "title": "Code for: Digital health confidence, education and patient-reported outcomes and experiences in primary care: a cross-sectional analysis of OECD PaRIS data from 12 countries",
+   "files": [
+    {
+     "key": "C2_PaRIS_DHL_code_v3.zip",
+     "size": 68892,
+     "url": "https://zenodo.org/api/records/25134006/files/C2_PaRIS_DHL_code_v3.zip/content"
+    }
+   ]
+  },
+  {
+   "id": 24537693,
+   "date": "2026-12-12",
+   "licence": "cc-by-4.0",
+   "title": "Analysis package for: Progress at home, pressure abroad? A linguistic evidence model of environmental burden shifting across countries with incomplete Sustainable Development Goal data",
+   "files": [
+    {
+     "key": "analysis_package.zip",
+     "size": 237193,
+     "url": "https://zenodo.org/api/records/24537693/files/analysis_package.zip/content"
+    }
+   ]
+  },
+  {
+   "id": 25083024,
+   "date": "2026-12-11",
+   "licence": "cc-by-4.0",
+   "title": "It's Not Me, It's You: The Unequal Labour Cost of Premium AI Across Countries Repository",
+   "files": [
+    {
+     "key": "AI_Hours_Analysis.ipynb",
+     "size": 325805,
+     "url": "https://zenodo.org/api/records/25083024/files/AI_Hours_Analysis.ipynb/content"
+    },
+    {
+     "key": "AI Hours Dataset.zip",
+     "size": 153329,
+     "url": "https://zenodo.org/api/records/25083024/files/AI%20Hours%20Dataset.zip/content"
+    }
+   ]
+  },
+  {
+   "id": 24776523,
+   "date": "2026-12-03",
+   "licence": "cc-by-4.0",
+   "title": "Reproducibility Package for Clean Electricity Growth versus Demand Expansion: An Exact Displacement Decomposition of Power-Sector Emissions across 153 Countries, 2015–2025",
+   "files": [
+    {
+     "key": "JCP_Code_Data_Results.zip",
+     "size": 3194982,
+     "url": "https://zenodo.org/api/records/24776523/files/JCP_Code_Data_Results.zip/content"
+    }
+   ]
+  },
+  {
+   "id": 24555310,
+   "date": "2026-11-26",
+   "licence": "mit-license",
+   "title": "Analysis code for: Profiles and predictors of emotional well-being in a global health crisis: a cross-sectional analysis of COVID-19 experiences across 17 countries",
+   "files": [
+    {
+     "key": "analysis_code.zip",
+     "size": 22199,
+     "url": "https://zenodo.org/api/records/24555310/files/analysis_code.zip/content"
+    }
+   ]
+  },
+  {
+   "id": 24660235,
+   "date": "2026-11-30",
+   "licence": "mit-license",
+   "title": "ACAF study of non-malignant gastroduodenal perforation in 12 francophone African countries: analysis scripts and variable dictionary",
+   "files": [
+    {
+     "key": "02_criteres_de_jugement.csv",
+     "size": 334,
+     "url": "https://zenodo.org/api/records/24660235/files/02_criteres_de_jugement.csv/content"
+    },
+    {
+     "key": "02_univarie.R",
+     "size": 4175,
+     "url": "https://zenodo.org/api/records/24660235/files/02_univarie.R/content"
+    },
+    {
+     "key": "06_frequence.R",
+     "size": 5533,
+     "url": "https://zenodo.org/api/records/24660235/files/06_frequence.R/content"
+    },
+    {
+     "key": "03_couverture_par_pays.csv",
+     "size": 979,
+     "url": "https://zenodo.org/api/records/24660235/files/03_couverture_par_pays.csv/content"
+    },
+    {
+     "key": "dictionnaire_variables.csv",
+     "size": 15999,
+     "url": "https://zenodo.org/api/records/24660235/files/dictionnaire_variables.csv/content"
+    },
+    {
+     "key": "05_modeles_multivaries.csv",
+     "size": 2780,
+     "url": "https://zenodo.org/api/records/24660235/files/05_modeles_multivaries.csv/content"
+    },
+    {
+     "key": "05_figures.R",
+     "size": 4815,
+     "url": "https://zenodo.org/api/records/24660235/files/05_figures.R/content"
+    },
+    {
+     "key": "06_sensibilite_deces_preoperatoires.csv",
+     "size": 322,
+     "url": "https://zenodo.org/api/records/24660235/files/06_sensibilite_deces_preoperatoires.csv/content"
+    },
+    {
+     "key": "04_rapports_de_cotes_univaries.csv",
+     "size": 4688,
+     "url": "https://zenodo.org/api/records/24660235/files/04_rapports_de_cotes_univaries.csv/content"
+    },
+    {
+     "key": "12_frequence_hospitaliere.csv",
+     "size": 442,
+     "url": "https://zenodo.org/api/records/24660235/files/12_frequence_hospitaliere.csv/content"
+    },
+    {
+     "key": "01_descriptif.R",
+     "size": 5238,
+     "url": "https://zenodo.org/api/records/24660235/files/01_descriptif.R/content"
+    },
+    {
+     "key": "09_boey_seuil_2.csv",
+     "size": 168,
+     "url": "https://zenodo.org/api/records/24660235/files/09_boey_seuil_2.csv/content"
+    },
+    {
+     "key": "04_scores.R",
+     "size": 8826,
+     "url": "https://zenodo.org/api/records/24660235/files/04_scores.R/content"
+    },
+    {
+     "key": "executer.R",
+     "size": 1799,
+     "url": "https://zenodo.org/api/records/24660235/files/executer.R/content"
+    },
+    {
+     "key": "00_importer.R",
+     "size": 4481,
+     "url": "https://zenodo.org/api/records/24660235/files/00_importer.R/content"
+    },
+    {
+     "key": "07_boey_gradient.csv",
+     "size": 799,
+     "url": "https://zenodo.org/api/records/24660235/files/07_boey_gradient.csv/content"
+    },
+    {
+     "key": "10_boey_items.csv",
+     "size": 466,
+     "url": "https://zenodo.org/api/records/24660235/files/10_boey_items.csv/content"
+    },
+    {
+     "key": "03_modeles.R",
+     "size": 8500,
+     "url": "https://zenodo.org/api/records/24660235/files/03_modeles.R/content"
+    },
+    {
+     "key": "11_boey_contre_mannheim.csv",
+     "size": 273,
+     "url": "https://zenodo.org/api/records/24660235/files/11_boey_contre_mannheim.csv/content"
+    },
+    {
+     "key": "denominateurs_par_pays.csv",
+     "size": 1227,
+     "url": "https://zenodo.org/api/records/24660235/files/denominateurs_par_pays.csv/content"
+    },
+    {
+     "key": "08_boey_trois_definitions.csv",
+     "size": 547,
+     "url": "https://zenodo.org/api/records/24660235/files/08_boey_trois_definitions.csv/content"
+    },
+    {
+     "key": "01_cohorte_par_pays.csv",
+     "size": 810,
+     "url": "https://zenodo.org/api/records/24660235/files/01_cohorte_par_pays.csv/content"
+    },
+    {
+     "key": "mortalite_selon_boey.pdf",
+     "size": 5082,
+     "url": "https://zenodo.org/api/records/24660235/files/mortalite_selon_boey.pdf/content"
+    },
+    {
+     "key": "couverture_par_pays.pdf",
+     "size": 7068,
+     "url": "https://zenodo.org/api/records/24660235/files/couverture_par_pays.pdf/content"
+    },
+    {
+     "key": "mortalite_selon_boey.png",
+     "size": 95406,
+     "url": "https://zenodo.org/api/records/24660235/files/mortalite_selon_boey.png/content"
+    },
+    {
+     "key": "couverture_par_pays.png",
+     "size": 202366,
+     "url": "https://zenodo.org/api/records/24660235/files/couverture_par_pays.png/content"
+    },
+    {
+     "key": "LISEZMOI.txt",
+     "size": 393,
+     "url": "https://zenodo.org/api/records/24660235/files/LISEZMOI.txt/content"
+    },
+    {
+     "key": "LICENCE-DONNEES.txt",
+     "size": 5448,
+     "url": "https://zenodo.org/api/records/24660235/files/LICENCE-DONNEES.txt/content"
+    },
+    {
+     "key": "CITATION.cff",
+     "size": 7214,
+     "url": "https://zenodo.org/api/records/24660235/files/CITATION.cff/content"
+    },
+    {
+     "key": "LICENCE-CODE.txt",
+     "size": 2540,
+     "url": "https://zenodo.org/api/records/24660235/files/LICENCE-CODE.txt/content"
+    },
+    {
+     "key": "acaf-scripts-et-dictionnaire-v2.0.0.zip",
+     "size": 311373,
+     "url": "https://zenodo.org/api/records/24660235/files/acaf-scripts-et-dictionnaire-v2.0.0.zip/content"
+    },
+    {
+     "key": "README.md",
+     "size": 3639,
+     "url": "https://zenodo.org/api/records/24660235/files/README.md/content"
+    }
+   ]
+  },
+  {
+   "id": 24578766,
+   "date": "2026-11-27",
+   "licence": "mit-license",
+   "title": "Waist circumference, body mass index and the prediction of depression-related outcomes in four countries - analysis code and aggregate results",
+   "files": [
+    {
+     "key": "B3_Zenodo_V2.0_24578766.zip",
+     "size": 34719645,
+     "url": "https://zenodo.org/api/records/24578766/files/B3_Zenodo_V2.0_24578766.zip/content"
+    }
+   ]
+  },
+  {
+   "id": 24569271,
+   "date": "2026-11-26",
+   "licence": "cc-by-4.0",
+   "title": "Replication code for \"Firms with university-educated managers use more digital technologies across the board: Evidence from 18 Ibero-American countries\"",
+   "files": [
+    {
+     "key": "Art136_replication_v1.0.0.zip",
+     "size": 48034,
+     "url": "https://zenodo.org/api/records/24569271/files/Art136_replication_v1.0.0.zip/content"
+    }
+   ]
+  },
+  {
+   "id": 24523947,
+   "date": "2026-11-25",
+   "licence": "cc-by-4.0",
+   "title": "Code and data for: National climate pledges and public discourse diverge most in high per capita greenhouse gas emissions countries",
+   "files": [
+    {
+     "key": "sw0131/Climate-communicative-distance-v.1.0.0.zip",
+     "size": 15460508,
+     "url": "https://zenodo.org/api/records/24523947/files/sw0131/Climate-communicative-distance-v.1.0.0.zip/content"
+    }
+   ]
+  }
+ ]
+}

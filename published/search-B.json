@@ -1,0 +1,555 @@
+{
+ "query": "description:(postcode OR postcodes OR \"postal code\" OR \"zip code\") AND resource_type.type:software",
+ "total": 56,
+ "hits": [
+  {
+   "id": 25427849,
+   "date": "2026-12-19",
+   "licence": "mit-license",
+   "title": "AthenaP21/Chronotome: Chronotome 2.0.2: Duplicate review, institution matching and country publication lists",
+   "files": [
+    {
+     "key": "AthenaP21/Chronotome-v2.0.2.zip",
+     "size": 10653801,
+     "url": "https://zenodo.org/api/records/25427849/files/AthenaP21/Chronotome-v2.0.2.zip/content"
+    }
+   ]
+  },
+  {
+   "id": 25391653,
+   "date": "2026-12-18",
+   "licence": "cc-by-4.0",
+   "title": "Code and derived data for: Trees and irrigation water for a 50% canopy increase in high-need tracts of Los Angeles County",
+   "files": [
+    {
+     "key": "Supplementary Code.docx",
+     "size": 278058,
+     "url": "https://zenodo.org/api/records/25391653/files/Supplementary%20Code.docx/content"
+    },
+    {
+     "key": "README.txt",
+     "size": 43283,
+     "url": "https://zenodo.org/api/records/25391653/files/README.txt/content"
+    },
+    {
+     "key": "Supplementary Code scripts.zip",
+     "size": 213548,
+     "url": "https://zenodo.org/api/records/25391653/files/Supplementary%20Code%20scripts.zip/content"
+    },
+    {
+     "key": "Input checksums.csv",
+     "size": 254507,
+     "url": "https://zenodo.org/api/records/25391653/files/Input%20checksums.csv/content"
+    },
+    {
+     "key": "Supplementary Data.xlsx",
+     "size": 4187681,
+     "url": "https://zenodo.org/api/records/25391653/files/Supplementary%20Data.xlsx/content"
+    },
+    {
+     "key": "Supplementary Material.pdf",
+     "size": 1284323,
+     "url": "https://zenodo.org/api/records/25391653/files/Supplementary%20Material.pdf/content"
+    },
+    {
+     "key": "Supplementary GIS.gpkg",
+     "size": 8228864,
+     "url": "https://zenodo.org/api/records/25391653/files/Supplementary%20GIS.gpkg/content"
+    },
+    {
+     "key": "Intermediate files.zip",
+     "size": 42731677,
+     "url": "https://zenodo.org/api/records/25391653/files/Intermediate%20files.zip/content"
+    }
+   ]
+  },
+  {
+   "id": 25191524,
+   "date": "2026-12-14",
+   "licence": "mit-license",
+   "title": "jbolanos93/sars-cov-2-source-sink-dynamics-urban-socioeconomics: Sars-CoV-2 source-sink dynamics in urban socioeconomics",
+   "files": [
+    {
+     "key": "Figure_2_metadata.csv",
+     "size": 1421917,
+     "url": "https://zenodo.org/api/records/25191524/files/Figure_2_metadata.csv/content"
+    },
+    {
+     "key": "Figure_2_zip_grouped.shp",
+     "size": 559300,
+     "url": "https://zenodo.org/api/records/25191524/files/Figure_2_zip_grouped.shp/content"
+    },
+    {
+     "key": "Socioeconomic structure organizes source–sink dynamics of SARS-CoV-2 transmission across an urban landscape.log",
+     "size": 194748359,
+     "url": "https://zenodo.org/api/records/25191524/files/Socioeconomic%20structure%20organizes%20source%E2%80%93sink%20dynamics%20of%20SARS-CoV-2%20transmission%20across%20an%20urban%20landscape.log/content"
+    },
+    {
+     "key": "Figure_1_zip_grouped.geojson",
+     "size": 985150,
+     "url": "https://zenodo.org/api/records/25191524/files/Figure_1_zip_grouped.geojson/content"
+    },
+    {
+     "key": "Socioeconomic structure organizes source–sink dynamics of SARS-CoV-2 transmission across an urban landscape.xml",
+     "size": 93136758,
+     "url": "https://zenodo.org/api/records/25191524/files/Socioeconomic%20structure%20organizes%20source%E2%80%93sink%20dynamics%20of%20SARS-CoV-2%20transmission%20across%20an%20urban%20landscape.xml/content"
+    },
+    {
+     "key": "Figure_2_zip_grouped.shx",
+     "size": 340,
+     "url": "https://zenodo.org/api/records/25191524/files/Figure_2_zip_grouped.shx/content"
+    },
+    {
+     "key": "Figure_2_lat_long.csv",
+     "size": 1296,
+     "url": "https://zenodo.org/api/records/25191524/files/Figure_2_lat_long.csv/content"
+    },
+    {
+     "key": "Figure_2_zip_grouped.prj",
+     "size": 167,
+     "url": "https://zenodo.org/api/records/25191524/files/Figure_2_zip_grouped.prj/content"
+    },
+    {
+     "key": "Figure_2_BEAST_Transition_counts.txt",
+     "size": 67418,
+     "url": "https://zenodo.org/api/records/25191524/files/Figure_2_BEAST_Transition_counts.txt/content"
+    },
+    {
+     "key": "Figure_2_zip_grouped.dbf",
+     "size": 38828,
+     "url": "https://zenodo.org/api/records/25191524/files/Figure_2_zip_grouped.dbf/content"
+    },
+    {
+     "key": "Socioeconomic structure organizes source–sink dynamics of SARS-CoV-2 transmission across an urban landscape.trees.gz",
+     "size": 1774008860,
+     "url": "https://zenodo.org/api/records/25191524/files/Socioeconomic%20structure%20organizes%20source%E2%80%93sink%20dynamics%20of%20SARS-CoV-2%20transmission%20across%20an%20urban%20landscape.trees.gz/content"
+    },
+    {
+     "key": "Socioeconomic structure organizes source–sink dynamics of SARS-CoV-2 transmission across an urban landscape.MCC.tre",
+     "size": 3912260,
+     "url": "https://zenodo.org/api/records/25191524/files/Socioeconomic%20structure%20organizes%20source%E2%80%93sink%20dynamics%20of%20SARS-CoV-2%20transmission%20across%20an%20urban%20landscape.MCC.tre/content"
+    },
+    {
+     "key": "Figure_3_BEAST_Transition_counts.txt",
+     "size": 67418,
+     "url": "https://zenodo.org/api/records/25191524/files/Figure_3_BEAST_Transition_counts.txt/content"
+    },
+    {
+     "key": "Socioeconomic structure organizes source–sink dynamics of SARS-CoV-2 transmission across an urban landscape.Pruned.MCC.tre",
+     "size": 2507701,
+     "url": "https://zenodo.org/api/records/25191524/files/Socioeconomic%20structure%20organizes%20source%E2%80%93sink%20dynamics%20of%20SARS-CoV-2%20transmission%20across%20an%20urban%20landscape.Pruned.MCC.tre/content"
+    },
+    {
+     "key": "Socioeconomic structure organizes source–sink dynamics of SARS-CoV-2 transmission across an urban landscape-TransitionCounts.txt",
+     "size": 67418,
+     "url": "https://zenodo.org/api/records/25191524/files/Socioeconomic%20structure%20organizes%20source%E2%80%93sink%20dynamics%20of%20SARS-CoV-2%20transmission%20across%20an%20urban%20landscape-TransitionCounts.txt/content"
+    },
+    {
+     "key": "Figure_1_ZIPCODE_Cases_And_Deaths.csv",
+     "size": 42960,
+     "url": "https://zenodo.org/api/records/25191524/files/Figure_1_ZIPCODE_Cases_And_Deaths.csv/content"
+    },
+    {
+     "key": "Figure_2_zip_grouped.cpg",
+     "size": 5,
+     "url": "https://zenodo.org/api/records/25191524/files/Figure_2_zip_grouped.cpg/content"
+    },
+    {
+     "key": "Figure_1_incidence_vs_sampling_by_zip.csv",
+     "size": 4081,
+     "url": "https://zenodo.org/api/records/25191524/files/Figure_1_incidence_vs_sampling_by_zip.csv/content"
+    },
+    {
+     "key": "Supplemental_700-Random-Sampespooled_transition_means.csv",
+     "size": 138226,
+     "url": "https://zenodo.org/api/records/25191524/files/Supplemental_700-Random-Sampespooled_transition_means.csv/content"
+    },
+    {
+     "key": "Figure_1_Arc_Wedge_Upper_Dissolved.geojson",
+     "size": 421946,
+     "url": "https://zenodo.org/api/records/25191524/files/Figure_1_Arc_Wedge_Upper_Dissolved.geojson/content"
+    }
+   ]
+  },
+  {
+   "id": 25092364,
+   "date": "2026-12-11",
+   "licence": "mit-license",
+   "title": "Reproducibility code for: Do they see the same risks? …",
+   "files": [
+    {
+     "key": "02_analysis.R",
+     "size": 40076,
+     "url": "https://zenodo.org/api/records/25092364/files/02_analysis.R/content"
+    },
+    {
+     "key": "01_prepare_data.R",
+     "size": 5502,
+     "url": "https://zenodo.org/api/records/25092364/files/01_prepare_data.R/content"
+    },
+    {
+     "key": "README.md",
+     "size": 3986,
+     "url": "https://zenodo.org/api/records/25092364/files/README.md/content"
+    }
+   ]
+  },
+  {
+   "id": 24753273,
+   "date": "2026-12-02",
+   "licence": "apgl-v3",
+   "title": "OpenEMS/openems: 2026.12.0",
+   "files": [
+    {
+     "key": "OpenEMS/openems-2026.12.0.zip",
+     "size": 83235315,
+     "url": "https://zenodo.org/api/records/24753273/files/OpenEMS/openems-2026.12.0.zip/content"
+    }
+   ]
+  },
+  {
+   "id": 24488296,
+   "date": "2026-11-24",
+   "licence": "mit-license",
+   "title": "Data and Code for: Role of Groundwater in Supporting Ecosystems of Arid River Basins using Ecohydrological and Machine Learning Models",
+   "files": []
+  },
+  {
+   "id": 24362535,
+   "date": "2026-11-19",
+   "licence": "cc-by-4.0",
+   "title": "Code and data for: Identifying the four faces of the Gwanggaeto Stele across two sets of rubbings",
+   "files": [
+    {
+     "key": "Gwanggaeto_Stele_Code_and_Data_v1.zip",
+     "size": 17153097,
+     "url": "https://zenodo.org/api/records/24362535/files/Gwanggaeto_Stele_Code_and_Data_v1.zip/content"
+    }
+   ]
+  },
+  {
+   "id": 24207782,
+   "date": "2026-11-13",
+   "licence": "cc-by-4.0",
+   "title": "Analysis code for: Evaluation of the Impact of California Legislation Expanding PrEP Access",
+   "files": [
+    {
+     "key": "SB159_Analysis_20261113.R",
+     "size": 121016,
+     "url": "https://zenodo.org/api/records/24207782/files/SB159_Analysis_20261113.R/content"
+    }
+   ]
+  },
+  {
+   "id": 23981846,
+   "date": "2026-11-05",
+   "licence": "mit-license",
+   "title": "An easily updatable 1 km² dataset of international patenting activity across 35 countries since 2000 — code",
+   "files": [
+    {
+     "key": "code.zip",
+     "size": 319815,
+     "url": "https://zenodo.org/api/records/23981846/files/code.zip/content"
+    }
+   ]
+  },
+  {
+   "id": 23815952,
+   "date": "2026-10-30",
+   "licence": "mit-license",
+   "title": "Postcode-SIMD reference tables",
+   "files": [
+    {
+     "key": "mtinti/postcode-simd-v6.1.1.zip",
+     "size": 918407,
+     "url": "https://zenodo.org/api/records/23815952/files/mtinti/postcode-simd-v6.1.1.zip/content"
+    }
+   ]
+  },
+  {
+   "id": 23698419,
+   "date": "2026-10-27",
+   "licence": "cc-by-4.0",
+   "title": "Códigos postales de España",
+   "files": [
+    {
+     "key": "dieghernan/codigospostales-v1.0.0.zip",
+     "size": 12546737,
+     "url": "https://zenodo.org/api/records/23698419/files/dieghernan/codigospostales-v1.0.0.zip/content"
+    },
+    {
+     "key": "codigos_postales_simplificado.gpkg",
+     "size": 31076352,
+     "url": "https://zenodo.org/api/records/23698419/files/codigos_postales_simplificado.gpkg/content"
+    },
+    {
+     "key": "codigos_postales.gpkg",
+     "size": 86499328,
+     "url": "https://zenodo.org/api/records/23698419/files/codigos_postales.gpkg/content"
+    }
+   ]
+  },
+  {
+   "id": 23564814,
+   "date": "2026-10-22",
+   "licence": "mit-license",
+   "title": "Postal Code Geocoding Error and Exposure Misclassification in Canada: code and derived tables",
+   "files": [
+    {
+     "key": "unitepangaea/pccf_nar_validation-v1.0.0.zip",
+     "size": 18933147,
+     "url": "https://zenodo.org/api/records/23564814/files/unitepangaea/pccf_nar_validation-v1.0.0.zip/content"
+    }
+   ]
+  },
+  {
+   "id": 23537619,
+   "date": "2026-10-21",
+   "licence": "mit-license",
+   "title": "Flood Building Damage Prediction for Hurricane Harvey Using NFIP Claims, Geospatial Data, and Machine Learning (CUAHSI-NOAA Summer Institute 2024)",
+   "files": [
+    {
+     "key": "Reizrb/Flood_Building_Damage_Prediction_for_Hurricane_Harvey-V1.0.1.zip",
+     "size": 959655,
+     "url": "https://zenodo.org/api/records/23537619/files/Reizrb/Flood_Building_Damage_Prediction_for_Hurricane_Harvey-V1.0.1.zip/content"
+    }
+   ]
+  },
+  {
+   "id": 23348143,
+   "date": "2026-10-13",
+   "licence": "mit-license",
+   "title": "A resampling protocol for criterion-weight identifiability in suitability mapping, applied to 73 documented siting decisions",
+   "files": [
+    {
+     "key": "res-v1.5.zip",
+     "size": 7433497,
+     "url": "https://zenodo.org/api/records/23348143/files/res-v1.5.zip/content"
+    }
+   ]
+  },
+  {
+   "id": 23217165,
+   "date": "2026-10-07",
+   "licence": "mit-license",
+   "title": "ThomasBury/geomapviz: Geomapviz 2.0.1",
+   "files": [
+    {
+     "key": "ThomasBury/geomapviz-v2.0.1.zip",
+     "size": 125575826,
+     "url": "https://zenodo.org/api/records/23217165/files/ThomasBury/geomapviz-v2.0.1.zip/content"
+    }
+   ]
+  },
+  {
+   "id": 23167446,
+   "date": "2026-10-05",
+   "licence": "apache2.0",
+   "title": "Ofsted early years provider address matching using addressMatchR: working R Markdown notebook",
+   "files": [
+    {
+     "key": "addressmatch_february_2026.Rmd",
+     "size": 25620,
+     "url": "https://zenodo.org/api/records/23167446/files/addressmatch_february_2026.Rmd/content"
+    },
+    {
+     "key": "peat_eyp_matching_annotated_checked.sql",
+     "size": 9698,
+     "url": "https://zenodo.org/api/records/23167446/files/peat_eyp_matching_annotated_checked.sql/content"
+    }
+   ]
+  },
+  {
+   "id": 21454482,
+   "date": "2026-07-20",
+   "licence": "cc-by-4.0",
+   "title": "Socioeconomic differences in food item accessibility through online delivery in the Netherlands",
+   "files": [
+    {
+     "key": "README_ses_index.md",
+     "size": 2773,
+     "url": "https://zenodo.org/api/records/21454482/files/README_ses_index.md/content"
+    },
+    {
+     "key": "requirements_ses_index.txt",
+     "size": 29,
+     "url": "https://zenodo.org/api/records/21454482/files/requirements_ses_index.txt/content"
+    },
+    {
+     "key": "requirements_statistical_analysis.txt",
+     "size": 130,
+     "url": "https://zenodo.org/api/records/21454482/files/requirements_statistical_analysis.txt/content"
+    },
+    {
+     "key": "ses_scores_per_postcode.py",
+     "size": 3924,
+     "url": "https://zenodo.org/api/records/21454482/files/ses_scores_per_postcode.py/content"
+    },
+    {
+     "key": "statistical_analysis_food_categories_ses_tertiles_population_restaurant.ipynb",
+     "size": 3429955,
+     "url": "https://zenodo.org/api/records/21454482/files/statistical_analysis_food_categories_ses_tertiles_population_restaurant.ipynb/content"
+    },
+    {
+     "key": "pc4_2022_vol.xlsx",
+     "size": 3089251,
+     "url": "https://zenodo.org/api/records/21454482/files/pc4_2022_vol.xlsx/content"
+    },
+    {
+     "key": "ses_level_postcodes.csv",
+     "size": 2277194,
+     "url": "https://zenodo.org/api/records/21454482/files/ses_level_postcodes.csv/content"
+    },
+    {
+     "key": "cat_ses_rest_population_count_zero_items_included.csv",
+     "size": 2228390,
+     "url": "https://zenodo.org/api/records/21454482/files/cat_ses_rest_population_count_zero_items_included.csv/content"
+    },
+    {
+     "key": "cat_ses_wide_df.csv",
+     "size": 317449,
+     "url": "https://zenodo.org/api/records/21454482/files/cat_ses_wide_df.csv/content"
+    },
+    {
+     "key": "README_statistical_analysis.md",
+     "size": 2912,
+     "url": "https://zenodo.org/api/records/21454482/files/README_statistical_analysis.md/content"
+    },
+    {
+     "key": "supplementary_material_OMDP_SES_NL.zip",
+     "size": 6594727,
+     "url": "https://zenodo.org/api/records/21454482/files/supplementary_material_OMDP_SES_NL.zip/content"
+    }
+   ]
+  },
+  {
+   "id": 21272167,
+   "date": "2026-07-09",
+   "licence": "cc-by-4.0",
+   "title": "pyGWRetrieval: Scalable Retrieval and Analysis of USGS Groundwater Level Data",
+   "files": [
+    {
+     "key": "pyGWRetrieval-0.2.0.post1.zip",
+     "size": 176464654,
+     "url": "https://zenodo.org/api/records/21272167/files/pyGWRetrieval-0.2.0.post1.zip/content"
+    }
+   ]
+  },
+  {
+   "id": 18980899,
+   "date": "2026-03-12",
+   "licence": "mit-license",
+   "title": "WebSweep: a Python library for high-throughput web scraping for researchers",
+   "files": [
+    {
+     "key": "sodascience/websweep-v0.1.zip",
+     "size": 489913,
+     "url": "https://zenodo.org/api/records/18980899/files/sodascience/websweep-v0.1.zip/content"
+    }
+   ]
+  },
+  {
+   "id": 16415006,
+   "date": "2024-03-05",
+   "licence": "cc-by-4.0",
+   "title": "github.com/hubmapconsortium/spatial-transcriptomics-pipeline",
+   "files": [
+    {
+     "key": "github.com-hubmapconsortium-spatial-transcriptomics-pipeline_v3.2.zip",
+     "size": 38988,
+     "url": "https://zenodo.org/api/records/16415006/files/github.com-hubmapconsortium-spatial-transcriptomics-pipeline_v3.2.zip/content"
+    }
+   ]
+  },
+  {
+   "id": 15106058,
+   "date": "2025-03-31",
+   "licence": "mit-license",
+   "title": "tidygeocoder: An R package for geocoding",
+   "files": [
+    {
+     "key": "tidygeocoder_1.0.6.tar.gz",
+     "size": 201996,
+     "url": "https://zenodo.org/api/records/15106058/files/tidygeocoder_1.0.6.tar.gz/content"
+    }
+   ]
+  },
+  {
+   "id": 14053429,
+   "date": "2024-11-08",
+   "licence": "cc-by-4.0",
+   "title": "ferrojulio/SSAF-Self-Evaluation-Connectivity-Tool: Self-Evaluation SSAF Connectivity Tool",
+   "files": [
+    {
+     "key": "ferrojulio/SSAF-Self-Evaluation-Connectivity-Tool-v1.0.0.zip",
+     "size": 620255,
+     "url": "https://zenodo.org/api/records/14053429/files/ferrojulio/SSAF-Self-Evaluation-Connectivity-Tool-v1.0.0.zip/content"
+    }
+   ]
+  },
+  {
+   "id": 13862305,
+   "date": "2024-09-30",
+   "licence": "cc-by-4.0",
+   "title": "c-zhou/yahs: YaHS-1.2.2",
+   "files": [
+    {
+     "key": "c-zhou/yahs-v1.2.2.zip",
+     "size": 141041,
+     "url": "https://zenodo.org/api/records/13862305/files/c-zhou/yahs-v1.2.2.zip/content"
+    }
+   ]
+  },
+  {
+   "id": 10254587,
+   "date": "2023-12-11",
+   "licence": "cc-by-4.0",
+   "title": "CONCEPT- STROKE- Common Data Model to analyse healthcare pathways of Acute Ischaemic Stroke",
+   "files": [
+    {
+     "key": "CONCEPT_STROKE_data_query_entity_diagram_cmd_v.1.2.7.png",
+     "size": 46113,
+     "url": "https://zenodo.org/api/records/10254587/files/CONCEPT_STROKE_data_query_entity_diagram_cmd_v.1.2.7.png/content"
+    },
+    {
+     "key": "20231205_cdmb_v1.2.7.zip",
+     "size": 3781651,
+     "url": "https://zenodo.org/api/records/10254587/files/20231205_cdmb_v1.2.7.zip/content"
+    },
+    {
+     "key": "Common_datamodel_CONCEPT-STROKE_v1.2.7.xlsx",
+     "size": 2710498,
+     "url": "https://zenodo.org/api/records/10254587/files/Common_datamodel_CONCEPT-STROKE_v1.2.7.xlsx/content"
+    }
+   ]
+  },
+  {
+   "id": 7726068,
+   "date": "2023-03-14",
+   "licence": "lgpl-3.0-or-later",
+   "title": "Data for: Heavy metal pollution impacts soil bacterial community structure and antimicrobial resistance at the Birmingham 35th Avenue Superfund Site",
+   "files": [
+    {
+     "key": "superfund.mothur.txt",
+     "size": 1449,
+     "url": "https://zenodo.org/api/records/7726068/files/superfund.mothur.txt/content"
+    },
+    {
+     "key": "superfund.rcode.txt",
+     "size": 27183,
+     "url": "https://zenodo.org/api/records/7726068/files/superfund.rcode.txt/content"
+    },
+    {
+     "key": "superfund.qiime.txt",
+     "size": 6996,
+     "url": "https://zenodo.org/api/records/7726068/files/superfund.qiime.txt/content"
+    },
+    {
+     "key": "superfund.tree.txt",
+     "size": 1940,
+     "url": "https://zenodo.org/api/records/7726068/files/superfund.tree.txt/content"
+    }
+   ]
+  }
+ ]
+}

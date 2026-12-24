@@ -1,0 +1,53 @@
+search,position,zenodo_id,licence,size_mb,decision
+A,0,25068454,mit-license,0.0,no files
+A,1,25545269,cc-by-4.0,0.0,"MATLAB, not Python or R"
+A,2,25534099,cc-by-4.0,1.0,"MATLAB, not Python or R"
+A,3,25077067,cc-by-4.0,0.3,taken
+A,4,25462898,polyform-noncommercial-1.0.0,5.0,"licence is noncommercial, not OSI or Creative Commons"
+A,5,25460577,mit-license,3.0,"an app, not an analysis"
+A,6,25427849,mit-license,10.7,"an app, not an analysis"
+A,7,25424700,cc-by-4.0,0.7,taken
+A,8,25406986,mit-license,1.4,taken
+A,9,25372376,cc-by-4.0,0.0,"Stata, not Python or R"
+A,10,25365790,mit-license,0.2,taken
+A,11,25285409,cc-by-4.0,1.7,taken
+B,0,25427849,mit-license,10.7,"an app, not an analysis (same record as A06)"
+B,1,25391653,cc-by-4.0,57.2,over 50 MB
+B,2,25191524,mit-license,2072.1,over 50 MB
+B,3,25092364,mit-license,0.0,reads no postcode column
+B,4,24753273,apgl-v3,83.2,over 50 MB
+B,5,24488296,mit-license,0.0,no files
+B,6,24362535,cc-by-4.0,17.2,reads no postcode column
+B,7,24207782,cc-by-4.0,0.1,taken
+B,8,23981846,mit-license,0.3,taken
+B,9,23815952,mit-license,0.9,"a package that builds reference tables, not an analysis"
+B,10,23698419,cc-by-4.0,130.1,over 50 MB
+B,11,23564814,mit-license,18.9,taken
+B,12,23537619,mit-license,1.0,"uses postcode areas as map shapes, reads no postcode column"
+B,13,23348143,mit-license,7.4,reads no postcode column
+B,14,23217165,mit-license,125.6,over 50 MB
+B,15,23167446,apache2.0,0.0,taken
+B,16,21454482,cc-by-4.0,17.9,taken
+C,0,25388971,cc-by-nc-nd-4.0,0.0,no files
+C,1,25280294,mit-license,2.8,"reads no name, country or postcode column"
+C,2,25123599,gpl-3.0,0.0,no files
+C,3,25109878,cc-by-4.0,3.5,"reads no name, country or postcode column"
+C,4,25093241,cc-by-4.0,5168.4,over 50 MB
+C,5,24918605,mit-license,3.3,taken
+C,6,24916493,mit-license,5.1,taken
+C,7,24909398,mit-license,1.9,taken
+C,8,24886585,mit-license,48.7,reads no name column (names appear only in a test about references)
+C,9,24789839,mit-license,0.6,a parsing library
+C,10,24662160,cc-by-4.0,1.0,"reads no name, country or postcode column"
+C,11,24576567,mit-license,5.7,reads no name column
+C,12,24554021,cc-by-sa-4.0,0.7,reads no name column
+C,13,24518417,cc-by-4.0,0.1,"a tool, not an analysis"
+C,14,23689174,cc-by-4.0,0.0,no files
+C,15,24365611,cc-by-4.0,2.2,reads no name column
+C,16,24341388,mit-license,15.1,a reference-list app
+C,17,24148525,agpl-3.0-or-later,0.2,"a tool, not an analysis"
+C,18,23918638,apache2.0,0.0,taken
+C,19,23918628,apache2.0,0.9,"a security tool, not an analysis"
+C,20,23975973,mit-license,0.3,"an app, not an analysis"
+C,21,23753807,cc-by-4.0,0.0,no files
+C,22,23599198,cc-by-4.0,5.0,taken

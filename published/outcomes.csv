@@ -1,0 +1,16 @@
+search,position,zenodo_id,language,how_checked,what_reaches_it,outcome,note
+A,3,25077067,R,"read, not run",ISO three-letter codes assigned in the script,does not apply,survey data not in the record
+A,7,25424700,Python,number parsing run alone,an amount written with a decimal comma,stops with an error,country names not codes
+A,8,25406986,Python notebook,load step run on its own data file,an amount written with a decimal comma,silently lost or changed,"the value becomes missing and drops out of the sum; the data source writes decimal points, so this cannot happen with its own downloads"
+A,10,25365790,Python,"read, not run",European country codes,does not apply,data must be downloaded from WHO
+A,11,25285409,Python,number parsing run alone,an amount written with a decimal comma,stops with an error,same series and author as A7
+B,7,24207782,R,"read, not run",US ZIP codes and amounts,does not apply,data not in the record; a type guess would read a comma amount 100 times too large
+B,8,23981846,Python,cleaning functions run alone,country code NA and postcodes 04524 0002 and empty,handled,
+B,11,23564814,R,"read, not run",Canadian postcodes (letters and digits),does not apply,
+B,15,23167446,R,"read, not run",UK postcodes (letters and digits),does not apply,
+B,16,21454482,Python,"read, not run",Dutch postcodes from typed Excel cells,does not apply,
+C,5,24918605,R,"read, not run",a creator field exactly NA would read as missing,does not apply,"names are Japanese; data not in the record"
+C,6,24916493,R,"read, not run",a creator field exactly NA would read as missing,does not apply,"names are Japanese; data not in the record"
+C,7,24909398,R,"read, not run",a creator field exactly NA would read as missing,does not apply,"names are Japanese; data not in the record"
+C,18,23918638,Python,surname filter run alone,"surnames Na NA NULL O and Hangul",silently lost or changed,"dropped by a written rule (more than two letters and not all capitals), so a choice and not a slip"
+C,22,23599198,Python,author filter run on its own data row,planted author names,handled,all ten kept

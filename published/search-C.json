@@ -1,0 +1,1666 @@
+{
+ "query": "description:(surname OR surnames OR \"author names\" OR \"family name\") AND resource_type.type:software",
+ "total": 97,
+ "hits": [
+  {
+   "id": 25388971,
+   "date": "2026-12-18",
+   "licence": "cc-by-nc-nd-4.0",
+   "title": "Ethical Work with AI: AI in Student Work",
+   "files": []
+  },
+  {
+   "id": 25280294,
+   "date": "2026-12-16",
+   "licence": "mit-license",
+   "title": "Adriatic Bloom Risk: A Geospatial System for Phytoplankton Bloom-Risk Estimation on the Romagna Coast",
+   "files": [
+    {
+     "key": "antoniorotundo2/adriatic-bloom-risk-v1.2.0.zip",
+     "size": 2771625,
+     "url": "https://zenodo.org/api/records/25280294/files/antoniorotundo2/adriatic-bloom-risk-v1.2.0.zip/content"
+    }
+   ]
+  },
+  {
+   "id": 25123599,
+   "date": "2026-12-12",
+   "licence": "gpl-3.0",
+   "title": "tcmodels: an R package for trophic community models (anonymised copy for peer review)",
+   "files": []
+  },
+  {
+   "id": 25109878,
+   "date": "2026-12-12",
+   "licence": "cc-by-4.0",
+   "title": "Code and data for: Limits of Single-Exponent Fits for Identifying Market-Impact Mechanisms in a Minimal Order Book",
+   "files": [
+    {
+     "key": "README.md",
+     "size": 5312,
+     "url": "https://zenodo.org/api/records/25109878/files/README.md/content"
+    },
+    {
+     "key": "zenodo_deposit_v2.zip",
+     "size": 3465575,
+     "url": "https://zenodo.org/api/records/25109878/files/zenodo_deposit_v2.zip/content"
+    },
+    {
+     "key": "LICENSE.txt",
+     "size": 1623,
+     "url": "https://zenodo.org/api/records/25109878/files/LICENSE.txt/content"
+    }
+   ]
+  },
+  {
+   "id": 25093241,
+   "date": "2026-12-11",
+   "licence": "cc-by-4.0",
+   "title": "MontelioneLab/CSP_UBQ: Public Directory for Distal Chemical Shift Perturbations Reveal That Ligand Induced Reshaping of Protein Conformational Landscapes is Ubiquitous",
+   "files": [
+    {
+     "key": "MontelioneLab/CSP_UBQ-v1.4.1.zip",
+     "size": 5168441546,
+     "url": "https://zenodo.org/api/records/25093241/files/MontelioneLab/CSP_UBQ-v1.4.1.zip/content"
+    }
+   ]
+  },
+  {
+   "id": 24918605,
+   "date": "2026-12-07",
+   "licence": "mit-license",
+   "title": "Title mining of a Japanese local government research journal in R: Self-replication without hand-entered data",
+   "files": [
+    {
+     "key": "figures.zip",
+     "size": 3206003,
+     "url": "https://zenodo.org/api/records/24918605/files/figures.zip/content"
+    },
+    {
+     "key": "exclusion_counts.csv",
+     "size": 239,
+     "url": "https://zenodo.org/api/records/24918605/files/exclusion_counts.csv/content"
+    },
+    {
+     "key": "README.md",
+     "size": 4430,
+     "url": "https://zenodo.org/api/records/24918605/files/README.md/content"
+    },
+    {
+     "key": "jichi_cinii_fetch.R",
+     "size": 3283,
+     "url": "https://zenodo.org/api/records/24918605/files/jichi_cinii_fetch.R/content"
+    },
+    {
+     "key": "jichi_clean.R",
+     "size": 3294,
+     "url": "https://zenodo.org/api/records/24918605/files/jichi_clean.R/content"
+    },
+    {
+     "key": "tables.zip",
+     "size": 26163,
+     "url": "https://zenodo.org/api/records/24918605/files/tables.zip/content"
+    },
+    {
+     "key": "exclusion_ids.csv",
+     "size": 8035,
+     "url": "https://zenodo.org/api/records/24918605/files/exclusion_ids.csv/content"
+    },
+    {
+     "key": "sessionInfo.txt",
+     "size": 1865,
+     "url": "https://zenodo.org/api/records/24918605/files/sessionInfo.txt/content"
+    },
+    {
+     "key": "glossary.csv",
+     "size": 2856,
+     "url": "https://zenodo.org/api/records/24918605/files/glossary.csv/content"
+    },
+    {
+     "key": "jichi_analysis.R",
+     "size": 10102,
+     "url": "https://zenodo.org/api/records/24918605/files/jichi_analysis.R/content"
+    },
+    {
+     "key": "article_ids.csv",
+     "size": 21902,
+     "url": "https://zenodo.org/api/records/24918605/files/article_ids.csv/content"
+    },
+    {
+     "key": "jichi_ndl_fetch.R",
+     "size": 1672,
+     "url": "https://zenodo.org/api/records/24918605/files/jichi_ndl_fetch.R/content"
+    }
+   ]
+  },
+  {
+   "id": 24916493,
+   "date": "2026-12-07",
+   "licence": "mit-license",
+   "title": "Title mining of two Japanese public administration journals in R: Self-replication and two-journal comparison",
+   "files": [
+    {
+     "key": "figures.zip",
+     "size": 4787837,
+     "url": "https://zenodo.org/api/records/24916493/files/figures.zip/content"
+    },
+    {
+     "key": "exclusion_counts.csv",
+     "size": 295,
+     "url": "https://zenodo.org/api/records/24916493/files/exclusion_counts.csv/content"
+    },
+    {
+     "key": "glossary.csv",
+     "size": 3687,
+     "url": "https://zenodo.org/api/records/24916493/files/glossary.csv/content"
+    },
+    {
+     "key": "exclusion_ids.csv",
+     "size": 79615,
+     "url": "https://zenodo.org/api/records/24916493/files/exclusion_ids.csv/content"
+    },
+    {
+     "key": "sessionInfo.txt",
+     "size": 1764,
+     "url": "https://zenodo.org/api/records/24916493/files/sessionInfo.txt/content"
+    },
+    {
+     "key": "article_ids.csv",
+     "size": 102741,
+     "url": "https://zenodo.org/api/records/24916493/files/article_ids.csv/content"
+    },
+    {
+     "key": "pa_jalc_fetch.R",
+     "size": 1928,
+     "url": "https://zenodo.org/api/records/24916493/files/pa_jalc_fetch.R/content"
+    },
+    {
+     "key": "README.md",
+     "size": 4764,
+     "url": "https://zenodo.org/api/records/24916493/files/README.md/content"
+    },
+    {
+     "key": "tables.zip",
+     "size": 94538,
+     "url": "https://zenodo.org/api/records/24916493/files/tables.zip/content"
+    },
+    {
+     "key": "pa_analysis.R",
+     "size": 21642,
+     "url": "https://zenodo.org/api/records/24916493/files/pa_analysis.R/content"
+    },
+    {
+     "key": "pa_clean.R",
+     "size": 3635,
+     "url": "https://zenodo.org/api/records/24916493/files/pa_clean.R/content"
+    },
+    {
+     "key": "pa_cinii_fetch.R",
+     "size": 3528,
+     "url": "https://zenodo.org/api/records/24916493/files/pa_cinii_fetch.R/content"
+    }
+   ]
+  },
+  {
+   "id": 24909398,
+   "date": "2026-12-06",
+   "licence": "mit-license",
+   "title": "Title Mining of Japanese Journal Articles in R: CiNii Research Pipeline",
+   "files": [
+    {
+     "key": "jsha_cinii_fetch.R",
+     "size": 3004,
+     "url": "https://zenodo.org/api/records/24909398/files/jsha_cinii_fetch.R/content"
+    },
+    {
+     "key": "article_ids.csv",
+     "size": 70252,
+     "url": "https://zenodo.org/api/records/24909398/files/article_ids.csv/content"
+    },
+    {
+     "key": "tables.zip",
+     "size": 21718,
+     "url": "https://zenodo.org/api/records/24909398/files/tables.zip/content"
+    },
+    {
+     "key": "README.md",
+     "size": 5037,
+     "url": "https://zenodo.org/api/records/24909398/files/README.md/content"
+    },
+    {
+     "key": "sessionInfo.txt",
+     "size": 1545,
+     "url": "https://zenodo.org/api/records/24909398/files/sessionInfo.txt/content"
+    },
+    {
+     "key": "jsha_analysis.R",
+     "size": 12215,
+     "url": "https://zenodo.org/api/records/24909398/files/jsha_analysis.R/content"
+    },
+    {
+     "key": "figures.zip",
+     "size": 1581336,
+     "url": "https://zenodo.org/api/records/24909398/files/figures.zip/content"
+    },
+    {
+     "key": "exclusion_counts.csv",
+     "size": 218,
+     "url": "https://zenodo.org/api/records/24909398/files/exclusion_counts.csv/content"
+    },
+    {
+     "key": "exclusion_ids.csv",
+     "size": 204983,
+     "url": "https://zenodo.org/api/records/24909398/files/exclusion_ids.csv/content"
+    },
+    {
+     "key": "glossary.csv",
+     "size": 2083,
+     "url": "https://zenodo.org/api/records/24909398/files/glossary.csv/content"
+    },
+    {
+     "key": "jsha_clean.R",
+     "size": 2614,
+     "url": "https://zenodo.org/api/records/24909398/files/jsha_clean.R/content"
+    }
+   ]
+  },
+  {
+   "id": 24886585,
+   "date": "2026-12-06",
+   "licence": "mit-license",
+   "title": "Bilateral structural matching reduces chimeric fold communities in pathogen secretomes (Atlas, Validated CLI, and Reproducible Release)",
+   "files": [
+    {
+     "key": "EJSAHN/pathogen-secretome-fold-matching-v1.0.1.zip",
+     "size": 48651648,
+     "url": "https://zenodo.org/api/records/24886585/files/EJSAHN/pathogen-secretome-fold-matching-v1.0.1.zip/content"
+    }
+   ]
+  },
+  {
+   "id": 24789839,
+   "date": "2026-12-03",
+   "licence": "mit-license",
+   "title": "GNparser -- a powerful scientific names parser.",
+   "files": [
+    {
+     "key": "gnames/gnparser-v1.15.3.zip",
+     "size": 556300,
+     "url": "https://zenodo.org/api/records/24789839/files/gnames/gnparser-v1.15.3.zip/content"
+    }
+   ]
+  },
+  {
+   "id": 24662160,
+   "date": "2026-11-29",
+   "licence": "cc-by-4.0",
+   "title": "Replication package: Baggage or terrain? GDR socialisation, eastern context, and the East-West gap in AfD partisanship (SOEP 2013-2025)",
+   "files": [
+    {
+     "key": "GP_Mover_Replication_v1.2.zip",
+     "size": 1016097,
+     "url": "https://zenodo.org/api/records/24662160/files/GP_Mover_Replication_v1.2.zip/content"
+    }
+   ]
+  },
+  {
+   "id": 24576567,
+   "date": "2026-11-27",
+   "licence": "mit-license",
+   "title": "Observability-gated fusion of sensor measurements and a neural network improves learned visual-inertial odometry",
+   "files": [
+    {
+     "key": "nadanaaserelmadah/IPS-v1.1.2.zip",
+     "size": 5735708,
+     "url": "https://zenodo.org/api/records/24576567/files/nadanaaserelmadah/IPS-v1.1.2.zip/content"
+    }
+   ]
+  },
+  {
+   "id": 24554021,
+   "date": "2026-11-26",
+   "licence": "cc-by-sa-4.0",
+   "title": "Subject Code Generator",
+   "files": [
+    {
+     "key": "subject_code_generator-main.zip",
+     "size": 654260,
+     "url": "https://zenodo.org/api/records/24554021/files/subject_code_generator-main.zip/content"
+    }
+   ]
+  },
+  {
+   "id": 24518417,
+   "date": "2026-11-25",
+   "licence": "cc-by-4.0",
+   "title": "Research PDF Renamer: A Bibliographic File Management Tool for Researchers",
+   "files": [
+    {
+     "key": "Research_PDF_Renamer_V2_4_4_Release.zip",
+     "size": 57243,
+     "url": "https://zenodo.org/api/records/24518417/files/Research_PDF_Renamer_V2_4_4_Release.zip/content"
+    }
+   ]
+  },
+  {
+   "id": 23689174,
+   "date": "2026-11-21",
+   "licence": "cc-by-4.0",
+   "title": "Code for: Cooperative role screening biases transmission in temporal groups",
+   "files": []
+  },
+  {
+   "id": 24365611,
+   "date": "2026-11-19",
+   "licence": "cc-by-4.0",
+   "title": "Jitterx69/Closed-Form-Power-Allocation-Dataset: Code for Testing and Validating Numerical Results",
+   "files": [
+    {
+     "key": "Jitterx69/Closed-Form-Power-Allocation-Dataset-Dark-code.zip",
+     "size": 2150237,
+     "url": "https://zenodo.org/api/records/24365611/files/Jitterx69/Closed-Form-Power-Allocation-Dataset-Dark-code.zip/content"
+    }
+   ]
+  },
+  {
+   "id": 24341388,
+   "date": "2026-11-18",
+   "licence": "mit-license",
+   "title": "CaraAGallagher/ProcessBasedMarineMammalModels: v1.1.0: Added data sources reference list",
+   "files": [
+    {
+     "key": "CaraAGallagher/ProcessBasedMarineMammalModels-v1.1.0.zip",
+     "size": 15120015,
+     "url": "https://zenodo.org/api/records/24341388/files/CaraAGallagher/ProcessBasedMarineMammalModels-v1.1.0.zip/content"
+    }
+   ]
+  },
+  {
+   "id": 24148525,
+   "date": "2026-11-12",
+   "licence": "agpl-3.0-or-later",
+   "title": "BiblioCrossing: verificador de coherencia entre citas y referencias APA 7",
+   "files": [
+    {
+     "key": "alexescazu24-ship-it/apa7-citation-crossing-v1.3.0.zip",
+     "size": 153580,
+     "url": "https://zenodo.org/api/records/24148525/files/alexescazu24-ship-it/apa7-citation-crossing-v1.3.0.zip/content"
+    }
+   ]
+  },
+  {
+   "id": 23918638,
+   "date": "2026-11-04",
+   "licence": "apache2.0",
+   "title": "dutch-opendata-name-reader: Dutch first-name and surname lists from open data for name detection",
+   "files": [
+    {
+     "key": "dutch-opendata-name-reader-1.0.0.zip",
+     "size": 29392,
+     "url": "https://zenodo.org/api/records/23918638/files/dutch-opendata-name-reader-1.0.0.zip/content"
+    }
+   ]
+  },
+  {
+   "id": 23918628,
+   "date": "2026-11-04",
+   "licence": "apache2.0",
+   "title": "org-security-workflows: Security hooks and GitHub Actions checks for research repositories at the Amsterdam UMC",
+   "files": [
+    {
+     "key": "org-security-workflows-1.1.0.zip",
+     "size": 890703,
+     "url": "https://zenodo.org/api/records/23918628/files/org-security-workflows-1.1.0.zip/content"
+    }
+   ]
+  },
+  {
+   "id": 23975973,
+   "date": "2026-11-05",
+   "licence": "mit-license",
+   "title": "kutzun/reference_checker: v1.2.2",
+   "files": [
+    {
+     "key": "kutzun/reference_checker-v1.2.2.zip",
+     "size": 257590,
+     "url": "https://zenodo.org/api/records/23975973/files/kutzun/reference_checker-v1.2.2.zip/content"
+    }
+   ]
+  },
+  {
+   "id": 23753807,
+   "date": "2026-10-29",
+   "licence": "cc-by-4.0",
+   "title": "Replication Package: Commodity-Hedging Under Financial Repression — A Micro-founded Framework with Evidence from Tunisia's Olive Oil Sector",
+   "files": []
+  },
+  {
+   "id": 23599198,
+   "date": "2026-10-23",
+   "licence": "cc-by-4.0",
+   "title": "cms-dpoa/data-usage: 23-10-2026",
+   "files": [
+    {
+     "key": "cms-dpoa/data-usage-23-10-2026.zip",
+     "size": 4984471,
+     "url": "https://zenodo.org/api/records/23599198/files/cms-dpoa/data-usage-23-10-2026.zip/content"
+    }
+   ]
+  },
+  {
+   "id": 23378455,
+   "date": "2026-10-14",
+   "licence": "mit-license",
+   "title": "nathanaelbosch/TuePlots.jl: v0.4.0",
+   "files": [
+    {
+     "key": "nathanaelbosch/TuePlots.jl-v0.4.0.zip",
+     "size": 282127,
+     "url": "https://zenodo.org/api/records/23378455/files/nathanaelbosch/TuePlots.jl-v0.4.0.zip/content"
+    }
+   ]
+  },
+  {
+   "id": 23137781,
+   "date": "2026-10-04",
+   "licence": "mit-license",
+   "title": "Reproduction package for an analysis of laboratory medicine in public FDA authorization data (anonymized review copy)",
+   "files": []
+  },
+  {
+   "id": 22883954,
+   "date": "2026-09-22",
+   "licence": "mit-license",
+   "title": "CodeCarbonR: Track Energy Consumption and Carbon Emissions of R Code",
+   "files": [
+    {
+     "key": "beabock/CodeCarbonR-v0.1.1.zip",
+     "size": 171288,
+     "url": "https://zenodo.org/api/records/22883954/files/beabock/CodeCarbonR-v0.1.1.zip/content"
+    }
+   ]
+  },
+  {
+   "id": 22310192,
+   "date": "2026-09-04",
+   "licence": "mit-license",
+   "title": "NexusQuest: source snapshot and Windows build for peer review",
+   "files": []
+  },
+  {
+   "id": 22025656,
+   "date": "2026-08-20",
+   "licence": "cc-by-4.0",
+   "title": "Lean 4 formalization accompanying the paper \"Pod-Deployability in Kubernetes with Inter-Pod-Affinity Constraints is PSPACE-Complete\".",
+   "files": [
+    {
+     "key": "kubernetes-pod-deployability-lean-artifact.zip",
+     "size": 50331,
+     "url": "https://zenodo.org/api/records/22025656/files/kubernetes-pod-deployability-lean-artifact.zip/content"
+    }
+   ]
+  },
+  {
+   "id": 21900208,
+   "date": "2026-08-12",
+   "licence": "cc-by-4.0",
+   "title": "Artifact",
+   "files": [
+    {
+     "key": "artifact.tar.gz",
+     "size": 711450751,
+     "url": "https://zenodo.org/api/records/21900208/files/artifact.tar.gz/content"
+    },
+    {
+     "key": "license.txt",
+     "size": 899,
+     "url": "https://zenodo.org/api/records/21900208/files/license.txt/content"
+    }
+   ]
+  },
+  {
+   "id": 21855530,
+   "date": "2026-08-08",
+   "licence": "cc-by-4.0",
+   "title": "caedmon5/bibnow: v2.1.0 — duplicate detection, preprints, and accumulated mapping fixes",
+   "files": [
+    {
+     "key": "caedmon5/bibnow-v2.1.0.zip",
+     "size": 41470,
+     "url": "https://zenodo.org/api/records/21855530/files/caedmon5/bibnow-v2.1.0.zip/content"
+    }
+   ]
+  },
+  {
+   "id": 20838773,
+   "date": "2026-06-25",
+   "licence": "mit-license",
+   "title": "augchan42/king-wen-agi-framework: v2.2.0: Corrected references, added figures, fixed attribution",
+   "files": [
+    {
+     "key": "augchan42/king-wen-agi-framework-v2.2.0.zip",
+     "size": 1627531,
+     "url": "https://zenodo.org/api/records/20838773/files/augchan42/king-wen-agi-framework-v2.2.0.zip/content"
+    }
+   ]
+  },
+  {
+   "id": 19340120,
+   "date": "2026-03-30",
+   "licence": "cc-by-4.0",
+   "title": "Data and figures for the article Constrained versus Unconstrained Arboreal Growth: A Dynamical-Systems Model of Root Restriction, Impulsive Pruning, and Thigmomorphogenesis in Bonsai Cultivation",
+   "files": [
+    {
+     "key": "fig1_phase.pdf",
+     "size": 26560,
+     "url": "https://zenodo.org/api/records/19340120/files/fig1_phase.pdf/content"
+    },
+    {
+     "key": "fig2_timeseries.png",
+     "size": 53774,
+     "url": "https://zenodo.org/api/records/19340120/files/fig2_timeseries.png/content"
+    },
+    {
+     "key": "fig2_timeseries.pdf",
+     "size": 22523,
+     "url": "https://zenodo.org/api/records/19340120/files/fig2_timeseries.pdf/content"
+    },
+    {
+     "key": "fig4_scaling.png",
+     "size": 121390,
+     "url": "https://zenodo.org/api/records/19340120/files/fig4_scaling.png/content"
+    },
+    {
+     "key": "fig4_scaling.pdf",
+     "size": 38474,
+     "url": "https://zenodo.org/api/records/19340120/files/fig4_scaling.pdf/content"
+    },
+    {
+     "key": "fig1_phase.png",
+     "size": 80027,
+     "url": "https://zenodo.org/api/records/19340120/files/fig1_phase.png/content"
+    },
+    {
+     "key": "bonsai_sims.py",
+     "size": 14087,
+     "url": "https://zenodo.org/api/records/19340120/files/bonsai_sims.py/content"
+    },
+    {
+     "key": "fig3_pruning.pdf",
+     "size": 27620,
+     "url": "https://zenodo.org/api/records/19340120/files/fig3_pruning.pdf/content"
+    },
+    {
+     "key": "fig3_pruning.png",
+     "size": 78384,
+     "url": "https://zenodo.org/api/records/19340120/files/fig3_pruning.png/content"
+    }
+   ]
+  },
+  {
+   "id": 17631137,
+   "date": "2025-11-17",
+   "licence": "cc-by-4.0",
+   "title": "opencitations/ref-matcher: Ref-Matcher",
+   "files": [
+    {
+     "key": "opencitations/ref-matcher-v1.0.zip",
+     "size": 12338918,
+     "url": "https://zenodo.org/api/records/17631137/files/opencitations/ref-matcher-v1.0.zip/content"
+    }
+   ]
+  },
+  {
+   "id": 17595041,
+   "date": "2025-11-13",
+   "licence": "cc-by-4.0",
+   "title": "Oregon State University Superfund Research Center: Automated Python Publication Scraper",
+   "files": [
+    {
+     "key": "create_publication_scraper.py",
+     "size": 1906,
+     "url": "https://zenodo.org/api/records/17595041/files/create_publication_scraper.py/content"
+    },
+    {
+     "key": "requirements.txt",
+     "size": 95,
+     "url": "https://zenodo.org/api/records/17595041/files/requirements.txt/content"
+    },
+    {
+     "key": "README.md",
+     "size": 5005,
+     "url": "https://zenodo.org/api/records/17595041/files/README.md/content"
+    },
+    {
+     "key": "publication_scraper.py",
+     "size": 44064,
+     "url": "https://zenodo.org/api/records/17595041/files/publication_scraper.py/content"
+    }
+   ]
+  },
+  {
+   "id": 17418678,
+   "date": "2025-10-22",
+   "licence": "apache2.0",
+   "title": "Evidential Deep-Learning Emulator for Land Surface Models with Uncertainty Quantification and Seasonal Sensitivity Analysis",
+   "files": [
+    {
+     "key": "kachingasilwimba/clm5-lai-ppe-ednn-v1.0.0-zenodo.zip",
+     "size": 45673943,
+     "url": "https://zenodo.org/api/records/17418678/files/kachingasilwimba/clm5-lai-ppe-ednn-v1.0.0-zenodo.zip/content"
+    }
+   ]
+  },
+  {
+   "id": 15199546,
+   "date": "2025-04-11",
+   "licence": "cc-by-sa-4.0",
+   "title": "mgbilby/oga_src: initial oga_src release",
+   "files": [
+    {
+     "key": "mgbilby/oga_src-v0.2.0.zip",
+     "size": 761489280,
+     "url": "https://zenodo.org/api/records/15199546/files/mgbilby/oga_src-v0.2.0.zip/content"
+    }
+   ]
+  },
+  {
+   "id": 15002535,
+   "date": "2025-03-10",
+   "licence": "apache2.0",
+   "title": "qiskit-community/mps-to-circuit: v0.1.2",
+   "files": [
+    {
+     "key": "qiskit-community/mps-to-circuit-v0.1.2.zip",
+     "size": 54050,
+     "url": "https://zenodo.org/api/records/15002535/files/qiskit-community/mps-to-circuit-v0.1.2.zip/content"
+    }
+   ]
+  },
+  {
+   "id": 10370541,
+   "date": "2023-12-13",
+   "licence": "cc-by-4.0",
+   "title": "SchildCode/LiteraBot: v231212",
+   "files": [
+    {
+     "key": "SchildCode/LiteraBot-v231212.zip",
+     "size": 1099429,
+     "url": "https://zenodo.org/api/records/10370541/files/SchildCode/LiteraBot-v231212.zip/content"
+    }
+   ]
+  },
+  {
+   "id": 7293767,
+   "date": "2022-11-04",
+   "licence": "cc-by-4.0",
+   "title": "Aurora SDG Research Dashboard - including Build-Your-Own guide",
+   "files": [
+    {
+     "key": "Aurora-SDG-Research-Dashboard-v8.pbix",
+     "size": 872969864,
+     "url": "https://zenodo.org/api/records/7293767/files/Aurora-SDG-Research-Dashboard-v8.pbix/content"
+    },
+    {
+     "key": "Aurora SDG Research Dashboard - public-uncompressed.zip",
+     "size": 9965507696,
+     "url": "https://zenodo.org/api/records/7293767/files/Aurora%20SDG%20Research%20Dashboard%20-%20public-uncompressed.zip/content"
+    },
+    {
+     "key": "Build you own SDG dashboard.pdf",
+     "size": 1219375,
+     "url": "https://zenodo.org/api/records/7293767/files/Build%20you%20own%20SDG%20dashboard.pdf/content"
+    }
+   ]
+  },
+  {
+   "id": 5774256,
+   "date": "2021-12-11",
+   "licence": "cc-by-4.0",
+   "title": "Journal of Paper Conservation. CLS Stylesheet (for Bibliographical References)",
+   "files": [
+    {
+     "key": "taylor-and-francis-harvard-x-journal-of-paper-conservation.csl",
+     "size": 13952,
+     "url": "https://zenodo.org/api/records/5774256/files/taylor-and-francis-harvard-x-journal-of-paper-conservation.csl/content"
+    }
+   ]
+  },
+  {
+   "id": 5547470,
+   "date": "2021-10-04",
+   "licence": "other-closed",
+   "title": "Digitization of Robust Preemptive Task Networks: Experiments",
+   "files": [
+    {
+     "key": "fmtv2019_no_planner_merged_beta.prm",
+     "size": 23306,
+     "url": "https://zenodo.org/api/records/5547470/files/fmtv2019_no_planner_merged_beta.prm/content"
+    },
+    {
+     "key": "fmtv2019_no_planner_merged_gamma2.prm",
+     "size": 23336,
+     "url": "https://zenodo.org/api/records/5547470/files/fmtv2019_no_planner_merged_gamma2.prm/content"
+    },
+    {
+     "key": "LICENSE.txt",
+     "size": 730,
+     "url": "https://zenodo.org/api/records/5547470/files/LICENSE.txt/content"
+    }
+   ]
+  },
+  {
+   "id": 3887193,
+   "date": "2020-06-09",
+   "licence": "other-open",
+   "title": "Using LDA and Jensen-Shannon Distance (JSD) to group similar newspaper articles",
+   "files": [
+    {
+     "key": "soberbichler/Using-LDA-and-Jensen-Shannon-distance-to-separate-relevant-from-non-relevant-articles-v1.1.zip",
+     "size": 351243,
+     "url": "https://zenodo.org/api/records/3887193/files/soberbichler/Using-LDA-and-Jensen-Shannon-distance-to-separate-relevant-from-non-relevant-articles-v1.1.zip/content"
+    }
+   ]
+  },
+  {
+   "id": 1122823,
+   "date": "2018-04-06",
+   "licence": "eupl-1.1",
+   "title": "gCube ldap-export-servlet Maven Webapp",
+   "files": [
+    {
+     "key": "ldap-export-servlet-src.zip",
+     "size": 17465,
+     "url": "https://zenodo.org/api/records/1122823/files/ldap-export-servlet-src.zip/content"
+    }
+   ]
+  },
+  {
+   "id": 25574662,
+   "date": "2026-12-23",
+   "licence": "mit-license",
+   "title": "logssl: A Shared-Protocol Audit of Count Baselines and a Self-Supervised Sequence-Timing Model for Log Anomaly Detection (code and parsed data)",
+   "files": [
+    {
+     "key": "CITATION.cff",
+     "size": 1212,
+     "url": "https://zenodo.org/api/records/25574662/files/CITATION.cff/content"
+    },
+    {
+     "key": "manuscript_v18.tex",
+     "size": 48420,
+     "url": "https://zenodo.org/api/records/25574662/files/manuscript_v18.tex/content"
+    },
+    {
+     "key": "manuscript_logssl_v18.pdf",
+     "size": 310249,
+     "url": "https://zenodo.org/api/records/25574662/files/manuscript_logssl_v18.pdf/content"
+    }
+   ]
+  },
+  {
+   "id": 25543541,
+   "date": "2026-12-23",
+   "licence": "mit-license",
+   "title": "Knowledge specificity of item knowledge graphs in strong recommenders: code and results (anonymised for review)",
+   "files": [
+    {
+     "key": "support_analysis_part2.zip",
+     "size": 3600000,
+     "url": "https://zenodo.org/api/records/25543541/files/support_analysis_part2.zip/content"
+    },
+    {
+     "key": "support_analysis_part1.zip",
+     "size": 3600000,
+     "url": "https://zenodo.org/api/records/25543541/files/support_analysis_part1.zip/content"
+    },
+    {
+     "key": "support_analysis_part4.zip",
+     "size": 3593360,
+     "url": "https://zenodo.org/api/records/25543541/files/support_analysis_part4.zip/content"
+    },
+    {
+     "key": "support_analysis_part3.zip",
+     "size": 3600000,
+     "url": "https://zenodo.org/api/records/25543541/files/support_analysis_part3.zip/content"
+    },
+    {
+     "key": "README_DEPOSIT.txt",
+     "size": 3549,
+     "url": "https://zenodo.org/api/records/25543541/files/README_DEPOSIT.txt/content"
+    },
+    {
+     "key": "SHA256SUMS.txt",
+     "size": 538,
+     "url": "https://zenodo.org/api/records/25543541/files/SHA256SUMS.txt/content"
+    },
+    {
+     "key": "main_study.zip",
+     "size": 22545,
+     "url": "https://zenodo.org/api/records/25543541/files/main_study.zip/content"
+    }
+   ]
+  },
+  {
+   "id": 25437071,
+   "date": "2026-12-20",
+   "licence": "cc-by-4.0",
+   "title": "anhduchoang/BiblioVALOR: BiblioVALOR Software for Bibliometrics data cleaning, analysis, and interpretations",
+   "files": [
+    {
+     "key": "anhduchoang/BiblioVALOR-Bibliometrics.zip",
+     "size": 4410675,
+     "url": "https://zenodo.org/api/records/25437071/files/anhduchoang/BiblioVALOR-Bibliometrics.zip/content"
+    }
+   ]
+  },
+  {
+   "id": 25312700,
+   "date": "2026-12-17",
+   "licence": "mit-license",
+   "title": "Lean 4 Formalization of Cyclic Hamilton Cycle Decompositions of Carousel Tournaments (Complete Odd-Order Classification)",
+   "files": [
+    {
+     "key": "HABAI182/lean4-combinatorics-v2.0.3.zip",
+     "size": 666132,
+     "url": "https://zenodo.org/api/records/25312700/files/HABAI182/lean4-combinatorics-v2.0.3.zip/content"
+    }
+   ]
+  },
+  {
+   "id": 25249140,
+   "date": "2026-12-15",
+   "licence": "mit-license",
+   "title": "Excel workforce analytics workbook",
+   "files": [
+    {
+     "key": "workforce-analytics-excel.xlsx",
+     "size": 597489,
+     "url": "https://zenodo.org/api/records/25249140/files/workforce-analytics-excel.xlsx/content"
+    },
+    {
+     "key": "problem-statement-and-analysis-metrics.xlsx",
+     "size": 7416,
+     "url": "https://zenodo.org/api/records/25249140/files/problem-statement-and-analysis-metrics.xlsx/content"
+    }
+   ]
+  },
+  {
+   "id": 25218991,
+   "date": "2026-12-15",
+   "licence": "mit-license",
+   "title": "YinJian Scholarly MCP: Deterministic Academic Citation Verification, Retraction Auditing & BibTeX/GB/T 7714 Repair Server",
+   "files": [
+    {
+     "key": "yinjian-scholarly-mcp-0.1.1.zip",
+     "size": 26860,
+     "url": "https://zenodo.org/api/records/25218991/files/yinjian-scholarly-mcp-0.1.1.zip/content"
+    }
+   ]
+  },
+  {
+   "id": 25189756,
+   "date": "2026-12-14",
+   "licence": "cc-by-4.0",
+   "title": "Artifacts for \"Binding the Signature, Not the Name\"",
+   "files": [
+    {
+     "key": "oob1_for_thesis.zip",
+     "size": 32096,
+     "url": "https://zenodo.org/api/records/25189756/files/oob1_for_thesis.zip/content"
+    },
+    {
+     "key": "oob_testbed_phase3.zip",
+     "size": 16346381,
+     "url": "https://zenodo.org/api/records/25189756/files/oob_testbed_phase3.zip/content"
+    },
+    {
+     "key": "SHA256SUMS_git.txt",
+     "size": 258,
+     "url": "https://zenodo.org/api/records/25189756/files/SHA256SUMS_git.txt/content"
+    },
+    {
+     "key": "oob_06r_tamarin.zip",
+     "size": 7113,
+     "url": "https://zenodo.org/api/records/25189756/files/oob_06r_tamarin.zip/content"
+    },
+    {
+     "key": "iso15118.bundle",
+     "size": 14982452,
+     "url": "https://zenodo.org/api/records/25189756/files/iso15118.bundle/content"
+    },
+    {
+     "key": "review2_for_thesis.zip",
+     "size": 396166,
+     "url": "https://zenodo.org/api/records/25189756/files/review2_for_thesis.zip/content"
+    },
+    {
+     "key": "SHA256SUMS_bundles.txt",
+     "size": 977,
+     "url": "https://zenodo.org/api/records/25189756/files/SHA256SUMS_bundles.txt/content"
+    },
+    {
+     "key": "oob.bundle",
+     "size": 162373,
+     "url": "https://zenodo.org/api/records/25189756/files/oob.bundle/content"
+    },
+    {
+     "key": "batch5_for_thesis.zip",
+     "size": 193555,
+     "url": "https://zenodo.org/api/records/25189756/files/batch5_for_thesis.zip/content"
+    },
+    {
+     "key": "t4b_ch6_fullvalidation_for_thesis.zip",
+     "size": 310667,
+     "url": "https://zenodo.org/api/records/25189756/files/t4b_ch6_fullvalidation_for_thesis.zip/content"
+    },
+    {
+     "key": "oob_step4_tls.zip",
+     "size": 2908,
+     "url": "https://zenodo.org/api/records/25189756/files/oob_step4_tls.zip/content"
+    },
+    {
+     "key": "oob1b_for_thesis.zip",
+     "size": 24214,
+     "url": "https://zenodo.org/api/records/25189756/files/oob1b_for_thesis.zip/content"
+    },
+    {
+     "key": "plug-and-charge-relay-poc.bundle",
+     "size": 16073055,
+     "url": "https://zenodo.org/api/records/25189756/files/plug-and-charge-relay-poc.bundle/content"
+    },
+    {
+     "key": "oob_testbed_phase2.zip",
+     "size": 14614125,
+     "url": "https://zenodo.org/api/records/25189756/files/oob_testbed_phase2.zip/content"
+    },
+    {
+     "key": "oob_testbed_phase1.zip",
+     "size": 7228816,
+     "url": "https://zenodo.org/api/records/25189756/files/oob_testbed_phase1.zip/content"
+    },
+    {
+     "key": "pnc-evidence.tar.gz",
+     "size": 33164854,
+     "url": "https://zenodo.org/api/records/25189756/files/pnc-evidence.tar.gz/content"
+    }
+   ]
+  },
+  {
+   "id": 25146422,
+   "date": "2026-12-13",
+   "licence": "cc-by-4.0",
+   "title": "chrispeng703-design/heimao-text-reuse: V1.0",
+   "files": [
+    {
+     "key": "chrispeng703-design/heimao-text-reuse-project.zip",
+     "size": 808390,
+     "url": "https://zenodo.org/api/records/25146422/files/chrispeng703-design/heimao-text-reuse-project.zip/content"
+    }
+   ]
+  },
+  {
+   "id": 24836927,
+   "date": "2026-12-06",
+   "licence": "mit-license",
+   "title": "chemoqbit: reaction energetics on qubits, from molecular integrals to the instruction stream of an FPGA state-vector simulator, and the protein-misfolding studies built on it",
+   "files": [
+    {
+     "key": "chemoqbit-1.4.9.zip",
+     "size": 5803121,
+     "url": "https://zenodo.org/api/records/24836927/files/chemoqbit-1.4.9.zip/content"
+    }
+   ]
+  },
+  {
+   "id": 24852159,
+   "date": "2026-12-05",
+   "licence": "cc-by-4.0",
+   "title": "Anonymous Artifact: Contract-Violation-Driven Vulnerability Detection in Library Fuzzing (supplement to a paper submitted to IEEE TSE)",
+   "files": [
+    {
+     "key": "artifact.tar.gz",
+     "size": 303072,
+     "url": "https://zenodo.org/api/records/24852159/files/artifact.tar.gz/content"
+    }
+   ]
+  },
+  {
+   "id": 24771233,
+   "date": "2026-12-03",
+   "licence": "mit-license",
+   "title": "Management Research Notes: A File-Based Academic Knowledge Base for Management and Business Sustainability Research",
+   "files": []
+  },
+  {
+   "id": 24711366,
+   "date": "2026-12-02",
+   "licence": null,
+   "title": "Reproducibility materials for \"An Empirical Study on the Rebound Effect in Shipping under a Mandatory Efficiency Standard\"",
+   "files": []
+  },
+  {
+   "id": 24735576,
+   "date": "2026-12-02",
+   "licence": "mit-license",
+   "title": "Label-free calibration certificates and outcome-label requirements in multi-source probabilistic fusion: code, verification and decision-support software",
+   "files": []
+  },
+  {
+   "id": 24727460,
+   "date": "2026-12-01",
+   "licence": "cc-by-4.0",
+   "title": "alimen2048/theatre-of-loneliness: v1.1.4: Response in the meeting",
+   "files": [
+    {
+     "key": "alimen2048/theatre-of-loneliness-v1.1.4.zip",
+     "size": 250249,
+     "url": "https://zenodo.org/api/records/24727460/files/alimen2048/theatre-of-loneliness-v1.1.4.zip/content"
+    }
+   ]
+  },
+  {
+   "id": 24561703,
+   "date": "2026-11-26",
+   "licence": "cc-by-4.0",
+   "title": "Reproducibility deposit for manuscript QST-106113: a fixed-point FPGA engine for tree-state entanglement coefficients",
+   "files": []
+  },
+  {
+   "id": 24439797,
+   "date": "2026-11-22",
+   "licence": null,
+   "title": "Code and simulation outputs for a spatial agent-based virtual experiment on segregation, bridging networks and symptom-burden distributions (version 1.0.0)",
+   "files": [
+    {
+     "key": "Health_ABM_code_data_v1.0.0.zip",
+     "size": 66645730,
+     "url": "https://zenodo.org/api/records/24439797/files/Health_ABM_code_data_v1.0.0.zip/content"
+    }
+   ]
+  },
+  {
+   "id": 24431171,
+   "date": "2026-11-22",
+   "licence": "mit-license",
+   "title": "Continued-fraction certificates for Sokal's Conjecture 2: code and data",
+   "files": [
+    {
+     "key": "paper3_code_record_v6_d19a348c51577a1b.zip",
+     "size": 202133,
+     "url": "https://zenodo.org/api/records/24431171/files/paper3_code_record_v6_d19a348c51577a1b.zip/content"
+    }
+   ]
+  },
+  {
+   "id": 24426952,
+   "date": "2026-11-21",
+   "licence": "cc-by-4.0",
+   "title": "Replication package: How long do the repositories of the Brazilian public organizations in GitHub's government directory stay active? A survival analysis",
+   "files": [
+    {
+     "key": "replication-package.zip",
+     "size": 2376698,
+     "url": "https://zenodo.org/api/records/24426952/files/replication-package.zip/content"
+    }
+   ]
+  },
+  {
+   "id": 24248923,
+   "date": "2026-11-15",
+   "licence": "mit-license",
+   "title": "Artifact deposit – Same Judgments, Different Conclusions: A Cluster-Aware Measurement Protocol for Pairwise LLM-as-a-Judge Evaluation in RAG",
+   "files": [
+    {
+     "key": "GADMEC_IPM_deposit_anonymous_v3.zip",
+     "size": 4341958,
+     "url": "https://zenodo.org/api/records/24248923/files/GADMEC_IPM_deposit_anonymous_v3.zip/content"
+    }
+   ]
+  },
+  {
+   "id": 24199303,
+   "date": "2026-11-13",
+   "licence": "mit-license",
+   "title": "Exposure-adjusted recording of heat-stroke deaths across Indian states, 2014-2024: code and data",
+   "files": [
+    {
+     "key": "hssling/india-heat-death-recording-v1.0.2.zip",
+     "size": 35202834,
+     "url": "https://zenodo.org/api/records/24199303/files/hssling/india-heat-death-recording-v1.0.2.zip/content"
+    }
+   ]
+  },
+  {
+   "id": 24193029,
+   "date": "2026-11-13",
+   "licence": "cc-by-4.0",
+   "title": "EvoReq Supplementary Materials",
+   "files": [
+    {
+     "key": "EvoReq-anonymous-artifact.zip",
+     "size": 7855793,
+     "url": "https://zenodo.org/api/records/24193029/files/EvoReq-anonymous-artifact.zip/content"
+    }
+   ]
+  },
+  {
+   "id": 24052798,
+   "date": "2026-11-08",
+   "licence": "mit-license",
+   "title": "CAVAR transliteration candidate generator",
+   "files": [
+    {
+     "key": "askar-makipov/cavar-transliteration-v0.1.0.zip",
+     "size": 21917,
+     "url": "https://zenodo.org/api/records/24052798/files/askar-makipov/cavar-transliteration-v0.1.0.zip/content"
+    }
+   ]
+  },
+  {
+   "id": 24050367,
+   "date": "2026-11-08",
+   "licence": "cc-by-4.0",
+   "title": "Database annotation bias and network centrality can manufacture a false \"key component\" narrative: the Yiyi Fuzi San–rheumatic heart disease case",
+   "files": [
+    {
+     "key": "YiyiFuzi_RHD_audit_v1.0.0_20261108.zip",
+     "size": 1651391,
+     "url": "https://zenodo.org/api/records/24050367/files/YiyiFuzi_RHD_audit_v1.0.0_20261108.zip/content"
+    }
+   ]
+  },
+  {
+   "id": 24025847,
+   "date": "2026-11-07",
+   "licence": "cc-by-nc-sa-4.0",
+   "title": "A provenance-to-deployment audit of physical-unit shortcuts in manufacturing condition monitoring",
+   "files": [
+    {
+     "key": "ESM_2.zip",
+     "size": 28919273,
+     "url": "https://zenodo.org/api/records/24025847/files/ESM_2.zip/content"
+    }
+   ]
+  },
+  {
+   "id": 23941199,
+   "date": "2026-11-04",
+   "licence": "cc-by-4.0",
+   "title": "English Comprehension Twins: AI-scaffolded adaptive reading practice for undergraduates",
+   "files": [
+    {
+     "key": "English-Comprehension-Twins-v1.0.0 (1).zip",
+     "size": 203058,
+     "url": "https://zenodo.org/api/records/23941199/files/English-Comprehension-Twins-v1.0.0%20(1).zip/content"
+    }
+   ]
+  },
+  {
+   "id": 23887053,
+   "date": "2026-11-02",
+   "licence": "mit-license",
+   "title": "Artefacts for \"Reported, accepted, adjudicated: field-grounded contract controls for ready-mixed concrete supply\": Hyperledger Fabric PoC (r6, r7), anonymised expert-review package and comparison gate run",
+   "files": [
+    {
+     "key": "LICENSE-CC-BY-4.0.txt",
+     "size": 1779,
+     "url": "https://zenodo.org/api/records/23887053/files/LICENSE-CC-BY-4.0.txt/content"
+    },
+    {
+     "key": "LICENSE-MIT.txt",
+     "size": 1088,
+     "url": "https://zenodo.org/api/records/23887053/files/LICENSE-MIT.txt/content"
+    },
+    {
+     "key": "LICENSES.md",
+     "size": 1872,
+     "url": "https://zenodo.org/api/records/23887053/files/LICENSES.md/content"
+    },
+    {
+     "key": "README.md",
+     "size": 6443,
+     "url": "https://zenodo.org/api/records/23887053/files/README.md/content"
+    },
+    {
+     "key": "comparison-gate_2026-10-31.zip",
+     "size": 211413,
+     "url": "https://zenodo.org/api/records/23887053/files/comparison-gate_2026-10-31.zip/content"
+    },
+    {
+     "key": "expert-review-pkg_2026-10-29.zip",
+     "size": 1144461,
+     "url": "https://zenodo.org/api/records/23887053/files/expert-review-pkg_2026-10-29.zip/content"
+    },
+    {
+     "key": "fabric-poc_r6_2026-09-06.zip",
+     "size": 157058,
+     "url": "https://zenodo.org/api/records/23887053/files/fabric-poc_r6_2026-09-06.zip/content"
+    },
+    {
+     "key": "fabric-poc_r7_2026-10-29.zip",
+     "size": 2249659,
+     "url": "https://zenodo.org/api/records/23887053/files/fabric-poc_r7_2026-10-29.zip/content"
+    },
+    {
+     "key": "CITATION.cff",
+     "size": 1814,
+     "url": "https://zenodo.org/api/records/23887053/files/CITATION.cff/content"
+    }
+   ]
+  },
+  {
+   "id": 23875928,
+   "date": "2026-11-02",
+   "licence": "mit-license",
+   "title": "Analysis and figure code for Evaluating training-data diagnostics in single-cell perturbation prediction benchmarks",
+   "files": [
+    {
+     "key": "Software_Release_Readme.md",
+     "size": 1289,
+     "url": "https://zenodo.org/api/records/23875928/files/Software_Release_Readme.md/content"
+    },
+    {
+     "key": "Paper06_Code_v1.0.0.zip",
+     "size": 491634,
+     "url": "https://zenodo.org/api/records/23875928/files/Paper06_Code_v1.0.0.zip/content"
+    },
+    {
+     "key": "Archive_SHA256.csv",
+     "size": 445,
+     "url": "https://zenodo.org/api/records/23875928/files/Archive_SHA256.csv/content"
+    }
+   ]
+  },
+  {
+   "id": 23761472,
+   "date": "2026-10-29",
+   "licence": "cc-by-4.0",
+   "title": "KnowGuard: replication package (code and anonymized data)",
+   "files": [
+    {
+     "key": "KnowGuard_replication_zenodo.zip",
+     "size": 171763,
+     "url": "https://zenodo.org/api/records/23761472/files/KnowGuard_replication_zenodo.zip/content"
+    }
+   ]
+  },
+  {
+   "id": 23692352,
+   "date": "2026-10-27",
+   "licence": "mit-license",
+   "title": "Replication package for 'When Vulnerability Benchmarks Reward Long Functions: A Validity Audit of BigVul, DiverseVul and PrimeVul'",
+   "files": []
+  },
+  {
+   "id": 23648045,
+   "date": "2026-10-25",
+   "licence": "cc-by-4.0",
+   "title": "Replication package: How long do the GitHub repositories of Brazilian public organizations stay active? A survival analysis of a government directory",
+   "files": [
+    {
+     "key": "replication-package.zip",
+     "size": 2446070,
+     "url": "https://zenodo.org/api/records/23648045/files/replication-package.zip/content"
+    }
+   ]
+  },
+  {
+   "id": 23623700,
+   "date": "2026-10-24",
+   "licence": "gpl-3.0-or-later",
+   "title": "bibliolatam: Latin American Bibliographic Data Adapters for 'bibliometrix'",
+   "files": [
+    {
+     "key": "BRAN-Org/bibliolatam-v1.0.0.zip",
+     "size": 453216,
+     "url": "https://zenodo.org/api/records/23623700/files/BRAN-Org/bibliolatam-v1.0.0.zip/content"
+    }
+   ]
+  },
+  {
+   "id": 23597711,
+   "date": "2026-10-23",
+   "licence": "cc-by-4.0",
+   "title": "An Artifact for \"Beyond Patched Functions in Vulnerability-Affected Version Identification\"",
+   "files": [
+    {
+     "key": "2026-10-24-v1.zip",
+     "size": 714422,
+     "url": "https://zenodo.org/api/records/23597711/files/2026-10-24-v1.zip/content"
+    }
+   ]
+  },
+  {
+   "id": 23560412,
+   "date": "2026-10-22",
+   "licence": "cc-by-4.0",
+   "title": "Risk-aware crack instance segmentation — reviewer artifact",
+   "files": [
+    {
+     "key": "reviewer_artifact_full.zip.003",
+     "size": 83886080,
+     "url": "https://zenodo.org/api/records/23560412/files/reviewer_artifact_full.zip.003/content"
+    },
+    {
+     "key": "HOW_TO_EXTRACT.txt",
+     "size": 554,
+     "url": "https://zenodo.org/api/records/23560412/files/HOW_TO_EXTRACT.txt/content"
+    },
+    {
+     "key": "reviewer_artifact_full.zip.004",
+     "size": 83886080,
+     "url": "https://zenodo.org/api/records/23560412/files/reviewer_artifact_full.zip.004/content"
+    },
+    {
+     "key": "reviewer_artifact_full.zip.005",
+     "size": 62501574,
+     "url": "https://zenodo.org/api/records/23560412/files/reviewer_artifact_full.zip.005/content"
+    },
+    {
+     "key": "reviewer_artifact_full.zip.001",
+     "size": 83886080,
+     "url": "https://zenodo.org/api/records/23560412/files/reviewer_artifact_full.zip.001/content"
+    },
+    {
+     "key": "reviewer_artifact_full.zip.002",
+     "size": 83886080,
+     "url": "https://zenodo.org/api/records/23560412/files/reviewer_artifact_full.zip.002/content"
+    }
+   ]
+  },
+  {
+   "id": 23351017,
+   "date": "2026-10-13",
+   "licence": "cc-by-nc-nd-4.0",
+   "title": "CD9: BFUT Full Functional Code Deposit",
+   "files": [
+    {
+     "key": "CD9 BFUT Full Functional Code Deposit.zip",
+     "size": 1880482,
+     "url": "https://zenodo.org/api/records/23351017/files/CD9%20BFUT%20Full%20Functional%20Code%20Deposit.zip/content"
+    }
+   ]
+  },
+  {
+   "id": 23085211,
+   "date": "2026-10-01",
+   "licence": "cc-by-4.0",
+   "title": "Afromag AMA Citation Generator: Open-Source Academic Formatting Tool",
+   "files": [
+    {
+     "key": "afromag-ama-citation-tool.zip",
+     "size": 2363,
+     "url": "https://zenodo.org/api/records/23085211/files/afromag-ama-citation-tool.zip/content"
+    }
+   ]
+  },
+  {
+   "id": 23029430,
+   "date": "2026-09-29",
+   "licence": "cc-by-4.0",
+   "title": "Replication Package for Kripke-Guided Surveyor-Implementer Experiments",
+   "files": [
+    {
+     "key": "code.zip",
+     "size": 33798,
+     "url": "https://zenodo.org/api/records/23029430/files/code.zip/content"
+    }
+   ]
+  },
+  {
+   "id": 23005518,
+   "date": "2026-09-28",
+   "licence": "cc-by-4.0",
+   "title": "Replication Package for ADD",
+   "files": [
+    {
+     "key": "ADD-reproduction.zip",
+     "size": 30332492,
+     "url": "https://zenodo.org/api/records/23005518/files/ADD-reproduction.zip/content"
+    }
+   ]
+  },
+  {
+   "id": 22831517,
+   "date": "2026-09-18",
+   "licence": "cc-by-4.0",
+   "title": "Anonymized Reproducibility Package for Adaptive Project Decision-Making under Deep Uncertainty",
+   "files": [
+    {
+     "key": "Reproducibility Package.zip",
+     "size": 7934198,
+     "url": "https://zenodo.org/api/records/22831517/files/Reproducibility%20Package.zip/content"
+    }
+   ]
+  },
+  {
+   "id": 22773740,
+   "date": "2026-09-15",
+   "licence": "cc-by-4.0",
+   "title": "Anonymous reproducibility package for double-blind peer review of an urban climate housing reconstruction study",
+   "files": [
+    {
+     "key": "Reproducibility Package.zip",
+     "size": 5205204,
+     "url": "https://zenodo.org/api/records/22773740/files/Reproducibility%20Package.zip/content"
+    }
+   ]
+  },
+  {
+   "id": 22636071,
+   "date": "2026-09-07",
+   "licence": "cc-by-4.0",
+   "title": "Neither too conservative nor too liberal: routing R×C tables of independence to the most efficient valid test (m02e) -- Reproducibility deposit",
+   "files": [
+    {
+     "key": "m02e_rxc_achieved_size_v1.0.30.zip",
+     "size": 6016292,
+     "url": "https://zenodo.org/api/records/22636071/files/m02e_rxc_achieved_size_v1.0.30.zip/content"
+    }
+   ]
+  },
+  {
+   "id": 22150672,
+   "date": "2026-08-28",
+   "licence": "mit-license",
+   "title": "Analysis code for: A contactless waiting-area observation layer delivered by minimally trained observers in a low-acuity emergency department: a prospective feasibility study",
+   "files": [
+    {
+     "key": "README.md",
+     "size": 5989,
+     "url": "https://zenodo.org/api/records/22150672/files/README.md/content"
+    },
+    {
+     "key": "Zenodo_deposit_v2.zip",
+     "size": 34036,
+     "url": "https://zenodo.org/api/records/22150672/files/Zenodo_deposit_v2.zip/content"
+    }
+   ]
+  },
+  {
+   "id": 22063273,
+   "date": "2026-08-23",
+   "licence": "cc-by-4.0",
+   "title": "evandeilton/gkwreg: gkwreg 2.1.17",
+   "files": [
+    {
+     "key": "evandeilton/gkwreg-v2.1.17.zip",
+     "size": 10095062,
+     "url": "https://zenodo.org/api/records/22063273/files/evandeilton/gkwreg-v2.1.17.zip/content"
+    }
+   ]
+  },
+  {
+   "id": 22011073,
+   "date": "2026-08-19",
+   "licence": "apache2.0",
+   "title": "yadein: a staggered multimodal personal record with publication withheld by default",
+   "files": [
+    {
+     "key": "yadein-20260819T102655Z.tar.gz",
+     "size": 56196,
+     "url": "https://zenodo.org/api/records/22011073/files/yadein-20260819T102655Z.tar.gz/content"
+    }
+   ]
+  },
+  {
+   "id": 21882548,
+   "date": "2026-08-11",
+   "licence": "apache2.0",
+   "title": "Anonymous Replication Package for FastMR",
+   "files": [
+    {
+     "key": "SANER-Anonymous-Replication-v1.zip",
+     "size": 1212390,
+     "url": "https://zenodo.org/api/records/21882548/files/SANER-Anonymous-Replication-v1.zip/content"
+    }
+   ]
+  },
+  {
+   "id": 21772925,
+   "date": "2026-08-03",
+   "licence": "cc-by-4.0",
+   "title": "GeoFractal IJGIS Reproducibility Package (Anonymous)",
+   "files": [
+    {
+     "key": "geofractal-ijgis-anonymous-20260803.SHA256SUMS",
+     "size": 215,
+     "url": "https://zenodo.org/api/records/21772925/files/geofractal-ijgis-anonymous-20260803.SHA256SUMS/content"
+    },
+    {
+     "key": "geofractal-ijgis-anonymous-20260803.zip",
+     "size": 23321773,
+     "url": "https://zenodo.org/api/records/21772925/files/geofractal-ijgis-anonymous-20260803.zip/content"
+    },
+    {
+     "key": "geofractal-ijgis-anonymous-20260803.tar.gz",
+     "size": 22082090,
+     "url": "https://zenodo.org/api/records/21772925/files/geofractal-ijgis-anonymous-20260803.tar.gz/content"
+    }
+   ]
+  },
+  {
+   "id": 21724342,
+   "date": "2026-07-31",
+   "licence": "mit-license",
+   "title": "Analysis code for: Early Mobility Trajectories and 28-Day Mortality in Critically Ill Patients",
+   "files": [
+    {
+     "key": "cyhero428/early-mobility-trajectories-mimic-iv-v1.1.0.zip",
+     "size": 38484,
+     "url": "https://zenodo.org/api/records/21724342/files/cyhero428/early-mobility-trajectories-mimic-iv-v1.1.0.zip/content"
+    }
+   ]
+  },
+  {
+   "id": 21491515,
+   "date": "2026-07-22",
+   "licence": "cc-by-4.0",
+   "title": "Low-Cost Assessment Analytics for Indonesian Primary Numeracy: Code and Tools",
+   "files": [
+    {
+     "key": "Low_Cost_Assessment_Analytics.zip",
+     "size": 60387,
+     "url": "https://zenodo.org/api/records/21491515/files/Low_Cost_Assessment_Analytics.zip/content"
+    }
+   ]
+  },
+  {
+   "id": 21356440,
+   "date": "2026-07-14",
+   "licence": "mit-license",
+   "title": "Less Is More: Next Point-of-Interest Benchmarks Reward Returning, and a Counter Is Hard to Beat",
+   "files": [
+    {
+     "key": "Laswell1551/less-is-more-nextpoi-1.1.zip",
+     "size": 20385621,
+     "url": "https://zenodo.org/api/records/21356440/files/Laswell1551/less-is-more-nextpoi-1.1.zip/content"
+    }
+   ]
+  },
+  {
+   "id": 21218044,
+   "date": "2026-07-06",
+   "licence": "apache2.0",
+   "title": "WhereIsTom520/openMegatron: OpenMegatron v1.3.0",
+   "files": [
+    {
+     "key": "WhereIsTom520/openMegatron-v1.3.0.zip",
+     "size": 1366084,
+     "url": "https://zenodo.org/api/records/21218044/files/WhereIsTom520/openMegatron-v1.3.0.zip/content"
+    }
+   ]
+  },
+  {
+   "id": 21096093,
+   "date": "2026-07-01",
+   "licence": "cc-by-4.0",
+   "title": "From Organizational Coupling to Operational Early Warnings for Microservice Architectural Degradation: A Multi-System Study",
+   "files": [
+    {
+     "key": "anonymous_oc_early_warning_artifact.zip",
+     "size": 34110885,
+     "url": "https://zenodo.org/api/records/21096093/files/anonymous_oc_early_warning_artifact.zip/content"
+    }
+   ]
+  },
+  {
+   "id": 20555787,
+   "date": "2026-06-05",
+   "licence": "apgl-v3",
+   "title": "AIDeR Author IDentifier Reconciler",
+   "files": [
+    {
+     "key": "openaire/author-name-matcher-v0.1.1.zip",
+     "size": 26914,
+     "url": "https://zenodo.org/api/records/20555787/files/openaire/author-name-matcher-v0.1.1.zip/content"
+    }
+   ]
+  },
+  {
+   "id": 19342353,
+   "date": "2026-03-31",
+   "licence": "cc-by-4.0",
+   "title": "stscl/tEDM: tEDM 1.3",
+   "files": [
+    {
+     "key": "stscl/tEDM-v1.3.zip",
+     "size": 2668143,
+     "url": "https://zenodo.org/api/records/19342353/files/stscl/tEDM-v1.3.zip/content"
+    }
+   ]
+  },
+  {
+   "id": 18311229,
+   "date": "2026-01-20",
+   "licence": "cc-by-4.0",
+   "title": "IntervalSHAP",
+   "files": [
+    {
+     "key": "intervalSHAP.zip",
+     "size": 45972134,
+     "url": "https://zenodo.org/api/records/18311229/files/intervalSHAP.zip/content"
+    }
+   ]
+  },
+  {
+   "id": 16058876,
+   "date": "2025-07-17",
+   "licence": "mit-license",
+   "title": "Software Name Disambiguation Tool: SONAD",
+   "files": [
+    {
+     "key": "Software-Disambiguation-main.zip",
+     "size": 322748458,
+     "url": "https://zenodo.org/api/records/16058876/files/Software-Disambiguation-main.zip/content"
+    },
+    {
+     "key": "SONAD presentation.pptx",
+     "size": 7479746,
+     "url": "https://zenodo.org/api/records/16058876/files/SONAD%20presentation.pptx/content"
+    }
+   ]
+  }
+ ]
+}

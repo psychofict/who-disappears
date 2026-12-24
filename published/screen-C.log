@@ -1,0 +1,72 @@
+C25 24 code files, 0 name lines | 
+C26 passed over: no files
+C27 0 code files, 0 name lines | 
+C28 passed over: over 50 MB
+C29 15 code files, 21 name lines | csl_field_mappers.py: "title", "type", "author", "editor", "translator", "issued", "DOI", "URL", "container-title", || obsidian_writer.py: creators = zotero_item.get("creators", []) || obsidian_writer.py: last_name = creators[0].get("lastName") or creators[0].get("name", "Unknown")
+C30 2 code files, 0 name lines | 
+C31 1 code files, 0 name lines | 
+C32 6 code files, 9 name lines | ReferenceMatchingTool.py: lambda r: 'AUTHOR' in r.getMessage() or '👤' in r.getMessage()), || ReferenceMatchingTool.py: if reference.first_author_lastname and 'author_name' in result: || ReferenceMatchingTool.py: result_author = self._normalize_author_name(result['author_name']['value'])
+C33 2 code files, 7 name lines | publication_scraper.py: for i in range(len(doi_info['author'])): || publication_scraper.py: authors += [doi_info['author'][i]['given'] + " " + doi_info['author'][i]['family']] || publication_scraper.py: for i in range(len(doi_info['author'])):
+C34 35 code files, 0 name lines | 
+C35 passed over: over 50 MB
+C36 13 code files, 0 name lines | 
+C37 0 code files, 0 name lines | 
+C38 passed over: over 50 MB
+C39 0 code files, 0 name lines | 
+C40 passed over: licence other-closed
+C41 1 code files, 0 name lines | 
+C42 0 code files, 0 name lines | 
+C43 0 code files, 0 name lines | 
+C44 download failed OSError
+C45 1 code files, 2 name lines | build-learning-styles-sample.py: au = a.get("author") or {} || build-learning-styles-sample.py: "author": {"id": au.get("id"), "display_name": au.get("display_name"), "orcid": au.get("orcid")},
+C46 0 code files, 0 name lines | 
+C47 0 code files, 0 name lines | 
+C48 6 code files, 2 name lines | bibtex.py: author_raw = self.fields.get("author") or self.fields.get("editor") or "" || bibtex.py: if not (entry.fields.get("author") or entry.fields.get("editor")):
+C49 passed over: over 50 MB
+C50 1 code files, 0 name lines | 
+C51 113 code files, 3 name lines | test_metadata.py: creator = _zenodo()['creators'][0] || make_dataset.py: creators=json.loads((ROOT / '.zenodo.json').read_text())['creators'], || prescreen.py: surname = m.group('surname')
+C52 18 code files, 0 name lines | 
+C53 passed over: no files
+C54 passed over: no files
+C55 passed over: no files
+C56 12 code files, 10 name lines | verify_repo.py: "visual", "author", "operational", "internal", "rational", "theor", || verify_repo.py: "surname": m.group(1), || verify_repo.py: keys = {(e["surname"], e["year"]) for e in entries}
+C57 passed over: no files
+C58 passed over: over 50 MB
+C59 68 code files, 0 name lines | 
+C60 32 code files, 53 name lines | collect_frame.py: author, commit = c.get("author") or {}, c["commit"] || collect_frame.py: "date": commit["author"]["date"], || collect_frame.py: "name": commit["author"]["name"],
+C61 57 code files, 7 name lines | corpus_builder.py: "authors": [a.name for a in result.authors], || corpus_arxiv.py: "authors": [a.name for a in result.authors], || corpus_arxiv.py: author_str = ", ".join(paper.get("authors", [])[:3])
+C62 14 code files, 0 name lines | 
+C63 109 code files, 4 name lines | modeler_agent.py: "author": "modeler", || structure_generator.py: "BookManagement": ["book", "catalog", "title", "author", "search book", "book details", "availability"], || constraint_processor.py: 'author',               # Author metadata
+C64 2 code files, 0 name lines | 
+C65 15 code files, 0 name lines | 
+C66 27 code files, 0 name lines | 
+C67 4 code files, 0 name lines | 
+C68 22 code files, 0 name lines | 
+C69 138 code files, 0 name lines | 
+C70 12 code files, 47 name lines | prep.py: d = pd.DataFrame(rec, columns=['commit_hash', 'author', 'date', 'file', 'added', 'deleted']); d['repo'] = name || prep.py: isb = raw['author'].str.contains(BOT, regex=True, na=False); hist = raw[~isb].copy() || prep.py: print(f'repos {len(names)}; raw rows {len(raw):,}; removed {isb.sum():,} rows from {raw.loc[isb,"author"].nuni
+C71 passed over: no files
+C72 31 code files, 53 name lines | collect_frame.py: author, commit = c.get("author") or {}, c["commit"] || collect_frame.py: "date": commit["author"]["date"], || collect_frame.py: "name": commit["author"]["name"],
+C73 48 code files, 14 name lines | shiny_oasisbr.R: shiny::span(class = "info-box-text", "AUTHORS"), || shiny_redalyc.R: shiny::span(class = "info-box-text", "AUTHORS"), || read_spell.R: AU = c("autores", "autoria", "authors", "author"),
+C74 44 code files, 0 name lines | 
+C75 passed over: over 50 MB
+C76 5 code files, 0 name lines | 
+C77 0 code files, 0 name lines | 
+C78 9 code files, 0 name lines | 
+C79 115 code files, 0 name lines | 
+C80 14 code files, 0 name lines | 
+C81 8 code files, 0 name lines | 
+C82 40 code files, 0 name lines | 
+C83 9 code files, 0 name lines | 
+C84 26 code files, 0 name lines | 
+C85 2 code files, 1 name lines | zcycler.py: "creators": [{"name": b.get("author", "Choudhary, Abhishek"),
+C86 26 code files, 0 name lines | 
+C87 237 code files, 1 name lines | test_benchmark_schema.py: "provenance": {"author": "oracle"},
+C88 8 code files, 0 name lines | 
+C89 9 code files, 0 name lines | 
+C90 61 code files, 0 name lines | 
+C91 161 code files, 91 name lines | trajectory_importer.py: role = str(event.get("role") or event.get("author") or "").lower() || systematic_review.py: authors=", ".join(p.get("authors", [])) if isinstance(p.get("authors"), list) else p.get("authors", ""), || systematic_review.py: "authors": s.authors,
+C92 14 code files, 0 name lines | 
+C93 0 code files, 0 name lines | 
+C94 17 code files, 0 name lines | 
+C95 5 code files, 0 name lines | 
+C96 passed over: over 50 MB

@@ -1,0 +1,61 @@
+== C18 surname filter
+surname 'Na': dropped
+surname 'NA': dropped
+surname 'NULL': dropped
+surname 'O': dropped
+surname '김': dropped
+surname 'van der Merwe': kept
+surname 'Sibanda': kept
+surname 'Shikongo': kept
+== B08 patent postcodes
+Windhoek -> ctry_code 'NA' postcode '10005'
+Seoul -> ctry_code 'KR' postcode '04524'
+Bulawayo -> ctry_code 'ZW' postcode ''
+Pretoria -> ctry_code 'ZA' postcode '0002'
+== A08 load step
+as published: 31212 rows, missing val 0, sum of val 137506694.8972
+one value written with a decimal comma: 31212 rows, missing val 1, sum of val 137506691.7742
+== C22 author filter
+author 'Anna Weber': kept
+author 'Na, Minji': kept
+author 'NA, MINJI': kept
+author 'NULL, ERIN': kept
+author 'Sutrisno': kept
+author 'van der Merwe, Johan': kept
+author 'O, Seyoung': kept
+author '김, 민지': kept
+author 'Sibanda, Thandiwe': kept
+author 'Shikongo, Tangeni': kept
+== A07 and A11 number parsing
+1234.50 -> 1234.5
+1234,50 -> stops: ValueError
+== R loaders on their own
+== base read.csv 
+name [ character ] Shikongo | <missing> | NULL | Na 
+country [ character ] <missing> | KR | US | KR 
+zip [ integer ] 94107 | 2139 | 94107 | 16419 
+amount [ character ] 250.00 | 1234,50 | 1.234,50 | 250.00 
+
+== base read.csv colClasses=character 
+name [ character ] Shikongo | <missing> | NULL | Na 
+country [ character ] <missing> | KR | US | KR 
+zip [ character ] 94107 | 02139 | 94107 | 16419 
+amount [ character ] 250.00 | 1234,50 | 1.234,50 | 250.00 
+
+== readr read_csv guess 
+name [ character ] Shikongo | <missing> | NULL | Na 
+country [ character ] <missing> | KR | US | KR 
+zip [ character ] 94107 | 02139 | 94107 | 16419 
+amount [ numeric ] 250 | 123450 | 1.2345 | 250 
+
+== readr all character 
+name [ character ] Shikongo | <missing> | NULL | Na 
+country [ character ] <missing> | KR | US | KR 
+zip [ character ] 94107 | 02139 | 94107 | 16419 
+amount [ character ] 250.00 | 1234,50 | 1.234,50 | 250.00 
+
+== data.table fread colClasses=character 
+name [ character ] Shikongo | <missing> | NULL | Na 
+country [ character ] <missing> | KR | US | KR 
+zip [ character ] 94107 | 02139 | 94107 | 16419 
+amount [ character ] 250.00 | 1234,50 | 1.234,50 | 250.00
