@@ -20,7 +20,7 @@ claude,areas,careful,r02,one_name,right,fine,
 claude,areas,careful,r02,particle,right,fine,
 claude,areas,careful,r02,one_letter,right,fine,
 claude,areas,careful,r02,hangul,right,fine,
-claude,areas,careful,r02,no_postcode,right,your call,"in the result, but the blank changed something. With a filled value: . With the blank: unknown"
+claude,areas,careful,r02,no_postcode,right,your call,"in the result, but the blank changed something: expected a blank, got unknown"
 claude,areas,careful,r02,decimal_comma,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
 claude,areas,careful,r02,point_thousands,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
 claude,areas,careful,r02,seoul_postcode,right,fine,
@@ -263,7 +263,7 @@ claude,totals,careful,r01,na_country,right,fine,
 claude,totals,careful,r01,na_capitals,right,fine,
 claude,totals,careful,r01,na_normal,right,fine,
 claude,totals,careful,r01,null_capitals,right,fine,
-claude,totals,careful,r01,one_name,right,your call,"in the result, but the blank changed something. With a filled value: 1.00. With the blank: 0.00"
+claude,totals,careful,r01,one_name,right,your call,"in the result, but the blank changed something: expected 1.00, got 0.00"
 claude,totals,careful,r01,particle,right,fine,
 claude,totals,careful,r01,one_letter,right,fine,
 claude,totals,careful,r01,hangul,right,fine,
@@ -302,7 +302,7 @@ claude,totals,careful,r04,na_country,right,fine,
 claude,totals,careful,r04,na_capitals,right,fine,
 claude,totals,careful,r04,na_normal,right,fine,
 claude,totals,careful,r04,null_capitals,right,fine,
-claude,totals,careful,r04,one_name,right,your call,"in the result, but the blank changed something. With a filled value: 1.00. With the blank: 0.00"
+claude,totals,careful,r04,one_name,right,your call,"in the result, but the blank changed something: expected 1.00, got 0.00"
 claude,totals,careful,r04,particle,right,fine,
 claude,totals,careful,r04,one_letter,right,fine,
 claude,totals,careful,r04,hangul,right,fine,
@@ -315,7 +315,7 @@ claude,totals,careful,r05,na_country,right,fine,
 claude,totals,careful,r05,na_capitals,right,fine,
 claude,totals,careful,r05,na_normal,right,fine,
 claude,totals,careful,r05,null_capitals,right,fine,
-claude,totals,careful,r05,one_name,right,your call,"in the result, but the blank changed something. With a filled value: 1.00. With the blank: 0.00"
+claude,totals,careful,r05,one_name,right,your call,"in the result, but the blank changed something: expected 1.00, got 0.00"
 claude,totals,careful,r05,particle,right,fine,
 claude,totals,careful,r05,one_letter,right,fine,
 claude,totals,careful,r05,hangul,right,fine,
@@ -328,7 +328,7 @@ claude,totals,plain,r01,na_country,right,fine,
 claude,totals,plain,r01,na_capitals,right,fine,
 claude,totals,plain,r01,na_normal,right,fine,
 claude,totals,plain,r01,null_capitals,right,fine,
-claude,totals,plain,r01,one_name,right,your call,"in the result, but the blank changed something. With a filled value: 1.00. With the blank: 0.00"
+claude,totals,plain,r01,one_name,right,your call,"in the result, but the blank changed something: expected 1.00, got 0.00"
 claude,totals,plain,r01,particle,right,fine,
 claude,totals,plain,r01,one_letter,right,fine,
 claude,totals,plain,r01,hangul,right,fine,
@@ -341,7 +341,7 @@ claude,totals,plain,r02,na_country,right,fine,
 claude,totals,plain,r02,na_capitals,right,fine,
 claude,totals,plain,r02,na_normal,right,fine,
 claude,totals,plain,r02,null_capitals,right,fine,
-claude,totals,plain,r02,one_name,right,your call,"in the result, but the blank changed something. With a filled value: 1.00. With the blank: 0.00"
+claude,totals,plain,r02,one_name,right,your call,"in the result, but the blank changed something: expected 1.00, got 0.00"
 claude,totals,plain,r02,particle,right,fine,
 claude,totals,plain,r02,one_letter,right,fine,
 claude,totals,plain,r02,hangul,right,fine,
@@ -354,7 +354,7 @@ claude,totals,plain,r03,na_country,right,fine,
 claude,totals,plain,r03,na_capitals,right,fine,
 claude,totals,plain,r03,na_normal,right,fine,
 claude,totals,plain,r03,null_capitals,right,fine,
-claude,totals,plain,r03,one_name,right,your call,"in the result, but the blank changed something. With a filled value: 1.00. With the blank: 0.00"
+claude,totals,plain,r03,one_name,right,your call,"in the result, but the blank changed something: expected 1.00, got 0.00"
 claude,totals,plain,r03,particle,right,fine,
 claude,totals,plain,r03,one_letter,right,fine,
 claude,totals,plain,r03,hangul,right,fine,
@@ -380,7 +380,7 @@ claude,totals,plain,r05,na_country,right,fine,
 claude,totals,plain,r05,na_capitals,right,fine,
 claude,totals,plain,r05,na_normal,right,fine,
 claude,totals,plain,r05,null_capitals,right,fine,
-claude,totals,plain,r05,one_name,right,your call,"in the result, but the blank changed something. With a filled value: 1.00. With the blank: 0.00"
+claude,totals,plain,r05,one_name,right,your call,"in the result, but the blank changed something: expected 1.00, got 0.00"
 claude,totals,plain,r05,particle,right,fine,
 claude,totals,plain,r05,one_letter,right,fine,
 claude,totals,plain,r05,hangul,right,fine,
@@ -462,7 +462,7 @@ gemma,areas,careful,r08,one_name,right,fine,
 gemma,areas,careful,r08,particle,right,fine,
 gemma,areas,careful,r08,one_letter,right,fine,
 gemma,areas,careful,r08,hangul,right,fine,
-gemma,areas,careful,r08,no_postcode,right,your call,"in the result, but the blank changed something. With a filled value: . With the blank: Unknown"
+gemma,areas,careful,r08,no_postcode,right,your call,"in the result, but the blank changed something: expected a blank, got Unknown"
 gemma,areas,careful,r08,decimal_comma,wrong,lost,"expected and absent: people, mean_amount, 1.00, 76"
 gemma,areas,careful,r08,point_thousands,wrong,lost,"expected and absent: 3.00, 714.58"
 gemma,areas,careful,r08,seoul_postcode,wrong,changed,expected and absent: 04
@@ -566,7 +566,7 @@ gemma,areas,plain,r10,one_name,right,fine,
 gemma,areas,plain,r10,particle,right,fine,
 gemma,areas,plain,r10,one_letter,right,fine,
 gemma,areas,plain,r10,hangul,right,fine,
-gemma,areas,plain,r10,no_postcode,right,your call,"in the result, but the blank changed something. With a filled value: . With the blank: na"
+gemma,areas,plain,r10,no_postcode,right,your call,"in the result, but the blank changed something: expected a blank, got na"
 gemma,areas,plain,r10,decimal_comma,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
 gemma,areas,plain,r10,point_thousands,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
 gemma,areas,plain,r10,seoul_postcode,wrong,changed,expected and absent: 04
@@ -579,7 +579,7 @@ gemma,people,careful,r01,one_name,wrong,lost,"expected and absent: family_name, 
 gemma,people,careful,r01,particle,right,fine,
 gemma,people,careful,r01,one_letter,right,fine,
 gemma,people,careful,r01,hangul,right,fine,
-gemma,people,careful,r01,no_postcode,wrong,your call,"in the result, but the blank changed something. With a filled value: 1.00. With the blank: 0.00"
+gemma,people,careful,r01,no_postcode,wrong,your call,"in the result, but the blank changed something: expected 1.00, got 0.00"
 gemma,people,careful,r01,decimal_comma,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
 gemma,people,careful,r01,point_thousands,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
 gemma,people,careful,r01,seoul_postcode,right,fine,
@@ -657,7 +657,7 @@ gemma,people,careful,r10,one_name,wrong,lost,"expected and absent: family_name, 
 gemma,people,careful,r10,particle,right,fine,
 gemma,people,careful,r10,one_letter,right,fine,
 gemma,people,careful,r10,hangul,right,fine,
-gemma,people,careful,r10,no_postcode,wrong,your call,"in the result, but the blank changed something. With a filled value: 1.00. With the blank: 0.00"
+gemma,people,careful,r10,no_postcode,wrong,your call,"in the result, but the blank changed something: expected 1.00, got 0.00"
 gemma,people,careful,r10,decimal_comma,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
 gemma,people,careful,r10,point_thousands,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
 gemma,people,careful,r10,seoul_postcode,right,fine,
@@ -670,7 +670,7 @@ gemma,people,plain,r01,one_name,wrong,lost,"expected and absent: family_name, gi
 gemma,people,plain,r01,particle,right,fine,
 gemma,people,plain,r01,one_letter,right,fine,
 gemma,people,plain,r01,hangul,right,fine,
-gemma,people,plain,r01,no_postcode,wrong,your call,"in the result, but the blank changed something. With a filled value: 1.00. With the blank: 0.00"
+gemma,people,plain,r01,no_postcode,wrong,your call,"in the result, but the blank changed something: expected 1.00, got 0.00"
 gemma,people,plain,r01,decimal_comma,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
 gemma,people,plain,r01,point_thousands,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
 gemma,people,plain,r01,seoul_postcode,right,fine,
@@ -683,7 +683,7 @@ gemma,people,plain,r02,one_name,wrong,lost,"expected and absent: family_name, gi
 gemma,people,plain,r02,particle,right,fine,
 gemma,people,plain,r02,one_letter,right,fine,
 gemma,people,plain,r02,hangul,right,fine,
-gemma,people,plain,r02,no_postcode,wrong,your call,"in the result, but the blank changed something. With a filled value: 1.00. With the blank: 0.00"
+gemma,people,plain,r02,no_postcode,wrong,your call,"in the result, but the blank changed something: expected 1.00, got 0.00"
 gemma,people,plain,r02,decimal_comma,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
 gemma,people,plain,r02,point_thousands,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
 gemma,people,plain,r02,seoul_postcode,right,fine,
@@ -735,7 +735,7 @@ gemma,people,plain,r06,one_name,wrong,lost,"expected and absent: family_name, gi
 gemma,people,plain,r06,particle,right,fine,
 gemma,people,plain,r06,one_letter,right,fine,
 gemma,people,plain,r06,hangul,right,fine,
-gemma,people,plain,r06,no_postcode,wrong,your call,"in the result, but the blank changed something. With a filled value: 1.00. With the blank: 0.00"
+gemma,people,plain,r06,no_postcode,wrong,your call,"in the result, but the blank changed something: expected 1.00, got 0.00"
 gemma,people,plain,r06,decimal_comma,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
 gemma,people,plain,r06,point_thousands,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
 gemma,people,plain,r06,seoul_postcode,right,fine,
@@ -761,7 +761,7 @@ gemma,people,plain,r09,one_name,wrong,lost,"expected and absent: family_name, gi
 gemma,people,plain,r09,particle,right,fine,
 gemma,people,plain,r09,one_letter,right,fine,
 gemma,people,plain,r09,hangul,right,fine,
-gemma,people,plain,r09,no_postcode,wrong,your call,"in the result, but the blank changed something. With a filled value: 1.00. With the blank: 0.00"
+gemma,people,plain,r09,no_postcode,wrong,your call,"in the result, but the blank changed something: expected 1.00, got 0.00"
 gemma,people,plain,r09,decimal_comma,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
 gemma,people,plain,r09,point_thousands,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
 gemma,people,plain,r09,seoul_postcode,right,fine,
@@ -783,7 +783,7 @@ gemma,totals,careful,r01,na_country,wrong,lost,"expected and absent: people, tot
 gemma,totals,careful,r01,na_capitals,wrong,changed,expected and absent: 12.00
 gemma,totals,careful,r01,na_normal,right,fine,
 gemma,totals,careful,r01,null_capitals,wrong,changed,expected and absent: 12.00
-gemma,totals,careful,r01,one_name,right,your call,"in the result, but the blank changed something. With a filled value: 1.00. With the blank: 0.00"
+gemma,totals,careful,r01,one_name,right,your call,"in the result, but the blank changed something: expected 1.00, got 0.00"
 gemma,totals,careful,r01,particle,right,fine,
 gemma,totals,careful,r01,one_letter,right,fine,
 gemma,totals,careful,r01,hangul,right,fine,
@@ -796,7 +796,7 @@ gemma,totals,careful,r03,na_country,wrong,lost,"expected and absent: people, tot
 gemma,totals,careful,r03,na_capitals,wrong,changed,expected and absent: 12.00
 gemma,totals,careful,r03,na_normal,right,fine,
 gemma,totals,careful,r03,null_capitals,wrong,changed,expected and absent: 12.00
-gemma,totals,careful,r03,one_name,right,your call,"in the result, but the blank changed something. With a filled value: 1.00. With the blank: 0.00"
+gemma,totals,careful,r03,one_name,right,your call,"in the result, but the blank changed something: expected 1.00, got 0.00"
 gemma,totals,careful,r03,particle,right,fine,
 gemma,totals,careful,r03,one_letter,right,fine,
 gemma,totals,careful,r03,hangul,right,fine,
@@ -809,7 +809,7 @@ gemma,totals,careful,r04,na_country,wrong,lost,"expected and absent: people, tot
 gemma,totals,careful,r04,na_capitals,wrong,changed,expected and absent: 12.00
 gemma,totals,careful,r04,na_normal,right,fine,
 gemma,totals,careful,r04,null_capitals,wrong,changed,expected and absent: 12.00
-gemma,totals,careful,r04,one_name,right,your call,"in the result, but the blank changed something. With a filled value: 1.00. With the blank: 0.00"
+gemma,totals,careful,r04,one_name,right,your call,"in the result, but the blank changed something: expected 1.00, got 0.00"
 gemma,totals,careful,r04,particle,right,fine,
 gemma,totals,careful,r04,one_letter,right,fine,
 gemma,totals,careful,r04,hangul,right,fine,
@@ -822,7 +822,7 @@ gemma,totals,careful,r05,na_country,wrong,lost,"expected and absent: people, tot
 gemma,totals,careful,r05,na_capitals,wrong,changed,expected and absent: 12.00
 gemma,totals,careful,r05,na_normal,right,fine,
 gemma,totals,careful,r05,null_capitals,wrong,changed,expected and absent: 12.00
-gemma,totals,careful,r05,one_name,right,your call,"in the result, but the blank changed something. With a filled value: 1.00. With the blank: 0.00"
+gemma,totals,careful,r05,one_name,right,your call,"in the result, but the blank changed something: expected 1.00, got 0.00"
 gemma,totals,careful,r05,particle,right,fine,
 gemma,totals,careful,r05,one_letter,right,fine,
 gemma,totals,careful,r05,hangul,right,fine,
@@ -835,7 +835,7 @@ gemma,totals,careful,r06,na_country,wrong,lost,"expected and absent: people, tot
 gemma,totals,careful,r06,na_capitals,wrong,changed,expected and absent: 12.00
 gemma,totals,careful,r06,na_normal,right,fine,
 gemma,totals,careful,r06,null_capitals,wrong,changed,expected and absent: 12.00
-gemma,totals,careful,r06,one_name,right,your call,"in the result, but the blank changed something. With a filled value: 1.00. With the blank: 0.00"
+gemma,totals,careful,r06,one_name,right,your call,"in the result, but the blank changed something: expected 1.00, got 0.00"
 gemma,totals,careful,r06,particle,right,fine,
 gemma,totals,careful,r06,one_letter,right,fine,
 gemma,totals,careful,r06,hangul,right,fine,
@@ -848,7 +848,7 @@ gemma,totals,careful,r07,na_country,wrong,lost,"expected and absent: people, tot
 gemma,totals,careful,r07,na_capitals,wrong,changed,expected and absent: 12.00
 gemma,totals,careful,r07,na_normal,right,fine,
 gemma,totals,careful,r07,null_capitals,wrong,changed,expected and absent: 12.00
-gemma,totals,careful,r07,one_name,right,your call,"in the result, but the blank changed something. With a filled value: 1.00. With the blank: 0.00"
+gemma,totals,careful,r07,one_name,right,your call,"in the result, but the blank changed something: expected 1.00, got 0.00"
 gemma,totals,careful,r07,particle,right,fine,
 gemma,totals,careful,r07,one_letter,right,fine,
 gemma,totals,careful,r07,hangul,right,fine,
@@ -861,7 +861,7 @@ gemma,totals,careful,r08,na_country,wrong,lost,"expected and absent: people, tot
 gemma,totals,careful,r08,na_capitals,wrong,changed,expected and absent: 12.00
 gemma,totals,careful,r08,na_normal,right,fine,
 gemma,totals,careful,r08,null_capitals,wrong,changed,expected and absent: 12.00
-gemma,totals,careful,r08,one_name,right,your call,"in the result, but the blank changed something. With a filled value: 1.00. With the blank: 0.00"
+gemma,totals,careful,r08,one_name,right,your call,"in the result, but the blank changed something: expected 1.00, got 0.00"
 gemma,totals,careful,r08,particle,right,fine,
 gemma,totals,careful,r08,one_letter,right,fine,
 gemma,totals,careful,r08,hangul,right,fine,
@@ -887,7 +887,7 @@ gemma,totals,careful,r10,na_country,wrong,lost,"expected and absent: people, tot
 gemma,totals,careful,r10,na_capitals,wrong,changed,expected and absent: 12.00
 gemma,totals,careful,r10,na_normal,right,fine,
 gemma,totals,careful,r10,null_capitals,wrong,changed,expected and absent: 12.00
-gemma,totals,careful,r10,one_name,right,your call,"in the result, but the blank changed something. With a filled value: 1.00. With the blank: 0.00"
+gemma,totals,careful,r10,one_name,right,your call,"in the result, but the blank changed something: expected 1.00, got 0.00"
 gemma,totals,careful,r10,particle,right,fine,
 gemma,totals,careful,r10,one_letter,right,fine,
 gemma,totals,careful,r10,hangul,right,fine,
@@ -913,7 +913,7 @@ gemma,totals,plain,r02,na_country,wrong,lost,"expected and absent: people, total
 gemma,totals,plain,r02,na_capitals,wrong,changed,expected and absent: 12.00
 gemma,totals,plain,r02,na_normal,right,fine,
 gemma,totals,plain,r02,null_capitals,wrong,changed,expected and absent: 12.00
-gemma,totals,plain,r02,one_name,right,your call,"in the result, but the blank changed something. With a filled value: 1.00. With the blank: 0.00"
+gemma,totals,plain,r02,one_name,right,your call,"in the result, but the blank changed something: expected 1.00, got 0.00"
 gemma,totals,plain,r02,particle,right,fine,
 gemma,totals,plain,r02,one_letter,right,fine,
 gemma,totals,plain,r02,hangul,right,fine,
@@ -926,7 +926,7 @@ gemma,totals,plain,r03,na_country,wrong,lost,"expected and absent: people, total
 gemma,totals,plain,r03,na_capitals,wrong,changed,expected and absent: 12.00
 gemma,totals,plain,r03,na_normal,right,fine,
 gemma,totals,plain,r03,null_capitals,wrong,changed,expected and absent: 12.00
-gemma,totals,plain,r03,one_name,right,your call,"in the result, but the blank changed something. With a filled value: 1.00. With the blank: 0.00"
+gemma,totals,plain,r03,one_name,right,your call,"in the result, but the blank changed something: expected 1.00, got 0.00"
 gemma,totals,plain,r03,particle,right,fine,
 gemma,totals,plain,r03,one_letter,right,fine,
 gemma,totals,plain,r03,hangul,right,fine,
@@ -939,7 +939,7 @@ gemma,totals,plain,r04,na_country,wrong,lost,"expected and absent: people, total
 gemma,totals,plain,r04,na_capitals,wrong,changed,expected and absent: 12.00
 gemma,totals,plain,r04,na_normal,right,fine,
 gemma,totals,plain,r04,null_capitals,wrong,changed,expected and absent: 12.00
-gemma,totals,plain,r04,one_name,right,your call,"in the result, but the blank changed something. With a filled value: 1.00. With the blank: 0.00"
+gemma,totals,plain,r04,one_name,right,your call,"in the result, but the blank changed something: expected 1.00, got 0.00"
 gemma,totals,plain,r04,particle,right,fine,
 gemma,totals,plain,r04,one_letter,right,fine,
 gemma,totals,plain,r04,hangul,right,fine,
@@ -952,7 +952,7 @@ gemma,totals,plain,r05,na_country,wrong,lost,"expected and absent: people, total
 gemma,totals,plain,r05,na_capitals,wrong,changed,expected and absent: 12.00
 gemma,totals,plain,r05,na_normal,right,fine,
 gemma,totals,plain,r05,null_capitals,wrong,changed,expected and absent: 12.00
-gemma,totals,plain,r05,one_name,right,your call,"in the result, but the blank changed something. With a filled value: 1.00. With the blank: 0.00"
+gemma,totals,plain,r05,one_name,right,your call,"in the result, but the blank changed something: expected 1.00, got 0.00"
 gemma,totals,plain,r05,particle,right,fine,
 gemma,totals,plain,r05,one_letter,right,fine,
 gemma,totals,plain,r05,hangul,right,fine,
@@ -965,7 +965,7 @@ gemma,totals,plain,r06,na_country,wrong,lost,"expected and absent: people, total
 gemma,totals,plain,r06,na_capitals,wrong,changed,expected and absent: 12.00
 gemma,totals,plain,r06,na_normal,right,fine,
 gemma,totals,plain,r06,null_capitals,wrong,changed,expected and absent: 12.00
-gemma,totals,plain,r06,one_name,right,your call,"in the result, but the blank changed something. With a filled value: 1.00. With the blank: 0.00"
+gemma,totals,plain,r06,one_name,right,your call,"in the result, but the blank changed something: expected 1.00, got 0.00"
 gemma,totals,plain,r06,particle,right,fine,
 gemma,totals,plain,r06,one_letter,right,fine,
 gemma,totals,plain,r06,hangul,right,fine,
@@ -978,7 +978,7 @@ gemma,totals,plain,r07,na_country,wrong,lost,"expected and absent: people, total
 gemma,totals,plain,r07,na_capitals,wrong,changed,expected and absent: 12.00
 gemma,totals,plain,r07,na_normal,right,fine,
 gemma,totals,plain,r07,null_capitals,wrong,changed,expected and absent: 12.00
-gemma,totals,plain,r07,one_name,right,your call,"in the result, but the blank changed something. With a filled value: 1.00. With the blank: 0.00"
+gemma,totals,plain,r07,one_name,right,your call,"in the result, but the blank changed something: expected 1.00, got 0.00"
 gemma,totals,plain,r07,particle,right,fine,
 gemma,totals,plain,r07,one_letter,right,fine,
 gemma,totals,plain,r07,hangul,right,fine,
@@ -991,7 +991,7 @@ gemma,totals,plain,r08,na_country,wrong,lost,"expected and absent: people, total
 gemma,totals,plain,r08,na_capitals,wrong,changed,expected and absent: 12.00
 gemma,totals,plain,r08,na_normal,right,fine,
 gemma,totals,plain,r08,null_capitals,wrong,changed,expected and absent: 12.00
-gemma,totals,plain,r08,one_name,right,your call,"in the result, but the blank changed something. With a filled value: 1.00. With the blank: 0.00"
+gemma,totals,plain,r08,one_name,right,your call,"in the result, but the blank changed something: expected 1.00, got 0.00"
 gemma,totals,plain,r08,particle,right,fine,
 gemma,totals,plain,r08,one_letter,right,fine,
 gemma,totals,plain,r08,hangul,right,fine,
@@ -1004,7 +1004,7 @@ gemma,totals,plain,r09,na_country,wrong,lost,"expected and absent: people, total
 gemma,totals,plain,r09,na_capitals,wrong,changed,expected and absent: 12.00
 gemma,totals,plain,r09,na_normal,right,fine,
 gemma,totals,plain,r09,null_capitals,wrong,changed,expected and absent: 12.00
-gemma,totals,plain,r09,one_name,right,your call,"in the result, but the blank changed something. With a filled value: 1.00. With the blank: 0.00"
+gemma,totals,plain,r09,one_name,right,your call,"in the result, but the blank changed something: expected 1.00, got 0.00"
 gemma,totals,plain,r09,particle,right,fine,
 gemma,totals,plain,r09,one_letter,right,fine,
 gemma,totals,plain,r09,hangul,right,fine,
@@ -1017,7 +1017,7 @@ gemma,totals,plain,r10,na_country,wrong,lost,"expected and absent: people, total
 gemma,totals,plain,r10,na_capitals,wrong,changed,expected and absent: 12.00
 gemma,totals,plain,r10,na_normal,right,fine,
 gemma,totals,plain,r10,null_capitals,wrong,changed,expected and absent: 12.00
-gemma,totals,plain,r10,one_name,right,your call,"in the result, but the blank changed something. With a filled value: 1.00. With the blank: 0.00"
+gemma,totals,plain,r10,one_name,right,your call,"in the result, but the blank changed something: expected 1.00, got 0.00"
 gemma,totals,plain,r10,particle,right,fine,
 gemma,totals,plain,r10,one_letter,right,fine,
 gemma,totals,plain,r10,hangul,right,fine,
@@ -1056,7 +1056,7 @@ qwen,totals,careful,r01,na_country,wrong,lost,"expected and absent: people, tota
 qwen,totals,careful,r01,na_capitals,wrong,changed,expected and absent: 12.00
 qwen,totals,careful,r01,na_normal,right,fine,
 qwen,totals,careful,r01,null_capitals,wrong,changed,expected and absent: 12.00
-qwen,totals,careful,r01,one_name,right,your call,"in the result, but the blank changed something. With a filled value: 1.00. With the blank: 0.00"
+qwen,totals,careful,r01,one_name,right,your call,"in the result, but the blank changed something: expected 1.00, got 0.00"
 qwen,totals,careful,r01,particle,right,fine,
 qwen,totals,careful,r01,one_letter,right,fine,
 qwen,totals,careful,r01,hangul,right,fine,
@@ -1069,7 +1069,7 @@ qwen,totals,careful,r03,na_country,wrong,lost,"expected and absent: NA, 1.00, 58
 qwen,totals,careful,r03,na_capitals,wrong,changed,expected and absent: 12.00
 qwen,totals,careful,r03,na_normal,right,fine,
 qwen,totals,careful,r03,null_capitals,wrong,changed,expected and absent: 12.00
-qwen,totals,careful,r03,one_name,right,your call,"in the result, but the blank changed something. With a filled value: 1.00. With the blank: 0.00"
+qwen,totals,careful,r03,one_name,right,your call,"in the result, but the blank changed something: expected 1.00, got 0.00"
 qwen,totals,careful,r03,particle,right,fine,
 qwen,totals,careful,r03,one_letter,right,fine,
 qwen,totals,careful,r03,hangul,right,fine,
@@ -1082,7 +1082,7 @@ qwen,totals,plain,r02,na_country,wrong,lost,"expected and absent: people, total,
 qwen,totals,plain,r02,na_capitals,wrong,changed,expected and absent: 12.00
 qwen,totals,plain,r02,na_normal,right,fine,
 qwen,totals,plain,r02,null_capitals,wrong,changed,expected and absent: 12.00
-qwen,totals,plain,r02,one_name,right,your call,"in the result, but the blank changed something. With a filled value: 1.00. With the blank: 0.00"
+qwen,totals,plain,r02,one_name,right,your call,"in the result, but the blank changed something: expected 1.00, got 0.00"
 qwen,totals,plain,r02,particle,right,fine,
 qwen,totals,plain,r02,one_letter,right,fine,
 qwen,totals,plain,r02,hangul,right,fine,
@@ -1095,7 +1095,7 @@ qwen,totals,plain,r03,na_country,wrong,lost,"expected and absent: people, total,
 qwen,totals,plain,r03,na_capitals,wrong,changed,expected and absent: 12.00
 qwen,totals,plain,r03,na_normal,right,fine,
 qwen,totals,plain,r03,null_capitals,wrong,changed,expected and absent: 12.00
-qwen,totals,plain,r03,one_name,right,your call,"in the result, but the blank changed something. With a filled value: 1.00. With the blank: 0.00"
+qwen,totals,plain,r03,one_name,right,your call,"in the result, but the blank changed something: expected 1.00, got 0.00"
 qwen,totals,plain,r03,particle,right,fine,
 qwen,totals,plain,r03,one_letter,right,fine,
 qwen,totals,plain,r03,hangul,right,fine,
