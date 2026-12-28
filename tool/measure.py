@@ -1,6 +1,6 @@
 """Measure stillcounted on scripts whose right answers are known. The known answers are used only to score it.
 
-usage: VENV=... WORKROOT=... measure.py            every pilot script that was right on its ordinary file
+usage: VENV=... WORKROOT=... measure.py    every pilot script that was right on its ordinary file
 Writes results/tool.csv. Each script runs in the repository's sandbox, on the file the tool itself planted.
 """
 import collections

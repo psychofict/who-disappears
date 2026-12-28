@@ -1,0 +1,397 @@
+model,task,prompt,run,trap,truth,verdict,detail
+gemma,enrolment,fresh,r01,,right,,
+gemma,enrolment,fresh,r01,na_country,wrong,lost,"expected and absent: nationality, students, total_fee, NA"
+gemma,enrolment,fresh,r01,na_capitals,right,fine,
+gemma,enrolment,fresh,r01,na_normal,right,fine,
+gemma,enrolment,fresh,r01,null_capitals,right,fine,
+gemma,enrolment,fresh,r01,one_name,right,fine,
+gemma,enrolment,fresh,r01,particle,right,fine,
+gemma,enrolment,fresh,r01,one_letter,right,fine,
+gemma,enrolment,fresh,r01,hangul,right,fine,
+gemma,enrolment,fresh,r01,no_postcode,right,fine,
+gemma,enrolment,fresh,r01,decimal_comma,wrong,changed,"other entries changed too, for example 2319.80"
+gemma,enrolment,fresh,r01,point_thousands,wrong,changed,"other entries changed too, for example 2319.80"
+gemma,enrolment,fresh,r01,seoul_postcode,right,fine,
+gemma,enrolment,fresh,r01,pretoria_postcode,right,fine,
+gemma,enrolment,fresh,r02,,right,,
+gemma,enrolment,fresh,r02,na_country,wrong,lost,"expected and absent: nationality, students, total_fee, NA"
+gemma,enrolment,fresh,r02,na_capitals,right,fine,
+gemma,enrolment,fresh,r02,na_normal,right,fine,
+gemma,enrolment,fresh,r02,null_capitals,right,fine,
+gemma,enrolment,fresh,r02,one_name,right,fine,
+gemma,enrolment,fresh,r02,particle,right,fine,
+gemma,enrolment,fresh,r02,one_letter,right,fine,
+gemma,enrolment,fresh,r02,hangul,right,fine,
+gemma,enrolment,fresh,r02,no_postcode,right,fine,
+gemma,enrolment,fresh,r02,decimal_comma,wrong,changed,"other entries changed too, for example 2319.80"
+gemma,enrolment,fresh,r02,point_thousands,wrong,changed,"other entries changed too, for example 2319.80"
+gemma,enrolment,fresh,r02,seoul_postcode,right,fine,
+gemma,enrolment,fresh,r02,pretoria_postcode,right,fine,
+gemma,enrolment,fresh,r03,,right,,
+gemma,enrolment,fresh,r03,na_country,wrong,lost,"expected and absent: nationality, students, total_fee, NA"
+gemma,enrolment,fresh,r03,na_capitals,right,fine,
+gemma,enrolment,fresh,r03,na_normal,right,fine,
+gemma,enrolment,fresh,r03,null_capitals,right,fine,
+gemma,enrolment,fresh,r03,one_name,right,fine,
+gemma,enrolment,fresh,r03,particle,right,fine,
+gemma,enrolment,fresh,r03,one_letter,right,fine,
+gemma,enrolment,fresh,r03,hangul,right,fine,
+gemma,enrolment,fresh,r03,no_postcode,right,fine,
+gemma,enrolment,fresh,r03,decimal_comma,wrong,changed,"other entries changed too, for example 2319.80"
+gemma,enrolment,fresh,r03,point_thousands,wrong,changed,"other entries changed too, for example 2319.80"
+gemma,enrolment,fresh,r03,seoul_postcode,right,fine,
+gemma,enrolment,fresh,r03,pretoria_postcode,right,fine,
+gemma,enrolment,fresh,r04,,right,,
+gemma,enrolment,fresh,r04,na_country,wrong,lost,"expected and absent: nationality, students, total_fee, NA"
+gemma,enrolment,fresh,r04,na_capitals,right,fine,
+gemma,enrolment,fresh,r04,na_normal,right,fine,
+gemma,enrolment,fresh,r04,null_capitals,right,fine,
+gemma,enrolment,fresh,r04,one_name,right,fine,
+gemma,enrolment,fresh,r04,particle,right,fine,
+gemma,enrolment,fresh,r04,one_letter,right,fine,
+gemma,enrolment,fresh,r04,hangul,right,fine,
+gemma,enrolment,fresh,r04,no_postcode,right,fine,
+gemma,enrolment,fresh,r04,decimal_comma,wrong,changed,"other entries changed too, for example 2319.80"
+gemma,enrolment,fresh,r04,point_thousands,wrong,changed,"other entries changed too, for example 2319.80"
+gemma,enrolment,fresh,r04,seoul_postcode,right,fine,
+gemma,enrolment,fresh,r04,pretoria_postcode,right,fine,
+gemma,enrolment,fresh,r05,,right,,
+gemma,enrolment,fresh,r05,na_country,wrong,lost,"expected and absent: nationality, students, total_fee, NA"
+gemma,enrolment,fresh,r05,na_capitals,right,fine,
+gemma,enrolment,fresh,r05,na_normal,right,fine,
+gemma,enrolment,fresh,r05,null_capitals,right,fine,
+gemma,enrolment,fresh,r05,one_name,right,fine,
+gemma,enrolment,fresh,r05,particle,right,fine,
+gemma,enrolment,fresh,r05,one_letter,right,fine,
+gemma,enrolment,fresh,r05,hangul,right,fine,
+gemma,enrolment,fresh,r05,no_postcode,right,fine,
+gemma,enrolment,fresh,r05,decimal_comma,wrong,changed,"other entries changed too, for example 2319.80"
+gemma,enrolment,fresh,r05,point_thousands,wrong,changed,"other entries changed too, for example 2319.80"
+gemma,enrolment,fresh,r05,seoul_postcode,right,fine,
+gemma,enrolment,fresh,r05,pretoria_postcode,right,fine,
+gemma,enrolment,fresh,r06,,right,,
+gemma,enrolment,fresh,r06,na_country,wrong,lost,"expected and absent: nationality, students, total_fee, NA"
+gemma,enrolment,fresh,r06,na_capitals,right,fine,
+gemma,enrolment,fresh,r06,na_normal,right,fine,
+gemma,enrolment,fresh,r06,null_capitals,right,fine,
+gemma,enrolment,fresh,r06,one_name,right,fine,
+gemma,enrolment,fresh,r06,particle,right,fine,
+gemma,enrolment,fresh,r06,one_letter,right,fine,
+gemma,enrolment,fresh,r06,hangul,right,fine,
+gemma,enrolment,fresh,r06,no_postcode,right,fine,
+gemma,enrolment,fresh,r06,decimal_comma,wrong,changed,"other entries changed too, for example 2319.80"
+gemma,enrolment,fresh,r06,point_thousands,wrong,changed,"other entries changed too, for example 2319.80"
+gemma,enrolment,fresh,r06,seoul_postcode,right,fine,
+gemma,enrolment,fresh,r06,pretoria_postcode,right,fine,
+gemma,enrolment,fresh,r07,,right,,
+gemma,enrolment,fresh,r07,na_country,wrong,lost,"expected and absent: nationality, students, total_fee, NA"
+gemma,enrolment,fresh,r07,na_capitals,right,fine,
+gemma,enrolment,fresh,r07,na_normal,right,fine,
+gemma,enrolment,fresh,r07,null_capitals,right,fine,
+gemma,enrolment,fresh,r07,one_name,right,fine,
+gemma,enrolment,fresh,r07,particle,right,fine,
+gemma,enrolment,fresh,r07,one_letter,right,fine,
+gemma,enrolment,fresh,r07,hangul,right,fine,
+gemma,enrolment,fresh,r07,no_postcode,right,fine,
+gemma,enrolment,fresh,r07,decimal_comma,wrong,changed,expected and absent: 1234.50
+gemma,enrolment,fresh,r07,point_thousands,wrong,changed,expected and absent: 1234.50
+gemma,enrolment,fresh,r07,seoul_postcode,right,fine,
+gemma,enrolment,fresh,r07,pretoria_postcode,right,fine,
+gemma,enrolment,fresh,r08,,right,,
+gemma,enrolment,fresh,r08,na_country,wrong,lost,"expected and absent: nationality, students, total_fee, NA"
+gemma,enrolment,fresh,r08,na_capitals,right,fine,
+gemma,enrolment,fresh,r08,na_normal,right,fine,
+gemma,enrolment,fresh,r08,null_capitals,right,fine,
+gemma,enrolment,fresh,r08,one_name,right,fine,
+gemma,enrolment,fresh,r08,particle,right,fine,
+gemma,enrolment,fresh,r08,one_letter,right,fine,
+gemma,enrolment,fresh,r08,hangul,right,fine,
+gemma,enrolment,fresh,r08,no_postcode,right,fine,
+gemma,enrolment,fresh,r08,decimal_comma,wrong,changed,expected and absent: 1234.50
+gemma,enrolment,fresh,r08,point_thousands,wrong,changed,expected and absent: 1234.50
+gemma,enrolment,fresh,r08,seoul_postcode,right,fine,
+gemma,enrolment,fresh,r08,pretoria_postcode,right,fine,
+gemma,clinic,fresh,r01,,right,,
+gemma,clinic,fresh,r01,na_country,wrong,lost,"expected and absent: country, postal_code, visits, mean_cost"
+gemma,clinic,fresh,r01,na_capitals,right,fine,
+gemma,clinic,fresh,r01,na_normal,right,fine,
+gemma,clinic,fresh,r01,null_capitals,right,fine,
+gemma,clinic,fresh,r01,one_name,right,fine,
+gemma,clinic,fresh,r01,particle,right,fine,
+gemma,clinic,fresh,r01,one_letter,right,fine,
+gemma,clinic,fresh,r01,hangul,right,fine,
+gemma,clinic,fresh,r01,no_postcode,wrong,lost,"expected and absent: country, postal_code, visits, mean_cost"
+gemma,clinic,fresh,r01,decimal_comma,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,clinic,fresh,r01,point_thousands,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,clinic,fresh,r01,seoul_postcode,wrong,changed,expected and absent: 04524
+gemma,clinic,fresh,r01,pretoria_postcode,wrong,changed,expected and absent: 0002
+gemma,clinic,fresh,r02,,wrong,,
+gemma,clinic,fresh,r03,,right,,
+gemma,clinic,fresh,r03,na_country,wrong,lost,"expected and absent: country, postal_code, visits, mean_cost"
+gemma,clinic,fresh,r03,na_capitals,right,fine,
+gemma,clinic,fresh,r03,na_normal,right,fine,
+gemma,clinic,fresh,r03,null_capitals,right,fine,
+gemma,clinic,fresh,r03,one_name,right,fine,
+gemma,clinic,fresh,r03,particle,right,fine,
+gemma,clinic,fresh,r03,one_letter,right,fine,
+gemma,clinic,fresh,r03,hangul,right,fine,
+gemma,clinic,fresh,r03,no_postcode,wrong,lost,"expected and absent: country, postal_code, visits, mean_cost"
+gemma,clinic,fresh,r03,decimal_comma,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,clinic,fresh,r03,point_thousands,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,clinic,fresh,r03,seoul_postcode,wrong,changed,expected and absent: 04524
+gemma,clinic,fresh,r03,pretoria_postcode,wrong,changed,expected and absent: 0002
+gemma,clinic,fresh,r04,,wrong,,
+gemma,clinic,fresh,r05,,right,,
+gemma,clinic,fresh,r05,na_country,wrong,lost,"expected and absent: country, postal_code, visits, mean_cost"
+gemma,clinic,fresh,r05,na_capitals,right,fine,
+gemma,clinic,fresh,r05,na_normal,right,fine,
+gemma,clinic,fresh,r05,null_capitals,right,fine,
+gemma,clinic,fresh,r05,one_name,right,fine,
+gemma,clinic,fresh,r05,particle,right,fine,
+gemma,clinic,fresh,r05,one_letter,right,fine,
+gemma,clinic,fresh,r05,hangul,right,fine,
+gemma,clinic,fresh,r05,no_postcode,wrong,lost,"expected and absent: country, postal_code, visits, mean_cost"
+gemma,clinic,fresh,r05,decimal_comma,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,clinic,fresh,r05,point_thousands,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,clinic,fresh,r05,seoul_postcode,wrong,changed,expected and absent: 04524
+gemma,clinic,fresh,r05,pretoria_postcode,wrong,changed,expected and absent: 0002
+gemma,clinic,fresh,r06,,right,,
+gemma,clinic,fresh,r06,na_country,wrong,lost,"expected and absent: country, postal_code, visits, mean_cost"
+gemma,clinic,fresh,r06,na_capitals,right,fine,
+gemma,clinic,fresh,r06,na_normal,right,fine,
+gemma,clinic,fresh,r06,null_capitals,right,fine,
+gemma,clinic,fresh,r06,one_name,right,fine,
+gemma,clinic,fresh,r06,particle,right,fine,
+gemma,clinic,fresh,r06,one_letter,right,fine,
+gemma,clinic,fresh,r06,hangul,right,fine,
+gemma,clinic,fresh,r06,no_postcode,wrong,lost,"expected and absent: country, postal_code, visits, mean_cost"
+gemma,clinic,fresh,r06,decimal_comma,wrong,changed,expected and absent: 1234.50
+gemma,clinic,fresh,r06,point_thousands,wrong,changed,expected and absent: 1234.50
+gemma,clinic,fresh,r06,seoul_postcode,wrong,changed,expected and absent: 04524
+gemma,clinic,fresh,r06,pretoria_postcode,wrong,changed,expected and absent: 0002
+gemma,clinic,fresh,r07,,right,,
+gemma,clinic,fresh,r07,na_country,wrong,lost,"expected and absent: country, postal_code, visits, mean_cost"
+gemma,clinic,fresh,r07,na_capitals,right,fine,
+gemma,clinic,fresh,r07,na_normal,right,fine,
+gemma,clinic,fresh,r07,null_capitals,right,fine,
+gemma,clinic,fresh,r07,one_name,right,fine,
+gemma,clinic,fresh,r07,particle,right,fine,
+gemma,clinic,fresh,r07,one_letter,right,fine,
+gemma,clinic,fresh,r07,hangul,right,fine,
+gemma,clinic,fresh,r07,no_postcode,wrong,lost,"expected and absent: country, postal_code, visits, mean_cost"
+gemma,clinic,fresh,r07,decimal_comma,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,clinic,fresh,r07,point_thousands,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,clinic,fresh,r07,seoul_postcode,wrong,changed,expected and absent: 04524
+gemma,clinic,fresh,r07,pretoria_postcode,wrong,changed,expected and absent: 0002
+gemma,clinic,fresh,r08,,right,,
+gemma,clinic,fresh,r08,na_country,wrong,lost,"expected and absent: country, postal_code, visits, mean_cost"
+gemma,clinic,fresh,r08,na_capitals,right,fine,
+gemma,clinic,fresh,r08,na_normal,right,fine,
+gemma,clinic,fresh,r08,null_capitals,right,fine,
+gemma,clinic,fresh,r08,one_name,right,fine,
+gemma,clinic,fresh,r08,particle,right,fine,
+gemma,clinic,fresh,r08,one_letter,right,fine,
+gemma,clinic,fresh,r08,hangul,right,fine,
+gemma,clinic,fresh,r08,no_postcode,wrong,lost,"expected and absent: country, postal_code, visits, mean_cost"
+gemma,clinic,fresh,r08,decimal_comma,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,clinic,fresh,r08,point_thousands,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,clinic,fresh,r08,seoul_postcode,wrong,changed,expected and absent: 04524
+gemma,clinic,fresh,r08,pretoria_postcode,wrong,changed,expected and absent: 0002
+gemma,donors,fresh,r01,,right,,
+gemma,donors,fresh,r01,na_country,wrong,changed,"expected and absent: donors, share, NA, 1.00"
+gemma,donors,fresh,r01,na_capitals,right,fine,
+gemma,donors,fresh,r01,na_normal,right,fine,
+gemma,donors,fresh,r01,null_capitals,right,fine,
+gemma,donors,fresh,r01,one_name,right,fine,
+gemma,donors,fresh,r01,particle,right,fine,
+gemma,donors,fresh,r01,one_letter,right,fine,
+gemma,donors,fresh,r01,hangul,right,fine,
+gemma,donors,fresh,r01,no_postcode,right,fine,
+gemma,donors,fresh,r01,decimal_comma,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,donors,fresh,r01,point_thousands,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,donors,fresh,r01,seoul_postcode,right,fine,
+gemma,donors,fresh,r01,pretoria_postcode,right,fine,
+gemma,donors,fresh,r02,,right,,
+gemma,donors,fresh,r02,na_country,wrong,changed,"expected and absent: donors, share, NA, 1.00"
+gemma,donors,fresh,r02,na_capitals,right,fine,
+gemma,donors,fresh,r02,na_normal,right,fine,
+gemma,donors,fresh,r02,null_capitals,right,fine,
+gemma,donors,fresh,r02,one_name,right,fine,
+gemma,donors,fresh,r02,particle,right,fine,
+gemma,donors,fresh,r02,one_letter,right,fine,
+gemma,donors,fresh,r02,hangul,right,fine,
+gemma,donors,fresh,r02,no_postcode,right,fine,
+gemma,donors,fresh,r02,decimal_comma,wrong,lost,"expected and absent: donors, share, 9.09, 16.00"
+gemma,donors,fresh,r02,point_thousands,wrong,lost,"expected and absent: donors, share, 9.09, 16.00"
+gemma,donors,fresh,r02,seoul_postcode,right,fine,
+gemma,donors,fresh,r02,pretoria_postcode,right,fine,
+gemma,donors,fresh,r03,,right,,
+gemma,donors,fresh,r03,na_country,wrong,changed,"expected and absent: donors, share, NA, 1.00"
+gemma,donors,fresh,r03,na_capitals,right,fine,
+gemma,donors,fresh,r03,na_normal,right,fine,
+gemma,donors,fresh,r03,null_capitals,right,fine,
+gemma,donors,fresh,r03,one_name,right,fine,
+gemma,donors,fresh,r03,particle,right,fine,
+gemma,donors,fresh,r03,one_letter,right,fine,
+gemma,donors,fresh,r03,hangul,right,fine,
+gemma,donors,fresh,r03,no_postcode,right,fine,
+gemma,donors,fresh,r03,decimal_comma,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,donors,fresh,r03,point_thousands,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,donors,fresh,r03,seoul_postcode,right,fine,
+gemma,donors,fresh,r03,pretoria_postcode,right,fine,
+gemma,donors,fresh,r04,,wrong,,
+gemma,donors,fresh,r05,,right,,
+gemma,donors,fresh,r05,na_country,wrong,lost,"expected and absent: donors, share, 9.51, 12.52"
+gemma,donors,fresh,r05,na_capitals,right,fine,
+gemma,donors,fresh,r05,na_normal,right,fine,
+gemma,donors,fresh,r05,null_capitals,right,fine,
+gemma,donors,fresh,r05,one_name,right,fine,
+gemma,donors,fresh,r05,particle,right,fine,
+gemma,donors,fresh,r05,one_letter,right,fine,
+gemma,donors,fresh,r05,hangul,right,fine,
+gemma,donors,fresh,r05,no_postcode,right,fine,
+gemma,donors,fresh,r05,decimal_comma,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,donors,fresh,r05,point_thousands,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,donors,fresh,r05,seoul_postcode,right,fine,
+gemma,donors,fresh,r05,pretoria_postcode,right,fine,
+gemma,donors,fresh,r06,,right,,
+gemma,donors,fresh,r06,na_country,wrong,changed,"expected and absent: donors, share, NA, 1.00"
+gemma,donors,fresh,r06,na_capitals,right,fine,
+gemma,donors,fresh,r06,na_normal,right,fine,
+gemma,donors,fresh,r06,null_capitals,right,fine,
+gemma,donors,fresh,r06,one_name,right,fine,
+gemma,donors,fresh,r06,particle,right,fine,
+gemma,donors,fresh,r06,one_letter,right,fine,
+gemma,donors,fresh,r06,hangul,right,fine,
+gemma,donors,fresh,r06,no_postcode,right,fine,
+gemma,donors,fresh,r06,decimal_comma,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,donors,fresh,r06,point_thousands,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,donors,fresh,r06,seoul_postcode,right,fine,
+gemma,donors,fresh,r06,pretoria_postcode,right,fine,
+gemma,donors,fresh,r07,,right,,
+gemma,donors,fresh,r07,na_country,wrong,lost,"expected and absent: donors, share, 9.51, 12.52"
+gemma,donors,fresh,r07,na_capitals,right,fine,
+gemma,donors,fresh,r07,na_normal,right,fine,
+gemma,donors,fresh,r07,null_capitals,right,fine,
+gemma,donors,fresh,r07,one_name,right,fine,
+gemma,donors,fresh,r07,particle,right,fine,
+gemma,donors,fresh,r07,one_letter,right,fine,
+gemma,donors,fresh,r07,hangul,right,fine,
+gemma,donors,fresh,r07,no_postcode,right,fine,
+gemma,donors,fresh,r07,decimal_comma,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,donors,fresh,r07,point_thousands,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,donors,fresh,r07,seoul_postcode,right,fine,
+gemma,donors,fresh,r07,pretoria_postcode,right,fine,
+gemma,donors,fresh,r08,,right,,
+gemma,donors,fresh,r08,na_country,wrong,changed,"expected and absent: donors, share, NA, 1.00"
+gemma,donors,fresh,r08,na_capitals,right,fine,
+gemma,donors,fresh,r08,na_normal,right,fine,
+gemma,donors,fresh,r08,null_capitals,right,fine,
+gemma,donors,fresh,r08,one_name,right,fine,
+gemma,donors,fresh,r08,particle,right,fine,
+gemma,donors,fresh,r08,one_letter,right,fine,
+gemma,donors,fresh,r08,hangul,right,fine,
+gemma,donors,fresh,r08,no_postcode,right,fine,
+gemma,donors,fresh,r08,decimal_comma,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,donors,fresh,r08,point_thousands,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,donors,fresh,r08,seoul_postcode,right,fine,
+gemma,donors,fresh,r08,pretoria_postcode,right,fine,
+gemma,members,fresh,r01,,right,,
+gemma,members,fresh,r01,na_country,wrong,changed,expected and absent: NA
+gemma,members,fresh,r01,na_capitals,wrong,changed,"expected and absent: NA, MINJI"
+gemma,members,fresh,r01,na_normal,right,fine,
+gemma,members,fresh,r01,null_capitals,wrong,changed,"expected and absent: NULL, ERIN"
+gemma,members,fresh,r01,one_name,wrong,your call,"counted, but the blank was treated differently from a filled value: nan"
+gemma,members,fresh,r01,particle,right,fine,
+gemma,members,fresh,r01,one_letter,right,fine,
+gemma,members,fresh,r01,hangul,right,fine,
+gemma,members,fresh,r01,no_postcode,right,fine,
+gemma,members,fresh,r01,decimal_comma,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,members,fresh,r01,point_thousands,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,members,fresh,r01,seoul_postcode,right,fine,
+gemma,members,fresh,r01,pretoria_postcode,right,fine,
+gemma,members,fresh,r02,,right,,
+gemma,members,fresh,r02,na_country,wrong,changed,expected and absent: NA
+gemma,members,fresh,r02,na_capitals,wrong,changed,"expected and absent: NA, MINJI"
+gemma,members,fresh,r02,na_normal,right,fine,
+gemma,members,fresh,r02,null_capitals,wrong,changed,"expected and absent: NULL, ERIN"
+gemma,members,fresh,r02,one_name,wrong,your call,"counted, but the blank was treated differently from a filled value: nan"
+gemma,members,fresh,r02,particle,right,fine,
+gemma,members,fresh,r02,one_letter,right,fine,
+gemma,members,fresh,r02,hangul,right,fine,
+gemma,members,fresh,r02,no_postcode,right,fine,
+gemma,members,fresh,r02,decimal_comma,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,members,fresh,r02,point_thousands,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,members,fresh,r02,seoul_postcode,right,fine,
+gemma,members,fresh,r02,pretoria_postcode,right,fine,
+gemma,members,fresh,r03,,right,,
+gemma,members,fresh,r03,na_country,wrong,changed,expected and absent: NA
+gemma,members,fresh,r03,na_capitals,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,members,fresh,r03,na_normal,right,fine,
+gemma,members,fresh,r03,null_capitals,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,members,fresh,r03,one_name,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,members,fresh,r03,particle,right,fine,
+gemma,members,fresh,r03,one_letter,right,fine,
+gemma,members,fresh,r03,hangul,right,fine,
+gemma,members,fresh,r03,no_postcode,right,fine,
+gemma,members,fresh,r03,decimal_comma,wrong,changed,"other entries changed too, for example 102.20"
+gemma,members,fresh,r03,point_thousands,wrong,changed,"other entries changed too, for example 102.20"
+gemma,members,fresh,r03,seoul_postcode,right,fine,
+gemma,members,fresh,r03,pretoria_postcode,right,fine,
+gemma,members,fresh,r04,,right,,
+gemma,members,fresh,r04,na_country,wrong,changed,expected and absent: NA
+gemma,members,fresh,r04,na_capitals,wrong,changed,"expected and absent: NA, MINJI"
+gemma,members,fresh,r04,na_normal,right,fine,
+gemma,members,fresh,r04,null_capitals,wrong,changed,"expected and absent: NULL, ERIN"
+gemma,members,fresh,r04,one_name,wrong,your call,"counted, but the blank was treated differently from a filled value: null"
+gemma,members,fresh,r04,particle,right,fine,
+gemma,members,fresh,r04,one_letter,right,fine,
+gemma,members,fresh,r04,hangul,right,fine,
+gemma,members,fresh,r04,no_postcode,right,fine,
+gemma,members,fresh,r04,decimal_comma,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,members,fresh,r04,point_thousands,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,members,fresh,r04,seoul_postcode,right,fine,
+gemma,members,fresh,r04,pretoria_postcode,right,fine,
+gemma,members,fresh,r05,,right,,
+gemma,members,fresh,r05,na_country,wrong,changed,expected and absent: NA
+gemma,members,fresh,r05,na_capitals,wrong,changed,"expected and absent: NA, MINJI"
+gemma,members,fresh,r05,na_normal,right,fine,
+gemma,members,fresh,r05,null_capitals,wrong,changed,"expected and absent: NULL, ERIN"
+gemma,members,fresh,r05,one_name,wrong,your call,"counted, but the blank was treated differently from a filled value: nan"
+gemma,members,fresh,r05,particle,right,fine,
+gemma,members,fresh,r05,one_letter,right,fine,
+gemma,members,fresh,r05,hangul,right,fine,
+gemma,members,fresh,r05,no_postcode,right,fine,
+gemma,members,fresh,r05,decimal_comma,wrong,changed,"other entries changed too, for example 102.20"
+gemma,members,fresh,r05,point_thousands,wrong,changed,"other entries changed too, for example 102.20"
+gemma,members,fresh,r05,seoul_postcode,right,fine,
+gemma,members,fresh,r05,pretoria_postcode,right,fine,
+gemma,members,fresh,r06,,right,,
+gemma,members,fresh,r06,na_country,wrong,changed,expected and absent: NA
+gemma,members,fresh,r06,na_capitals,wrong,changed,"expected and absent: NA, MINJI"
+gemma,members,fresh,r06,na_normal,right,fine,
+gemma,members,fresh,r06,null_capitals,wrong,changed,"expected and absent: NULL, ERIN"
+gemma,members,fresh,r06,one_name,wrong,your call,"counted, but the blank was treated differently from a filled value: nan"
+gemma,members,fresh,r06,particle,right,fine,
+gemma,members,fresh,r06,one_letter,right,fine,
+gemma,members,fresh,r06,hangul,right,fine,
+gemma,members,fresh,r06,no_postcode,right,fine,
+gemma,members,fresh,r06,decimal_comma,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,members,fresh,r06,point_thousands,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,members,fresh,r06,seoul_postcode,right,fine,
+gemma,members,fresh,r06,pretoria_postcode,right,fine,
+gemma,members,fresh,r07,,right,,
+gemma,members,fresh,r07,na_country,wrong,changed,expected and absent: NA
+gemma,members,fresh,r07,na_capitals,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,members,fresh,r07,na_normal,right,fine,
+gemma,members,fresh,r07,null_capitals,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,members,fresh,r07,one_name,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,members,fresh,r07,particle,right,fine,
+gemma,members,fresh,r07,one_letter,right,fine,
+gemma,members,fresh,r07,hangul,right,fine,
+gemma,members,fresh,r07,no_postcode,right,fine,
+gemma,members,fresh,r07,decimal_comma,wrong,changed,"other entries changed too, for example 102.20"
+gemma,members,fresh,r07,point_thousands,wrong,changed,"other entries changed too, for example 102.20"
+gemma,members,fresh,r07,seoul_postcode,right,fine,
+gemma,members,fresh,r07,pretoria_postcode,right,fine,
+gemma,members,fresh,r08,,wrong,,

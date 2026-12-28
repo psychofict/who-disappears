@@ -1,12 +1,15 @@
 # Results: does an analysis lose people?
 
-24 December 2026. The protocol (`PROTOCOL.md`) was committed before any model ran. Every reply is in `runs/`, every score in `results/`.
+24 December 2026, with two reruns and a first version of a tool added on 28 December. The protocol (`PROTOCOL.md`) was committed before any model ran.
+Every reply is in `runs/`, every score in `results/`.
 
 ## The answer
 
-Scripts written by two small open models on this PC lost people without any error. Every one of their scripts that was right on a file with no planted record was silently wrong on at least one person record: 49 of 49 for Gemma 4 e4b and 7 of 7 for Qwen 3.5 9B. Their own passing test files caught none of the silent errors they faced, 0 of 77 and 0 of 10.
+Scripts written by two small open models on this PC lost people without any error. Every one of their scripts that was right on a file with no planted record was silently wrong on at least one person record: 49 of 49 for Gemma 4 e4b and 7 of 7 for Qwen 3.5 9B. That is one fault repeated: all 56 lost the invented
+person whose country code is NA. Their own passing test files caught none of the silent errors, and could not have, because none of them read the data
+(rerun of 28 December, below).
 
-A strong assistant, Claude Opus, lost or changed no person in 30 scripts and stopped with an error on amounts written with a comma. The claim holds for the small models and not for this strong one. I make no claim about published research code.
+A strong assistant, Claude Opus (Opus 5.6 in 29 runs, Opus 5.5 in one, `runs/claude/totals/plain/r01`), lost or changed no person in 30 scripts and stopped with an error on amounts written with a comma. The claim holds for the small models and not for this strong one. I make no claim about published research code.
 
 The five person records that failed all fail the same way: pandas reads the value as missing (`NA`, `NULL` or an empty cell) and a later step drops or garbles it. The other four did nothing: a name in Korean script, a surname with lower-case parts, a one-letter surname and Na written normally. The data does not show that unusual names as such break code.
 
@@ -115,6 +118,26 @@ I drop the claim about published code. Counting both of those, the rule written 
 
 What the common loaders do by themselves, tried on four values: pandas, base R `read.csv`, `readr` and `data.table` read the text `NA` as missing, even when the column is declared as text. Base `read.csv` turns the postcode `02139` into `2139` unless told the column is text. `readr`'s type guess reads `1234,50` as 123450 and `1.234,50` as 1.2345, with no message.
 
+## Two reruns on 28 December 2026, after the protocol and after the results
+
+Both were asked for by a sceptical reading of the results. `after.py` runs them and `results/after_setting.csv` and `results/after_tests.csv` hold every line.
+
+**Would one setting have fixed it?** The 56 small-model scripts that were right on the ordinary file ran again on each planted record with pandas told not
+to read `NA`, `NULL` or blanks as missing (`keep_default_na=False`), and nothing else changed.
+
+| Records | Silent errors before | After | Scripts still affected |
+|:--|--:|--:|--:|
+| People (nine records) | 168 | 0 | 0 of 56 |
+| Formats (four records) | 48 | 48 | 22 of 56 |
+
+Every person error comes from that one default, and a lint rule that asks for the setting would remove all of them. No result that was right became wrong.
+The 48 that stay are postcodes that lost a leading zero (15 for Seoul, 15 for Pretoria) and amounts written with a comma (9 and 9). The setting does
+nothing for those.
+
+**Did the models' own tests ever look at the data?** Of the 56 test files written with a correct script, 33 failed on that script: 29 of Gemma's 49 and 4 of
+Qwen's 7. The other 23 (20 and 3) passed. They ran again with the data file deleted, and all 23 still passed. They test rows the model made up. So the
+earlier line "faced 77 and 10 silent errors and caught none" is true and misleading: those files never opened the file that held the person.
+
 ## Finding a loss without knowing the right answer
 
 This was added after the protocol, to test the method a tool would use. `twin.py` plants each record a second time with only the special value swapped for a harmless one, runs the script on both files and asks whether the outputs differ in any way other than that value. The known answers in `results/scores.csv` are used only to score it.
@@ -131,12 +154,46 @@ It found every silent error. All 31 false alarms came from the two records where
 
 The first version had one fault of its own: the harmless postcode for Pretoria began with two digits that already occurred in the file, which gave 10 false alarms. I changed the value to one whose first digits occur nowhere, and reran. A tool has to make that check itself.
 
+## A first version of a tool, 28 December 2026
+
+`tool/` holds stillcounted 0.1.0, a command that does the twin comparison on any script: CSV in, CSV or JSON out, Python standard library only. It picks
+the harmless values itself, so that neither they nor their first digits occur in the file. Where a value is blank on purpose (no family name, no postcode)
+and the person was counted, it no longer calls a difference an error. It shows what happened and leaves the decision to the user. An AI coding
+assistant wrote most of the code, which is why it is judged below only on scripts whose right answers were worked out separately.
+
+**On the pilot's 86 scripts** (`tool/measure.py`, `results/tool.csv`). These are the scripts it was built on, so this shows that it works, not how well
+it will do elsewhere.
+
+| Truth | Lost or wrong | Left to the user | Correct | Stopped |
+|:--|--:|--:|--:|--:|
+| Silently wrong, 216 | 210 | 6 | 0 | |
+| Right, 746 | 0 | 31 | 715 | |
+| Stopped with an error, 156 | | | | 156 |
+
+The 31 that `twin.py` flagged falsely are all in the second column now: 28 for the one-name person and 3 for the person with no postcode. So are 6 real
+errors, where a missing postcode was filed under a made-up area. A user still has to read those lines.
+
+**On scripts it had not seen** (`tool/heldout.py`, `results/heldout.csv`). The tool and this test were committed (e228ee0) before the first new script was
+written, and the tool was not changed afterwards. Gemma 4 e4b wrote 8 scripts for each of four new tasks with new files, column names and output formats:
+32 scripts, 28 right on their ordinary file. The other four had typed the five sample rows into the script and ignored the file.
+
+| Truth | Lost or wrong | Left to the user | Correct | Stopped |
+|:--|--:|--:|--:|--:|
+| Silently wrong, 87 | 82 | 5 | 0 | |
+| Right, 241 | 0 | 0 | 241 | |
+| Stopped with an error, 36 | | | | 36 |
+
+All 28 scripts lost or garbled the Namibian record. The 5 left to the user are a person with one name who came out as "nan, Sari" or similar.
+
+What this does not show: the same person wrote the tool, the tasks and the 13 records, one model wrote all the new scripts, every script was short and in
+Python, and each file was clean. R is not installed on this PC, so nothing in R has been tried with the tool.
+
 ## Changes from the protocol
 
 - Qwen ran 20 times, not 60. Other work on the PC pushed the load average above 30, one request timed out after 15 minutes, and I stopped. That gives 4 runs per prompt for `totals` and 3 for the other tasks. Three of its 20 replies hit the 4,096-token limit and were cut off, and only 7 of its scripts were right on the ordinary file.
 - The sandbox was given read access to `/etc/alternatives` (R needs it) and one numeric thread per process after the protocol was committed. The Claude and Gemma counts came out the same before and after.
 - In the surname search, the record that became the fifth was first passed over without being opened. I opened it on a second pass and took it.
-- `twin.py` was added.
+- `twin.py` was added. On 28 December `after.py` and `tool/` were added.
 
 ## What this does not show
 
@@ -153,6 +210,12 @@ The first version had one fault of its own: the harmless postcode for Pretoria b
 |:--|:--|
 | A. J. King, "The NULL Merchant and Other Silent Precondition Traps for Data-Science Agents", 2026, https://github.com/AlexanderJulianKing/silent-precondition-traps | It measures agents losing a `NULL` code through loader defaults (49 of 50 unwarned runs). It is an evaluation, not a check you run on your own script, so the bare fact that AI code loses such values is not new. |
 | RowCanary 1.0.0, November 2026, https://pypi.org/project/rowcanary/ | Sends 24 control values through an import and export and compares the text. It does not use your data or check what an analysis computes. |
+| trapbench, December 2026, https://github.com/h-a-forster/trapbench | Scores AI analysts on traps paired with clean twins, the region code `NA` among them, with known answers. It tests the analyst, not a script you already have. |
+| whosgone, December 2026, https://github.com/sharing-123/whosgone | Reports which groups lose rows at each pandas step. By its own account aggregating, and writing to a file and back, break the trail, and it sees only people already in the data. |
+| mlwhatif (Grafberger and others, SIGMOD and VLDB 2023), https://github.com/stefan-grafberger/mlwhatif | From mlinspect's authors. Reruns a Python machine-learning pipeline on corrupted or cleaned data. It adds no people and needs a pipeline it can parse. |
+| Themis (Galhotra, Brun and Meliou, 2017), https://arxiv.org/abs/1709.03221 | Tests software for discrimination by generating inputs that differ in one attribute, with no oracle. It needs a schema of valid inputs and gives rates, not the fate of a record in a data file. |
+| Konstantinou, Tambon and Papadakis, 2026, https://arxiv.org/abs/2607.05139 | Measures the wider problem: tests a model writes after faulty code find fewer faults (14% against 25%). |
+| Li and others, "The Silent Failures in Agentic Data Science", 2026, https://arxiv.org/abs/2610.14115 | Measures the wider problem: 49.9% of agent-written pipelines had a silent failure of method. |
 | Spike-in controls (Jiang and others, Genome Research, 2011) | The laboratory method this borrows. For RNA samples, not data tables. |
 | Metamorphic testing (Chen and others, ACM Computing Surveys, 2018) | The logic of comparing runs on related inputs. A method: it brings no records and no harness for a whole script. |
 | Hypothesis | Generates inputs for properties you write, function by function. |
@@ -161,4 +224,4 @@ The first version had one fault of its own: the harmless postcode for Pretoria b
 | Big List of Naughty Strings; "Falsehoods Programmers Believe About Names" (McKenzie, 2010) | Lists. Nothing runs and there is no expected result. |
 | CheckList (Ribeiro and others, ACL 2020) | Tests a language model's behaviour, not a script's result. |
 
-No tool that plants such records with a known fate into a user's data and runs any program turned up in these searches, so the stop rule for existing work was not met.
+The six rows from trapbench to Li were added on 28 December 2026, each page opened that day. No tool that plants such records with a known fate into a user's data and runs any program turned up in these searches, so the stop rule for existing work was not met.
