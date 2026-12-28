@@ -22,7 +22,7 @@ command on both and compares the results. If the script treats both alike, the r
 |:--|:--|
 | LOST | No error, and the person is not in the result |
 | WRONG | No error, and the person or someone else came out differently from the twin |
-| FOR YOU TO DECIDE | The value is blank on purpose (one name only, or no postcode). The person was counted, and the script treated the blank in its own way |
+| FOR YOU TO DECIDE | The value is blank on purpose (one name only, or no postcode). The person is in the result, but the blank changed something. The line shows what, and it can be a real error, such as a count of 0 |
 | stopped with an error | Safe: nobody goes missing unnoticed |
 | not judged | The tool says why, for example your file has no postcode column |
 | counted correctly | No difference beyond the value itself |

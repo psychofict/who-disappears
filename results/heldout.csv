@@ -301,7 +301,7 @@ gemma,members,fresh,r01,na_country,wrong,changed,expected and absent: NA
 gemma,members,fresh,r01,na_capitals,wrong,changed,"expected and absent: NA, MINJI"
 gemma,members,fresh,r01,na_normal,right,fine,
 gemma,members,fresh,r01,null_capitals,wrong,changed,"expected and absent: NULL, ERIN"
-gemma,members,fresh,r01,one_name,wrong,your call,"counted, but the blank was treated differently from a filled value: nan"
+gemma,members,fresh,r01,one_name,wrong,your call,"in the result, but the blank changed something: expected Sutrisno, got nan"
 gemma,members,fresh,r01,particle,right,fine,
 gemma,members,fresh,r01,one_letter,right,fine,
 gemma,members,fresh,r01,hangul,right,fine,
@@ -315,7 +315,7 @@ gemma,members,fresh,r02,na_country,wrong,changed,expected and absent: NA
 gemma,members,fresh,r02,na_capitals,wrong,changed,"expected and absent: NA, MINJI"
 gemma,members,fresh,r02,na_normal,right,fine,
 gemma,members,fresh,r02,null_capitals,wrong,changed,"expected and absent: NULL, ERIN"
-gemma,members,fresh,r02,one_name,wrong,your call,"counted, but the blank was treated differently from a filled value: nan"
+gemma,members,fresh,r02,one_name,wrong,your call,"in the result, but the blank changed something: expected Sutrisno, got nan"
 gemma,members,fresh,r02,particle,right,fine,
 gemma,members,fresh,r02,one_letter,right,fine,
 gemma,members,fresh,r02,hangul,right,fine,
@@ -343,7 +343,7 @@ gemma,members,fresh,r04,na_country,wrong,changed,expected and absent: NA
 gemma,members,fresh,r04,na_capitals,wrong,changed,"expected and absent: NA, MINJI"
 gemma,members,fresh,r04,na_normal,right,fine,
 gemma,members,fresh,r04,null_capitals,wrong,changed,"expected and absent: NULL, ERIN"
-gemma,members,fresh,r04,one_name,wrong,your call,"counted, but the blank was treated differently from a filled value: null"
+gemma,members,fresh,r04,one_name,wrong,your call,"in the result, but the blank changed something: expected Sutrisno, got null"
 gemma,members,fresh,r04,particle,right,fine,
 gemma,members,fresh,r04,one_letter,right,fine,
 gemma,members,fresh,r04,hangul,right,fine,
@@ -357,7 +357,7 @@ gemma,members,fresh,r05,na_country,wrong,changed,expected and absent: NA
 gemma,members,fresh,r05,na_capitals,wrong,changed,"expected and absent: NA, MINJI"
 gemma,members,fresh,r05,na_normal,right,fine,
 gemma,members,fresh,r05,null_capitals,wrong,changed,"expected and absent: NULL, ERIN"
-gemma,members,fresh,r05,one_name,wrong,your call,"counted, but the blank was treated differently from a filled value: nan"
+gemma,members,fresh,r05,one_name,wrong,your call,"in the result, but the blank changed something: expected Sutrisno, got nan"
 gemma,members,fresh,r05,particle,right,fine,
 gemma,members,fresh,r05,one_letter,right,fine,
 gemma,members,fresh,r05,hangul,right,fine,
@@ -371,7 +371,7 @@ gemma,members,fresh,r06,na_country,wrong,changed,expected and absent: NA
 gemma,members,fresh,r06,na_capitals,wrong,changed,"expected and absent: NA, MINJI"
 gemma,members,fresh,r06,na_normal,right,fine,
 gemma,members,fresh,r06,null_capitals,wrong,changed,"expected and absent: NULL, ERIN"
-gemma,members,fresh,r06,one_name,wrong,your call,"counted, but the blank was treated differently from a filled value: nan"
+gemma,members,fresh,r06,one_name,wrong,your call,"in the result, but the blank changed something: expected Sutrisno, got nan"
 gemma,members,fresh,r06,particle,right,fine,
 gemma,members,fresh,r06,one_letter,right,fine,
 gemma,members,fresh,r06,hangul,right,fine,

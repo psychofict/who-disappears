@@ -214,8 +214,8 @@ def judge(before, twin, real, swaps, person):
     if hurt:
         return CHANGED, f"other entries changed too, for example {next(iter(hurt))[1]}"
     if all(special == "" for _, special in swaps.values()):
-        shown = ", ".join(v for (_, v) in list(gained - wanted)[:3])
-        return YOURS, f"counted, but the blank was treated differently from a filled value{': ' + shown if shown else ''}"
+        shown = ", ".join(v.strip('"') or "blank" for (_, v) in list(gained - wanted)[:3])
+        return YOURS, f"in the result, but the blank changed something: expected {missing.strip(' ,') or 'a blank'}, got {shown or 'nothing'}"
     return CHANGED, f"expected and absent: {missing}"
 
 

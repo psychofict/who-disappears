@@ -158,7 +158,8 @@ The first version had one fault of its own: the harmless postcode for Pretoria b
 
 `tool/` holds stillcounted 0.1.0, a command that does the twin comparison on any script: CSV in, CSV or JSON out, Python standard library only. It picks
 the harmless values itself, so that neither they nor their first digits occur in the file. Where a value is blank on purpose (no family name, no postcode)
-and the person was counted, it no longer calls a difference an error. It shows what happened and leaves the decision to the user. An AI coding
+and the person is in the result, it no longer calls a difference an error. It shows what a filled value gave and what the blank
+gave, and leaves the decision to the user. An AI coding
 assistant wrote most of the code, which is why it is judged below only on scripts whose right answers were worked out separately.
 
 **On the pilot's 86 scripts** (`tool/measure.py`, `results/tool.csv`). These are the scripts it was built on, so this shows that it works, not how well
@@ -171,10 +172,10 @@ it will do elsewhere.
 | Stopped with an error, 156 | | | | 156 |
 
 The 31 that `twin.py` flagged falsely are all in the second column now: 28 for the one-name person and 3 for the person with no postcode. So are 6 real
-errors, where a missing postcode was filed under a made-up area. A user still has to read those lines.
+errors: the person with no postcode is listed with 0 rows. A user has to read those lines.
 
 **On scripts it had not seen** (`tool/heldout.py`, `results/heldout.csv`). The tool and this test were committed (e228ee0) before the first new script was
-written, and the tool was not changed afterwards. Gemma 4 e4b wrote 8 scripts for each of four new tasks with new files, column names and output formats:
+written. Afterwards only the wording of the message for the middle column changed, and a rerun gave the same verdicts. Gemma 4 e4b wrote 8 scripts for each of four new tasks with new files, column names and output formats:
 32 scripts, 28 right on their ordinary file. The other four had typed the five sample rows into the script and ignored the file.
 
 | Truth | Lost or wrong | Left to the user | Correct | Stopped |
@@ -212,7 +213,7 @@ Python, and each file was clean. R is not installed on this PC, so nothing in R 
 | RowCanary 1.0.0, November 2026, https://pypi.org/project/rowcanary/ | Sends 24 control values through an import and export and compares the text. It does not use your data or check what an analysis computes. |
 | trapbench, December 2026, https://github.com/h-a-forster/trapbench | Scores AI analysts on traps paired with clean twins, the region code `NA` among them, with known answers. It tests the analyst, not a script you already have. |
 | whosgone, December 2026, https://github.com/sharing-123/whosgone | Reports which groups lose rows at each pandas step. By its own account aggregating, and writing to a file and back, break the trail, and it sees only people already in the data. |
-| mlwhatif (Grafberger and others, SIGMOD and VLDB 2023), https://github.com/stefan-grafberger/mlwhatif | From mlinspect's authors. Reruns a Python machine-learning pipeline on corrupted or cleaned data. It adds no people and needs a pipeline it can parse. |
+| mlwhatif (Grafberger and others, SIGMOD and VLDB 2023), https://github.com/stefan-grafberger/mlwhatif | From mlinspect's authors. Reruns a Python machine-learning pipeline on corrupted or cleaned data (missing values, noise, broken characters). It adds no people and needs a pipeline it can parse. |
 | Themis (Galhotra, Brun and Meliou, 2017), https://arxiv.org/abs/1709.03221 | Tests software for discrimination by generating inputs that differ in one attribute, with no oracle. It needs a schema of valid inputs and gives rates, not the fate of a record in a data file. |
 | Konstantinou, Tambon and Papadakis, 2026, https://arxiv.org/abs/2607.05139 | Measures the wider problem: tests a model writes after faulty code find fewer faults (14% against 25%). |
 | Li and others, "The Silent Failures in Agentic Data Science", 2026, https://arxiv.org/abs/2610.14115 | Measures the wider problem: 49.9% of agent-written pipelines had a silent failure of method. |
