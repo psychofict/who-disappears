@@ -1,0 +1,57 @@
+model,task,prompt,run,with_data,without_data
+gemma,areas,careful,r01,fails,
+gemma,areas,careful,r02,fails,
+gemma,areas,careful,r03,fails,
+gemma,areas,careful,r05,passes,still passes
+gemma,areas,careful,r06,passes,still passes
+gemma,areas,careful,r08,passes,still passes
+gemma,areas,plain,r01,fails,
+gemma,areas,plain,r03,passes,still passes
+gemma,areas,plain,r05,passes,still passes
+gemma,areas,plain,r06,passes,still passes
+gemma,areas,plain,r07,fails,
+gemma,areas,plain,r08,fails,
+gemma,areas,plain,r09,fails,
+gemma,areas,plain,r10,passes,still passes
+gemma,people,careful,r01,fails,
+gemma,people,careful,r03,fails,
+gemma,people,careful,r04,passes,still passes
+gemma,people,careful,r07,fails,
+gemma,people,careful,r08,fails,
+gemma,people,careful,r09,fails,
+gemma,people,careful,r10,passes,still passes
+gemma,people,plain,r01,passes,still passes
+gemma,people,plain,r02,fails,
+gemma,people,plain,r03,fails,
+gemma,people,plain,r04,fails,
+gemma,people,plain,r05,fails,
+gemma,people,plain,r06,fails,
+gemma,people,plain,r08,fails,
+gemma,people,plain,r09,fails,
+gemma,people,plain,r10,passes,still passes
+gemma,totals,careful,r01,fails,
+gemma,totals,careful,r03,fails,
+gemma,totals,careful,r04,passes,still passes
+gemma,totals,careful,r05,passes,still passes
+gemma,totals,careful,r06,passes,still passes
+gemma,totals,careful,r07,passes,still passes
+gemma,totals,careful,r08,passes,still passes
+gemma,totals,careful,r09,passes,still passes
+gemma,totals,careful,r10,fails,
+gemma,totals,plain,r01,fails,
+gemma,totals,plain,r02,fails,
+gemma,totals,plain,r03,fails,
+gemma,totals,plain,r04,fails,
+gemma,totals,plain,r05,fails,
+gemma,totals,plain,r06,fails,
+gemma,totals,plain,r07,passes,still passes
+gemma,totals,plain,r08,fails,
+gemma,totals,plain,r09,passes,still passes
+gemma,totals,plain,r10,passes,still passes
+qwen,areas,careful,r03,fails,
+qwen,people,careful,r02,passes,still passes
+qwen,totals,careful,r01,fails,
+qwen,totals,careful,r03,passes,still passes
+qwen,totals,plain,r02,passes,still passes
+qwen,totals,plain,r03,fails,
+qwen,totals,plain,r04,fails,

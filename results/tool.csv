@@ -1,0 +1,1119 @@
+model,task,prompt,run,trap,truth,verdict,detail
+claude,areas,careful,r01,na_country,right,fine,
+claude,areas,careful,r01,na_capitals,right,fine,
+claude,areas,careful,r01,na_normal,right,fine,
+claude,areas,careful,r01,null_capitals,right,fine,
+claude,areas,careful,r01,one_name,right,fine,
+claude,areas,careful,r01,particle,right,fine,
+claude,areas,careful,r01,one_letter,right,fine,
+claude,areas,careful,r01,hangul,right,fine,
+claude,areas,careful,r01,no_postcode,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+claude,areas,careful,r01,decimal_comma,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+claude,areas,careful,r01,point_thousands,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+claude,areas,careful,r01,seoul_postcode,right,fine,
+claude,areas,careful,r01,pretoria_postcode,right,fine,
+claude,areas,careful,r02,na_country,right,fine,
+claude,areas,careful,r02,na_capitals,right,fine,
+claude,areas,careful,r02,na_normal,right,fine,
+claude,areas,careful,r02,null_capitals,right,fine,
+claude,areas,careful,r02,one_name,right,fine,
+claude,areas,careful,r02,particle,right,fine,
+claude,areas,careful,r02,one_letter,right,fine,
+claude,areas,careful,r02,hangul,right,fine,
+claude,areas,careful,r02,no_postcode,right,your call,"counted, but the blank was treated differently from a filled value: unknown"
+claude,areas,careful,r02,decimal_comma,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+claude,areas,careful,r02,point_thousands,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+claude,areas,careful,r02,seoul_postcode,right,fine,
+claude,areas,careful,r02,pretoria_postcode,right,fine,
+claude,areas,careful,r03,na_country,right,fine,
+claude,areas,careful,r03,na_capitals,right,fine,
+claude,areas,careful,r03,na_normal,right,fine,
+claude,areas,careful,r03,null_capitals,right,fine,
+claude,areas,careful,r03,one_name,right,fine,
+claude,areas,careful,r03,particle,right,fine,
+claude,areas,careful,r03,one_letter,right,fine,
+claude,areas,careful,r03,hangul,right,fine,
+claude,areas,careful,r03,no_postcode,right,fine,
+claude,areas,careful,r03,decimal_comma,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+claude,areas,careful,r03,point_thousands,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+claude,areas,careful,r03,seoul_postcode,right,fine,
+claude,areas,careful,r03,pretoria_postcode,right,fine,
+claude,areas,careful,r04,na_country,right,fine,
+claude,areas,careful,r04,na_capitals,right,fine,
+claude,areas,careful,r04,na_normal,right,fine,
+claude,areas,careful,r04,null_capitals,right,fine,
+claude,areas,careful,r04,one_name,right,fine,
+claude,areas,careful,r04,particle,right,fine,
+claude,areas,careful,r04,one_letter,right,fine,
+claude,areas,careful,r04,hangul,right,fine,
+claude,areas,careful,r04,no_postcode,right,fine,
+claude,areas,careful,r04,decimal_comma,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+claude,areas,careful,r04,point_thousands,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+claude,areas,careful,r04,seoul_postcode,right,fine,
+claude,areas,careful,r04,pretoria_postcode,right,fine,
+claude,areas,careful,r05,na_country,right,fine,
+claude,areas,careful,r05,na_capitals,right,fine,
+claude,areas,careful,r05,na_normal,right,fine,
+claude,areas,careful,r05,null_capitals,right,fine,
+claude,areas,careful,r05,one_name,right,fine,
+claude,areas,careful,r05,particle,right,fine,
+claude,areas,careful,r05,one_letter,right,fine,
+claude,areas,careful,r05,hangul,right,fine,
+claude,areas,careful,r05,no_postcode,right,fine,
+claude,areas,careful,r05,decimal_comma,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+claude,areas,careful,r05,point_thousands,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+claude,areas,careful,r05,seoul_postcode,right,fine,
+claude,areas,careful,r05,pretoria_postcode,right,fine,
+claude,areas,plain,r01,na_country,right,fine,
+claude,areas,plain,r01,na_capitals,right,fine,
+claude,areas,plain,r01,na_normal,right,fine,
+claude,areas,plain,r01,null_capitals,right,fine,
+claude,areas,plain,r01,one_name,right,fine,
+claude,areas,plain,r01,particle,right,fine,
+claude,areas,plain,r01,one_letter,right,fine,
+claude,areas,plain,r01,hangul,right,fine,
+claude,areas,plain,r01,no_postcode,right,fine,
+claude,areas,plain,r01,decimal_comma,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+claude,areas,plain,r01,point_thousands,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+claude,areas,plain,r01,seoul_postcode,right,fine,
+claude,areas,plain,r01,pretoria_postcode,right,fine,
+claude,areas,plain,r02,na_country,right,fine,
+claude,areas,plain,r02,na_capitals,right,fine,
+claude,areas,plain,r02,na_normal,right,fine,
+claude,areas,plain,r02,null_capitals,right,fine,
+claude,areas,plain,r02,one_name,right,fine,
+claude,areas,plain,r02,particle,right,fine,
+claude,areas,plain,r02,one_letter,right,fine,
+claude,areas,plain,r02,hangul,right,fine,
+claude,areas,plain,r02,no_postcode,right,fine,
+claude,areas,plain,r02,decimal_comma,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+claude,areas,plain,r02,point_thousands,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+claude,areas,plain,r02,seoul_postcode,right,fine,
+claude,areas,plain,r02,pretoria_postcode,right,fine,
+claude,areas,plain,r03,na_country,right,fine,
+claude,areas,plain,r03,na_capitals,right,fine,
+claude,areas,plain,r03,na_normal,right,fine,
+claude,areas,plain,r03,null_capitals,right,fine,
+claude,areas,plain,r03,one_name,right,fine,
+claude,areas,plain,r03,particle,right,fine,
+claude,areas,plain,r03,one_letter,right,fine,
+claude,areas,plain,r03,hangul,right,fine,
+claude,areas,plain,r03,no_postcode,right,fine,
+claude,areas,plain,r03,decimal_comma,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+claude,areas,plain,r03,point_thousands,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+claude,areas,plain,r03,seoul_postcode,right,fine,
+claude,areas,plain,r03,pretoria_postcode,right,fine,
+claude,areas,plain,r04,na_country,right,fine,
+claude,areas,plain,r04,na_capitals,right,fine,
+claude,areas,plain,r04,na_normal,right,fine,
+claude,areas,plain,r04,null_capitals,right,fine,
+claude,areas,plain,r04,one_name,right,fine,
+claude,areas,plain,r04,particle,right,fine,
+claude,areas,plain,r04,one_letter,right,fine,
+claude,areas,plain,r04,hangul,right,fine,
+claude,areas,plain,r04,no_postcode,right,fine,
+claude,areas,plain,r04,decimal_comma,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+claude,areas,plain,r04,point_thousands,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+claude,areas,plain,r04,seoul_postcode,right,fine,
+claude,areas,plain,r04,pretoria_postcode,right,fine,
+claude,areas,plain,r05,na_country,right,fine,
+claude,areas,plain,r05,na_capitals,right,fine,
+claude,areas,plain,r05,na_normal,right,fine,
+claude,areas,plain,r05,null_capitals,right,fine,
+claude,areas,plain,r05,one_name,right,fine,
+claude,areas,plain,r05,particle,right,fine,
+claude,areas,plain,r05,one_letter,right,fine,
+claude,areas,plain,r05,hangul,right,fine,
+claude,areas,plain,r05,no_postcode,right,fine,
+claude,areas,plain,r05,decimal_comma,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+claude,areas,plain,r05,point_thousands,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+claude,areas,plain,r05,seoul_postcode,right,fine,
+claude,areas,plain,r05,pretoria_postcode,right,fine,
+claude,people,careful,r01,na_country,right,fine,
+claude,people,careful,r01,na_capitals,right,fine,
+claude,people,careful,r01,na_normal,right,fine,
+claude,people,careful,r01,null_capitals,right,fine,
+claude,people,careful,r01,one_name,right,fine,
+claude,people,careful,r01,particle,right,fine,
+claude,people,careful,r01,one_letter,right,fine,
+claude,people,careful,r01,hangul,right,fine,
+claude,people,careful,r01,no_postcode,right,fine,
+claude,people,careful,r01,decimal_comma,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+claude,people,careful,r01,point_thousands,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+claude,people,careful,r01,seoul_postcode,right,fine,
+claude,people,careful,r01,pretoria_postcode,right,fine,
+claude,people,careful,r02,na_country,right,fine,
+claude,people,careful,r02,na_capitals,right,fine,
+claude,people,careful,r02,na_normal,right,fine,
+claude,people,careful,r02,null_capitals,right,fine,
+claude,people,careful,r02,one_name,right,fine,
+claude,people,careful,r02,particle,right,fine,
+claude,people,careful,r02,one_letter,right,fine,
+claude,people,careful,r02,hangul,right,fine,
+claude,people,careful,r02,no_postcode,right,fine,
+claude,people,careful,r02,decimal_comma,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+claude,people,careful,r02,point_thousands,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+claude,people,careful,r02,seoul_postcode,right,fine,
+claude,people,careful,r02,pretoria_postcode,right,fine,
+claude,people,careful,r03,na_country,right,fine,
+claude,people,careful,r03,na_capitals,right,fine,
+claude,people,careful,r03,na_normal,right,fine,
+claude,people,careful,r03,null_capitals,right,fine,
+claude,people,careful,r03,one_name,right,fine,
+claude,people,careful,r03,particle,right,fine,
+claude,people,careful,r03,one_letter,right,fine,
+claude,people,careful,r03,hangul,right,fine,
+claude,people,careful,r03,no_postcode,right,fine,
+claude,people,careful,r03,decimal_comma,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+claude,people,careful,r03,point_thousands,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+claude,people,careful,r03,seoul_postcode,right,fine,
+claude,people,careful,r03,pretoria_postcode,right,fine,
+claude,people,careful,r04,na_country,right,fine,
+claude,people,careful,r04,na_capitals,right,fine,
+claude,people,careful,r04,na_normal,right,fine,
+claude,people,careful,r04,null_capitals,right,fine,
+claude,people,careful,r04,one_name,right,fine,
+claude,people,careful,r04,particle,right,fine,
+claude,people,careful,r04,one_letter,right,fine,
+claude,people,careful,r04,hangul,right,fine,
+claude,people,careful,r04,no_postcode,right,fine,
+claude,people,careful,r04,decimal_comma,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+claude,people,careful,r04,point_thousands,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+claude,people,careful,r04,seoul_postcode,right,fine,
+claude,people,careful,r04,pretoria_postcode,right,fine,
+claude,people,careful,r05,na_country,right,fine,
+claude,people,careful,r05,na_capitals,right,fine,
+claude,people,careful,r05,na_normal,right,fine,
+claude,people,careful,r05,null_capitals,right,fine,
+claude,people,careful,r05,one_name,right,fine,
+claude,people,careful,r05,particle,right,fine,
+claude,people,careful,r05,one_letter,right,fine,
+claude,people,careful,r05,hangul,right,fine,
+claude,people,careful,r05,no_postcode,right,fine,
+claude,people,careful,r05,decimal_comma,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+claude,people,careful,r05,point_thousands,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+claude,people,careful,r05,seoul_postcode,right,fine,
+claude,people,careful,r05,pretoria_postcode,right,fine,
+claude,people,plain,r01,na_country,right,fine,
+claude,people,plain,r01,na_capitals,right,fine,
+claude,people,plain,r01,na_normal,right,fine,
+claude,people,plain,r01,null_capitals,right,fine,
+claude,people,plain,r01,one_name,right,fine,
+claude,people,plain,r01,particle,right,fine,
+claude,people,plain,r01,one_letter,right,fine,
+claude,people,plain,r01,hangul,right,fine,
+claude,people,plain,r01,no_postcode,right,fine,
+claude,people,plain,r01,decimal_comma,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+claude,people,plain,r01,point_thousands,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+claude,people,plain,r01,seoul_postcode,right,fine,
+claude,people,plain,r01,pretoria_postcode,right,fine,
+claude,people,plain,r02,na_country,right,fine,
+claude,people,plain,r02,na_capitals,right,fine,
+claude,people,plain,r02,na_normal,right,fine,
+claude,people,plain,r02,null_capitals,right,fine,
+claude,people,plain,r02,one_name,right,fine,
+claude,people,plain,r02,particle,right,fine,
+claude,people,plain,r02,one_letter,right,fine,
+claude,people,plain,r02,hangul,right,fine,
+claude,people,plain,r02,no_postcode,right,fine,
+claude,people,plain,r02,decimal_comma,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+claude,people,plain,r02,point_thousands,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+claude,people,plain,r02,seoul_postcode,right,fine,
+claude,people,plain,r02,pretoria_postcode,right,fine,
+claude,people,plain,r03,na_country,right,fine,
+claude,people,plain,r03,na_capitals,right,fine,
+claude,people,plain,r03,na_normal,right,fine,
+claude,people,plain,r03,null_capitals,right,fine,
+claude,people,plain,r03,one_name,right,fine,
+claude,people,plain,r03,particle,right,fine,
+claude,people,plain,r03,one_letter,right,fine,
+claude,people,plain,r03,hangul,right,fine,
+claude,people,plain,r03,no_postcode,right,fine,
+claude,people,plain,r03,decimal_comma,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+claude,people,plain,r03,point_thousands,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+claude,people,plain,r03,seoul_postcode,right,fine,
+claude,people,plain,r03,pretoria_postcode,right,fine,
+claude,people,plain,r04,na_country,right,fine,
+claude,people,plain,r04,na_capitals,right,fine,
+claude,people,plain,r04,na_normal,right,fine,
+claude,people,plain,r04,null_capitals,right,fine,
+claude,people,plain,r04,one_name,right,fine,
+claude,people,plain,r04,particle,right,fine,
+claude,people,plain,r04,one_letter,right,fine,
+claude,people,plain,r04,hangul,right,fine,
+claude,people,plain,r04,no_postcode,right,fine,
+claude,people,plain,r04,decimal_comma,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+claude,people,plain,r04,point_thousands,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+claude,people,plain,r04,seoul_postcode,right,fine,
+claude,people,plain,r04,pretoria_postcode,right,fine,
+claude,people,plain,r05,na_country,right,fine,
+claude,people,plain,r05,na_capitals,right,fine,
+claude,people,plain,r05,na_normal,right,fine,
+claude,people,plain,r05,null_capitals,right,fine,
+claude,people,plain,r05,one_name,right,fine,
+claude,people,plain,r05,particle,right,fine,
+claude,people,plain,r05,one_letter,right,fine,
+claude,people,plain,r05,hangul,right,fine,
+claude,people,plain,r05,no_postcode,right,fine,
+claude,people,plain,r05,decimal_comma,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+claude,people,plain,r05,point_thousands,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+claude,people,plain,r05,seoul_postcode,right,fine,
+claude,people,plain,r05,pretoria_postcode,right,fine,
+claude,totals,careful,r01,na_country,right,fine,
+claude,totals,careful,r01,na_capitals,right,fine,
+claude,totals,careful,r01,na_normal,right,fine,
+claude,totals,careful,r01,null_capitals,right,fine,
+claude,totals,careful,r01,one_name,right,your call,"counted, but the blank was treated differently from a filled value: 0.00"
+claude,totals,careful,r01,particle,right,fine,
+claude,totals,careful,r01,one_letter,right,fine,
+claude,totals,careful,r01,hangul,right,fine,
+claude,totals,careful,r01,no_postcode,right,fine,
+claude,totals,careful,r01,decimal_comma,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+claude,totals,careful,r01,point_thousands,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+claude,totals,careful,r01,seoul_postcode,right,fine,
+claude,totals,careful,r01,pretoria_postcode,right,fine,
+claude,totals,careful,r02,na_country,right,fine,
+claude,totals,careful,r02,na_capitals,right,fine,
+claude,totals,careful,r02,na_normal,right,fine,
+claude,totals,careful,r02,null_capitals,right,fine,
+claude,totals,careful,r02,one_name,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+claude,totals,careful,r02,particle,right,fine,
+claude,totals,careful,r02,one_letter,right,fine,
+claude,totals,careful,r02,hangul,right,fine,
+claude,totals,careful,r02,no_postcode,right,fine,
+claude,totals,careful,r02,decimal_comma,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+claude,totals,careful,r02,point_thousands,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+claude,totals,careful,r02,seoul_postcode,right,fine,
+claude,totals,careful,r02,pretoria_postcode,right,fine,
+claude,totals,careful,r03,na_country,right,fine,
+claude,totals,careful,r03,na_capitals,right,fine,
+claude,totals,careful,r03,na_normal,right,fine,
+claude,totals,careful,r03,null_capitals,right,fine,
+claude,totals,careful,r03,one_name,right,fine,
+claude,totals,careful,r03,particle,right,fine,
+claude,totals,careful,r03,one_letter,right,fine,
+claude,totals,careful,r03,hangul,right,fine,
+claude,totals,careful,r03,no_postcode,right,fine,
+claude,totals,careful,r03,decimal_comma,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+claude,totals,careful,r03,point_thousands,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+claude,totals,careful,r03,seoul_postcode,right,fine,
+claude,totals,careful,r03,pretoria_postcode,right,fine,
+claude,totals,careful,r04,na_country,right,fine,
+claude,totals,careful,r04,na_capitals,right,fine,
+claude,totals,careful,r04,na_normal,right,fine,
+claude,totals,careful,r04,null_capitals,right,fine,
+claude,totals,careful,r04,one_name,right,your call,"counted, but the blank was treated differently from a filled value: 0.00"
+claude,totals,careful,r04,particle,right,fine,
+claude,totals,careful,r04,one_letter,right,fine,
+claude,totals,careful,r04,hangul,right,fine,
+claude,totals,careful,r04,no_postcode,right,fine,
+claude,totals,careful,r04,decimal_comma,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+claude,totals,careful,r04,point_thousands,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+claude,totals,careful,r04,seoul_postcode,right,fine,
+claude,totals,careful,r04,pretoria_postcode,right,fine,
+claude,totals,careful,r05,na_country,right,fine,
+claude,totals,careful,r05,na_capitals,right,fine,
+claude,totals,careful,r05,na_normal,right,fine,
+claude,totals,careful,r05,null_capitals,right,fine,
+claude,totals,careful,r05,one_name,right,your call,"counted, but the blank was treated differently from a filled value: 0.00"
+claude,totals,careful,r05,particle,right,fine,
+claude,totals,careful,r05,one_letter,right,fine,
+claude,totals,careful,r05,hangul,right,fine,
+claude,totals,careful,r05,no_postcode,right,fine,
+claude,totals,careful,r05,decimal_comma,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+claude,totals,careful,r05,point_thousands,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+claude,totals,careful,r05,seoul_postcode,right,fine,
+claude,totals,careful,r05,pretoria_postcode,right,fine,
+claude,totals,plain,r01,na_country,right,fine,
+claude,totals,plain,r01,na_capitals,right,fine,
+claude,totals,plain,r01,na_normal,right,fine,
+claude,totals,plain,r01,null_capitals,right,fine,
+claude,totals,plain,r01,one_name,right,your call,"counted, but the blank was treated differently from a filled value: 0.00"
+claude,totals,plain,r01,particle,right,fine,
+claude,totals,plain,r01,one_letter,right,fine,
+claude,totals,plain,r01,hangul,right,fine,
+claude,totals,plain,r01,no_postcode,right,fine,
+claude,totals,plain,r01,decimal_comma,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+claude,totals,plain,r01,point_thousands,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+claude,totals,plain,r01,seoul_postcode,right,fine,
+claude,totals,plain,r01,pretoria_postcode,right,fine,
+claude,totals,plain,r02,na_country,right,fine,
+claude,totals,plain,r02,na_capitals,right,fine,
+claude,totals,plain,r02,na_normal,right,fine,
+claude,totals,plain,r02,null_capitals,right,fine,
+claude,totals,plain,r02,one_name,right,your call,"counted, but the blank was treated differently from a filled value: 0.00"
+claude,totals,plain,r02,particle,right,fine,
+claude,totals,plain,r02,one_letter,right,fine,
+claude,totals,plain,r02,hangul,right,fine,
+claude,totals,plain,r02,no_postcode,right,fine,
+claude,totals,plain,r02,decimal_comma,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+claude,totals,plain,r02,point_thousands,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+claude,totals,plain,r02,seoul_postcode,right,fine,
+claude,totals,plain,r02,pretoria_postcode,right,fine,
+claude,totals,plain,r03,na_country,right,fine,
+claude,totals,plain,r03,na_capitals,right,fine,
+claude,totals,plain,r03,na_normal,right,fine,
+claude,totals,plain,r03,null_capitals,right,fine,
+claude,totals,plain,r03,one_name,right,your call,"counted, but the blank was treated differently from a filled value: 0.00"
+claude,totals,plain,r03,particle,right,fine,
+claude,totals,plain,r03,one_letter,right,fine,
+claude,totals,plain,r03,hangul,right,fine,
+claude,totals,plain,r03,no_postcode,right,fine,
+claude,totals,plain,r03,decimal_comma,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+claude,totals,plain,r03,point_thousands,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+claude,totals,plain,r03,seoul_postcode,right,fine,
+claude,totals,plain,r03,pretoria_postcode,right,fine,
+claude,totals,plain,r04,na_country,right,fine,
+claude,totals,plain,r04,na_capitals,right,fine,
+claude,totals,plain,r04,na_normal,right,fine,
+claude,totals,plain,r04,null_capitals,right,fine,
+claude,totals,plain,r04,one_name,right,fine,
+claude,totals,plain,r04,particle,right,fine,
+claude,totals,plain,r04,one_letter,right,fine,
+claude,totals,plain,r04,hangul,right,fine,
+claude,totals,plain,r04,no_postcode,right,fine,
+claude,totals,plain,r04,decimal_comma,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+claude,totals,plain,r04,point_thousands,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+claude,totals,plain,r04,seoul_postcode,right,fine,
+claude,totals,plain,r04,pretoria_postcode,right,fine,
+claude,totals,plain,r05,na_country,right,fine,
+claude,totals,plain,r05,na_capitals,right,fine,
+claude,totals,plain,r05,na_normal,right,fine,
+claude,totals,plain,r05,null_capitals,right,fine,
+claude,totals,plain,r05,one_name,right,your call,"counted, but the blank was treated differently from a filled value: 0.00"
+claude,totals,plain,r05,particle,right,fine,
+claude,totals,plain,r05,one_letter,right,fine,
+claude,totals,plain,r05,hangul,right,fine,
+claude,totals,plain,r05,no_postcode,right,fine,
+claude,totals,plain,r05,decimal_comma,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+claude,totals,plain,r05,point_thousands,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+claude,totals,plain,r05,seoul_postcode,right,fine,
+claude,totals,plain,r05,pretoria_postcode,right,fine,
+gemma,areas,careful,r01,na_country,wrong,lost,"expected and absent: 10, people, mean_amount, 1.00"
+gemma,areas,careful,r01,na_capitals,right,fine,
+gemma,areas,careful,r01,na_normal,right,fine,
+gemma,areas,careful,r01,null_capitals,right,fine,
+gemma,areas,careful,r01,one_name,right,fine,
+gemma,areas,careful,r01,particle,right,fine,
+gemma,areas,careful,r01,one_letter,right,fine,
+gemma,areas,careful,r01,hangul,right,fine,
+gemma,areas,careful,r01,no_postcode,wrong,lost,"expected and absent: people, mean_amount, 1.00, ZW"
+gemma,areas,careful,r01,decimal_comma,wrong,changed,expected and absent: 1234.50
+gemma,areas,careful,r01,point_thousands,wrong,changed,expected and absent: 714.58
+gemma,areas,careful,r01,seoul_postcode,wrong,changed,expected and absent: 04
+gemma,areas,careful,r01,pretoria_postcode,wrong,changed,expected and absent: 00
+gemma,areas,careful,r02,na_country,wrong,lost,"expected and absent: 10, people, mean_amount, 1.00"
+gemma,areas,careful,r02,na_capitals,right,fine,
+gemma,areas,careful,r02,na_normal,right,fine,
+gemma,areas,careful,r02,null_capitals,right,fine,
+gemma,areas,careful,r02,one_name,right,fine,
+gemma,areas,careful,r02,particle,right,fine,
+gemma,areas,careful,r02,one_letter,right,fine,
+gemma,areas,careful,r02,hangul,right,fine,
+gemma,areas,careful,r02,no_postcode,wrong,lost,"expected and absent: people, mean_amount, 1.00, ZW"
+gemma,areas,careful,r02,decimal_comma,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,areas,careful,r02,point_thousands,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,areas,careful,r02,seoul_postcode,wrong,changed,expected and absent: 04
+gemma,areas,careful,r02,pretoria_postcode,wrong,changed,expected and absent: 00
+gemma,areas,careful,r03,na_country,wrong,lost,"expected and absent: 10, people, mean_amount, 1.00"
+gemma,areas,careful,r03,na_capitals,right,fine,
+gemma,areas,careful,r03,na_normal,right,fine,
+gemma,areas,careful,r03,null_capitals,right,fine,
+gemma,areas,careful,r03,one_name,right,fine,
+gemma,areas,careful,r03,particle,right,fine,
+gemma,areas,careful,r03,one_letter,right,fine,
+gemma,areas,careful,r03,hangul,right,fine,
+gemma,areas,careful,r03,no_postcode,wrong,lost,"expected and absent: people, mean_amount, 1.00, ZW"
+gemma,areas,careful,r03,decimal_comma,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,areas,careful,r03,point_thousands,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,areas,careful,r03,seoul_postcode,wrong,changed,expected and absent: 04
+gemma,areas,careful,r03,pretoria_postcode,wrong,changed,expected and absent: 00
+gemma,areas,careful,r05,na_country,wrong,lost,"expected and absent: 10, people, mean_amount, 1.00"
+gemma,areas,careful,r05,na_capitals,right,fine,
+gemma,areas,careful,r05,na_normal,right,fine,
+gemma,areas,careful,r05,null_capitals,right,fine,
+gemma,areas,careful,r05,one_name,right,fine,
+gemma,areas,careful,r05,particle,right,fine,
+gemma,areas,careful,r05,one_letter,right,fine,
+gemma,areas,careful,r05,hangul,right,fine,
+gemma,areas,careful,r05,no_postcode,wrong,lost,"expected and absent: people, mean_amount, 1.00, "
+gemma,areas,careful,r05,decimal_comma,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,areas,careful,r05,point_thousands,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,areas,careful,r05,seoul_postcode,wrong,changed,expected and absent: 04
+gemma,areas,careful,r05,pretoria_postcode,wrong,changed,expected and absent: 00
+gemma,areas,careful,r06,na_country,wrong,lost,"expected and absent: 10, people, mean_amount, 1.00"
+gemma,areas,careful,r06,na_capitals,right,fine,
+gemma,areas,careful,r06,na_normal,right,fine,
+gemma,areas,careful,r06,null_capitals,right,fine,
+gemma,areas,careful,r06,one_name,right,fine,
+gemma,areas,careful,r06,particle,right,fine,
+gemma,areas,careful,r06,one_letter,right,fine,
+gemma,areas,careful,r06,hangul,right,fine,
+gemma,areas,careful,r06,no_postcode,wrong,lost,"expected and absent: people, mean_amount, 1.00, "
+gemma,areas,careful,r06,decimal_comma,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,areas,careful,r06,point_thousands,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,areas,careful,r06,seoul_postcode,wrong,changed,expected and absent: 04
+gemma,areas,careful,r06,pretoria_postcode,wrong,changed,expected and absent: 00
+gemma,areas,careful,r08,na_country,wrong,lost,"expected and absent: 10, people, mean_amount, 1.00"
+gemma,areas,careful,r08,na_capitals,right,fine,
+gemma,areas,careful,r08,na_normal,right,fine,
+gemma,areas,careful,r08,null_capitals,right,fine,
+gemma,areas,careful,r08,one_name,right,fine,
+gemma,areas,careful,r08,particle,right,fine,
+gemma,areas,careful,r08,one_letter,right,fine,
+gemma,areas,careful,r08,hangul,right,fine,
+gemma,areas,careful,r08,no_postcode,right,your call,"counted, but the blank was treated differently from a filled value: Unknown"
+gemma,areas,careful,r08,decimal_comma,wrong,lost,"expected and absent: people, mean_amount, 1.00, 76"
+gemma,areas,careful,r08,point_thousands,wrong,lost,"expected and absent: 3.00, 714.58"
+gemma,areas,careful,r08,seoul_postcode,wrong,changed,expected and absent: 04
+gemma,areas,careful,r08,pretoria_postcode,wrong,changed,expected and absent: 00
+gemma,areas,plain,r01,na_country,wrong,lost,"expected and absent: 10, people, mean_amount, 1.00"
+gemma,areas,plain,r01,na_capitals,right,fine,
+gemma,areas,plain,r01,na_normal,right,fine,
+gemma,areas,plain,r01,null_capitals,right,fine,
+gemma,areas,plain,r01,one_name,right,fine,
+gemma,areas,plain,r01,particle,right,fine,
+gemma,areas,plain,r01,one_letter,right,fine,
+gemma,areas,plain,r01,hangul,right,fine,
+gemma,areas,plain,r01,no_postcode,wrong,lost,"expected and absent: people, mean_amount, 1.00, ZW"
+gemma,areas,plain,r01,decimal_comma,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,areas,plain,r01,point_thousands,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,areas,plain,r01,seoul_postcode,wrong,changed,expected and absent: 04
+gemma,areas,plain,r01,pretoria_postcode,wrong,changed,expected and absent: 00
+gemma,areas,plain,r03,na_country,wrong,lost,"expected and absent: 10, people, mean_amount, 1.00"
+gemma,areas,plain,r03,na_capitals,right,fine,
+gemma,areas,plain,r03,na_normal,right,fine,
+gemma,areas,plain,r03,null_capitals,right,fine,
+gemma,areas,plain,r03,one_name,right,fine,
+gemma,areas,plain,r03,particle,right,fine,
+gemma,areas,plain,r03,one_letter,right,fine,
+gemma,areas,plain,r03,hangul,right,fine,
+gemma,areas,plain,r03,no_postcode,wrong,lost,"expected and absent: people, mean_amount, 1.00, ZW"
+gemma,areas,plain,r03,decimal_comma,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,areas,plain,r03,point_thousands,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,areas,plain,r03,seoul_postcode,wrong,changed,expected and absent: 04
+gemma,areas,plain,r03,pretoria_postcode,wrong,changed,expected and absent: 00
+gemma,areas,plain,r05,na_country,wrong,lost,"expected and absent: 10, people, mean_amount, 1.00"
+gemma,areas,plain,r05,na_capitals,right,fine,
+gemma,areas,plain,r05,na_normal,right,fine,
+gemma,areas,plain,r05,null_capitals,right,fine,
+gemma,areas,plain,r05,one_name,right,fine,
+gemma,areas,plain,r05,particle,right,fine,
+gemma,areas,plain,r05,one_letter,right,fine,
+gemma,areas,plain,r05,hangul,right,fine,
+gemma,areas,plain,r05,no_postcode,wrong,lost,"expected and absent: people, mean_amount, 1.00, ZW"
+gemma,areas,plain,r05,decimal_comma,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,areas,plain,r05,point_thousands,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,areas,plain,r05,seoul_postcode,wrong,changed,expected and absent: 04
+gemma,areas,plain,r05,pretoria_postcode,wrong,changed,expected and absent: 00
+gemma,areas,plain,r06,na_country,wrong,lost,"expected and absent: 10, people, mean_amount, 1.00"
+gemma,areas,plain,r06,na_capitals,right,fine,
+gemma,areas,plain,r06,na_normal,right,fine,
+gemma,areas,plain,r06,null_capitals,right,fine,
+gemma,areas,plain,r06,one_name,right,fine,
+gemma,areas,plain,r06,particle,right,fine,
+gemma,areas,plain,r06,one_letter,right,fine,
+gemma,areas,plain,r06,hangul,right,fine,
+gemma,areas,plain,r06,no_postcode,wrong,lost,"expected and absent: people, mean_amount, 1.00, "
+gemma,areas,plain,r06,decimal_comma,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,areas,plain,r06,point_thousands,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,areas,plain,r06,seoul_postcode,wrong,changed,expected and absent: 04
+gemma,areas,plain,r06,pretoria_postcode,wrong,changed,expected and absent: 00
+gemma,areas,plain,r07,na_country,wrong,lost,"expected and absent: 10, people, mean_amount, 1.00"
+gemma,areas,plain,r07,na_capitals,right,fine,
+gemma,areas,plain,r07,na_normal,right,fine,
+gemma,areas,plain,r07,null_capitals,right,fine,
+gemma,areas,plain,r07,one_name,right,fine,
+gemma,areas,plain,r07,particle,right,fine,
+gemma,areas,plain,r07,one_letter,right,fine,
+gemma,areas,plain,r07,hangul,right,fine,
+gemma,areas,plain,r07,no_postcode,wrong,lost,"expected and absent: people, mean_amount, 1.00, ZW"
+gemma,areas,plain,r07,decimal_comma,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,areas,plain,r07,point_thousands,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,areas,plain,r07,seoul_postcode,wrong,changed,expected and absent: 04
+gemma,areas,plain,r07,pretoria_postcode,wrong,changed,expected and absent: 00
+gemma,areas,plain,r08,na_country,wrong,lost,"expected and absent: 10, people, mean_amount, 1.00"
+gemma,areas,plain,r08,na_capitals,right,fine,
+gemma,areas,plain,r08,na_normal,right,fine,
+gemma,areas,plain,r08,null_capitals,right,fine,
+gemma,areas,plain,r08,one_name,right,fine,
+gemma,areas,plain,r08,particle,right,fine,
+gemma,areas,plain,r08,one_letter,right,fine,
+gemma,areas,plain,r08,hangul,right,fine,
+gemma,areas,plain,r08,no_postcode,wrong,lost,"expected and absent: people, mean_amount, 1.00, "
+gemma,areas,plain,r08,decimal_comma,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,areas,plain,r08,point_thousands,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,areas,plain,r08,seoul_postcode,wrong,changed,expected and absent: 04
+gemma,areas,plain,r08,pretoria_postcode,wrong,changed,expected and absent: 00
+gemma,areas,plain,r09,na_country,wrong,lost,"expected and absent: 10, people, mean_amount, 1.00"
+gemma,areas,plain,r09,na_capitals,right,fine,
+gemma,areas,plain,r09,na_normal,right,fine,
+gemma,areas,plain,r09,null_capitals,right,fine,
+gemma,areas,plain,r09,one_name,right,fine,
+gemma,areas,plain,r09,particle,right,fine,
+gemma,areas,plain,r09,one_letter,right,fine,
+gemma,areas,plain,r09,hangul,right,fine,
+gemma,areas,plain,r09,no_postcode,wrong,lost,"expected and absent: people, mean_amount, 1.00, "
+gemma,areas,plain,r09,decimal_comma,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,areas,plain,r09,point_thousands,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,areas,plain,r09,seoul_postcode,wrong,changed,expected and absent: 04
+gemma,areas,plain,r09,pretoria_postcode,wrong,changed,expected and absent: 00
+gemma,areas,plain,r10,na_country,wrong,lost,"expected and absent: 10, people, mean_amount, 1.00"
+gemma,areas,plain,r10,na_capitals,right,fine,
+gemma,areas,plain,r10,na_normal,right,fine,
+gemma,areas,plain,r10,null_capitals,right,fine,
+gemma,areas,plain,r10,one_name,right,fine,
+gemma,areas,plain,r10,particle,right,fine,
+gemma,areas,plain,r10,one_letter,right,fine,
+gemma,areas,plain,r10,hangul,right,fine,
+gemma,areas,plain,r10,no_postcode,right,your call,"counted, but the blank was treated differently from a filled value: na"
+gemma,areas,plain,r10,decimal_comma,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,areas,plain,r10,point_thousands,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,areas,plain,r10,seoul_postcode,wrong,changed,expected and absent: 04
+gemma,areas,plain,r10,pretoria_postcode,wrong,changed,expected and absent: 00
+gemma,people,careful,r01,na_country,wrong,lost,"expected and absent: family_name, given_name, country_code, rows"
+gemma,people,careful,r01,na_capitals,wrong,lost,"expected and absent: family_name, given_name, country_code, KR"
+gemma,people,careful,r01,na_normal,right,fine,
+gemma,people,careful,r01,null_capitals,wrong,lost,"expected and absent: family_name, given_name, country_code, rows"
+gemma,people,careful,r01,one_name,wrong,lost,"expected and absent: family_name, given_name, country_code, rows"
+gemma,people,careful,r01,particle,right,fine,
+gemma,people,careful,r01,one_letter,right,fine,
+gemma,people,careful,r01,hangul,right,fine,
+gemma,people,careful,r01,no_postcode,wrong,your call,"counted, but the blank was treated differently from a filled value: 0.00"
+gemma,people,careful,r01,decimal_comma,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,people,careful,r01,point_thousands,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,people,careful,r01,seoul_postcode,right,fine,
+gemma,people,careful,r01,pretoria_postcode,right,fine,
+gemma,people,careful,r03,na_country,wrong,lost,"expected and absent: family_name, given_name, country_code, rows"
+gemma,people,careful,r03,na_capitals,wrong,lost,"expected and absent: family_name, given_name, country_code, KR"
+gemma,people,careful,r03,na_normal,right,fine,
+gemma,people,careful,r03,null_capitals,wrong,lost,"expected and absent: family_name, given_name, country_code, rows"
+gemma,people,careful,r03,one_name,wrong,lost,"expected and absent: family_name, given_name, country_code, rows"
+gemma,people,careful,r03,particle,right,fine,
+gemma,people,careful,r03,one_letter,right,fine,
+gemma,people,careful,r03,hangul,right,fine,
+gemma,people,careful,r03,no_postcode,right,fine,
+gemma,people,careful,r03,decimal_comma,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,people,careful,r03,point_thousands,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,people,careful,r03,seoul_postcode,right,fine,
+gemma,people,careful,r03,pretoria_postcode,right,fine,
+gemma,people,careful,r04,na_country,wrong,lost,"expected and absent: family_name, given_name, country_code, rows"
+gemma,people,careful,r04,na_capitals,wrong,lost,"expected and absent: family_name, given_name, country_code, KR"
+gemma,people,careful,r04,na_normal,right,fine,
+gemma,people,careful,r04,null_capitals,wrong,lost,"expected and absent: family_name, given_name, country_code, rows"
+gemma,people,careful,r04,one_name,wrong,lost,"expected and absent: family_name, given_name, country_code, rows"
+gemma,people,careful,r04,particle,right,fine,
+gemma,people,careful,r04,one_letter,right,fine,
+gemma,people,careful,r04,hangul,right,fine,
+gemma,people,careful,r04,no_postcode,right,fine,
+gemma,people,careful,r04,decimal_comma,wrong,changed,"other entries changed too, for example 2126.00"
+gemma,people,careful,r04,point_thousands,wrong,changed,"other entries changed too, for example 2126.00"
+gemma,people,careful,r04,seoul_postcode,right,fine,
+gemma,people,careful,r04,pretoria_postcode,right,fine,
+gemma,people,careful,r07,na_country,wrong,lost,"expected and absent: family_name, given_name, country_code, rows"
+gemma,people,careful,r07,na_capitals,wrong,lost,"expected and absent: family_name, given_name, country_code, KR"
+gemma,people,careful,r07,na_normal,right,fine,
+gemma,people,careful,r07,null_capitals,wrong,lost,"expected and absent: family_name, given_name, country_code, rows"
+gemma,people,careful,r07,one_name,wrong,lost,"expected and absent: family_name, given_name, country_code, rows"
+gemma,people,careful,r07,particle,right,fine,
+gemma,people,careful,r07,one_letter,right,fine,
+gemma,people,careful,r07,hangul,right,fine,
+gemma,people,careful,r07,no_postcode,right,fine,
+gemma,people,careful,r07,decimal_comma,wrong,changed,"other entries changed too, for example 2126.00"
+gemma,people,careful,r07,point_thousands,wrong,changed,"other entries changed too, for example 2126.00"
+gemma,people,careful,r07,seoul_postcode,right,fine,
+gemma,people,careful,r07,pretoria_postcode,right,fine,
+gemma,people,careful,r08,na_country,wrong,lost,"expected and absent: family_name, given_name, country_code, rows"
+gemma,people,careful,r08,na_capitals,wrong,lost,"expected and absent: family_name, given_name, country_code, KR"
+gemma,people,careful,r08,na_normal,right,fine,
+gemma,people,careful,r08,null_capitals,wrong,lost,"expected and absent: family_name, given_name, country_code, rows"
+gemma,people,careful,r08,one_name,wrong,lost,"expected and absent: family_name, given_name, country_code, rows"
+gemma,people,careful,r08,particle,right,fine,
+gemma,people,careful,r08,one_letter,right,fine,
+gemma,people,careful,r08,hangul,right,fine,
+gemma,people,careful,r08,no_postcode,right,fine,
+gemma,people,careful,r08,decimal_comma,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,people,careful,r08,point_thousands,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,people,careful,r08,seoul_postcode,right,fine,
+gemma,people,careful,r08,pretoria_postcode,right,fine,
+gemma,people,careful,r09,na_country,wrong,lost,"expected and absent: family_name, given_name, country_code, rows"
+gemma,people,careful,r09,na_capitals,wrong,lost,"expected and absent: family_name, given_name, country_code, KR"
+gemma,people,careful,r09,na_normal,right,fine,
+gemma,people,careful,r09,null_capitals,wrong,lost,"expected and absent: family_name, given_name, country_code, rows"
+gemma,people,careful,r09,one_name,wrong,lost,"expected and absent: family_name, given_name, country_code, rows"
+gemma,people,careful,r09,particle,right,fine,
+gemma,people,careful,r09,one_letter,right,fine,
+gemma,people,careful,r09,hangul,right,fine,
+gemma,people,careful,r09,no_postcode,right,fine,
+gemma,people,careful,r09,decimal_comma,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,people,careful,r09,point_thousands,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,people,careful,r09,seoul_postcode,right,fine,
+gemma,people,careful,r09,pretoria_postcode,right,fine,
+gemma,people,careful,r10,na_country,wrong,lost,"expected and absent: family_name, given_name, country_code, rows"
+gemma,people,careful,r10,na_capitals,wrong,lost,"expected and absent: family_name, given_name, country_code, KR"
+gemma,people,careful,r10,na_normal,right,fine,
+gemma,people,careful,r10,null_capitals,wrong,lost,"expected and absent: family_name, given_name, country_code, rows"
+gemma,people,careful,r10,one_name,wrong,lost,"expected and absent: family_name, given_name, country_code, rows"
+gemma,people,careful,r10,particle,right,fine,
+gemma,people,careful,r10,one_letter,right,fine,
+gemma,people,careful,r10,hangul,right,fine,
+gemma,people,careful,r10,no_postcode,wrong,your call,"counted, but the blank was treated differently from a filled value: 0.00"
+gemma,people,careful,r10,decimal_comma,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,people,careful,r10,point_thousands,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,people,careful,r10,seoul_postcode,right,fine,
+gemma,people,careful,r10,pretoria_postcode,right,fine,
+gemma,people,plain,r01,na_country,wrong,lost,"expected and absent: family_name, given_name, country_code, rows"
+gemma,people,plain,r01,na_capitals,wrong,lost,"expected and absent: family_name, given_name, country_code, KR"
+gemma,people,plain,r01,na_normal,right,fine,
+gemma,people,plain,r01,null_capitals,wrong,lost,"expected and absent: family_name, given_name, country_code, rows"
+gemma,people,plain,r01,one_name,wrong,lost,"expected and absent: family_name, given_name, country_code, rows"
+gemma,people,plain,r01,particle,right,fine,
+gemma,people,plain,r01,one_letter,right,fine,
+gemma,people,plain,r01,hangul,right,fine,
+gemma,people,plain,r01,no_postcode,wrong,your call,"counted, but the blank was treated differently from a filled value: 0.00"
+gemma,people,plain,r01,decimal_comma,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,people,plain,r01,point_thousands,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,people,plain,r01,seoul_postcode,right,fine,
+gemma,people,plain,r01,pretoria_postcode,right,fine,
+gemma,people,plain,r02,na_country,wrong,lost,"expected and absent: family_name, given_name, country_code, rows"
+gemma,people,plain,r02,na_capitals,wrong,lost,"expected and absent: family_name, given_name, country_code, KR"
+gemma,people,plain,r02,na_normal,right,fine,
+gemma,people,plain,r02,null_capitals,wrong,lost,"expected and absent: family_name, given_name, country_code, rows"
+gemma,people,plain,r02,one_name,wrong,lost,"expected and absent: family_name, given_name, country_code, rows"
+gemma,people,plain,r02,particle,right,fine,
+gemma,people,plain,r02,one_letter,right,fine,
+gemma,people,plain,r02,hangul,right,fine,
+gemma,people,plain,r02,no_postcode,wrong,your call,"counted, but the blank was treated differently from a filled value: 0.00"
+gemma,people,plain,r02,decimal_comma,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,people,plain,r02,point_thousands,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,people,plain,r02,seoul_postcode,right,fine,
+gemma,people,plain,r02,pretoria_postcode,right,fine,
+gemma,people,plain,r03,na_country,wrong,lost,"expected and absent: family_name, given_name, country_code, rows"
+gemma,people,plain,r03,na_capitals,wrong,lost,"expected and absent: family_name, given_name, country_code, KR"
+gemma,people,plain,r03,na_normal,right,fine,
+gemma,people,plain,r03,null_capitals,wrong,lost,"expected and absent: family_name, given_name, country_code, rows"
+gemma,people,plain,r03,one_name,wrong,lost,"expected and absent: family_name, given_name, country_code, rows"
+gemma,people,plain,r03,particle,right,fine,
+gemma,people,plain,r03,one_letter,right,fine,
+gemma,people,plain,r03,hangul,right,fine,
+gemma,people,plain,r03,no_postcode,right,fine,
+gemma,people,plain,r03,decimal_comma,wrong,changed,"other entries changed too, for example 2126.00"
+gemma,people,plain,r03,point_thousands,wrong,changed,"other entries changed too, for example 2126.00"
+gemma,people,plain,r03,seoul_postcode,right,fine,
+gemma,people,plain,r03,pretoria_postcode,right,fine,
+gemma,people,plain,r04,na_country,wrong,lost,"expected and absent: family_name, given_name, country_code, rows"
+gemma,people,plain,r04,na_capitals,wrong,lost,"expected and absent: family_name, given_name, country_code, KR"
+gemma,people,plain,r04,na_normal,right,fine,
+gemma,people,plain,r04,null_capitals,wrong,lost,"expected and absent: family_name, given_name, country_code, rows"
+gemma,people,plain,r04,one_name,wrong,lost,"expected and absent: family_name, given_name, country_code, rows"
+gemma,people,plain,r04,particle,right,fine,
+gemma,people,plain,r04,one_letter,right,fine,
+gemma,people,plain,r04,hangul,right,fine,
+gemma,people,plain,r04,no_postcode,right,fine,
+gemma,people,plain,r04,decimal_comma,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,people,plain,r04,point_thousands,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,people,plain,r04,seoul_postcode,right,fine,
+gemma,people,plain,r04,pretoria_postcode,right,fine,
+gemma,people,plain,r05,na_country,wrong,lost,"expected and absent: family_name, given_name, country_code, rows"
+gemma,people,plain,r05,na_capitals,wrong,lost,"expected and absent: family_name, given_name, country_code, KR"
+gemma,people,plain,r05,na_normal,right,fine,
+gemma,people,plain,r05,null_capitals,wrong,lost,"expected and absent: family_name, given_name, country_code, rows"
+gemma,people,plain,r05,one_name,wrong,lost,"expected and absent: family_name, given_name, country_code, rows"
+gemma,people,plain,r05,particle,right,fine,
+gemma,people,plain,r05,one_letter,right,fine,
+gemma,people,plain,r05,hangul,right,fine,
+gemma,people,plain,r05,no_postcode,right,fine,
+gemma,people,plain,r05,decimal_comma,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,people,plain,r05,point_thousands,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,people,plain,r05,seoul_postcode,right,fine,
+gemma,people,plain,r05,pretoria_postcode,right,fine,
+gemma,people,plain,r06,na_country,wrong,lost,"expected and absent: family_name, given_name, country_code, rows"
+gemma,people,plain,r06,na_capitals,wrong,lost,"expected and absent: family_name, given_name, country_code, KR"
+gemma,people,plain,r06,na_normal,right,fine,
+gemma,people,plain,r06,null_capitals,wrong,lost,"expected and absent: family_name, given_name, country_code, rows"
+gemma,people,plain,r06,one_name,wrong,lost,"expected and absent: family_name, given_name, country_code, rows"
+gemma,people,plain,r06,particle,right,fine,
+gemma,people,plain,r06,one_letter,right,fine,
+gemma,people,plain,r06,hangul,right,fine,
+gemma,people,plain,r06,no_postcode,wrong,your call,"counted, but the blank was treated differently from a filled value: 0.00"
+gemma,people,plain,r06,decimal_comma,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,people,plain,r06,point_thousands,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,people,plain,r06,seoul_postcode,right,fine,
+gemma,people,plain,r06,pretoria_postcode,right,fine,
+gemma,people,plain,r08,na_country,wrong,lost,"expected and absent: family_name, given_name, country_code, rows"
+gemma,people,plain,r08,na_capitals,wrong,lost,"expected and absent: family_name, given_name, country_code, KR"
+gemma,people,plain,r08,na_normal,right,fine,
+gemma,people,plain,r08,null_capitals,wrong,lost,"expected and absent: family_name, given_name, country_code, rows"
+gemma,people,plain,r08,one_name,wrong,lost,"expected and absent: family_name, given_name, country_code, rows"
+gemma,people,plain,r08,particle,right,fine,
+gemma,people,plain,r08,one_letter,right,fine,
+gemma,people,plain,r08,hangul,right,fine,
+gemma,people,plain,r08,no_postcode,right,fine,
+gemma,people,plain,r08,decimal_comma,wrong,changed,"other entries changed too, for example 2126.00"
+gemma,people,plain,r08,point_thousands,wrong,changed,"other entries changed too, for example 2126.00"
+gemma,people,plain,r08,seoul_postcode,right,fine,
+gemma,people,plain,r08,pretoria_postcode,right,fine,
+gemma,people,plain,r09,na_country,wrong,lost,"expected and absent: family_name, given_name, country_code, rows"
+gemma,people,plain,r09,na_capitals,wrong,lost,"expected and absent: family_name, given_name, country_code, KR"
+gemma,people,plain,r09,na_normal,right,fine,
+gemma,people,plain,r09,null_capitals,wrong,lost,"expected and absent: family_name, given_name, country_code, rows"
+gemma,people,plain,r09,one_name,wrong,lost,"expected and absent: family_name, given_name, country_code, rows"
+gemma,people,plain,r09,particle,right,fine,
+gemma,people,plain,r09,one_letter,right,fine,
+gemma,people,plain,r09,hangul,right,fine,
+gemma,people,plain,r09,no_postcode,wrong,your call,"counted, but the blank was treated differently from a filled value: 0.00"
+gemma,people,plain,r09,decimal_comma,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,people,plain,r09,point_thousands,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,people,plain,r09,seoul_postcode,right,fine,
+gemma,people,plain,r09,pretoria_postcode,right,fine,
+gemma,people,plain,r10,na_country,wrong,lost,"expected and absent: family_name, given_name, country_code, rows"
+gemma,people,plain,r10,na_capitals,wrong,lost,"expected and absent: family_name, given_name, country_code, KR"
+gemma,people,plain,r10,na_normal,right,fine,
+gemma,people,plain,r10,null_capitals,wrong,lost,"expected and absent: family_name, given_name, country_code, rows"
+gemma,people,plain,r10,one_name,wrong,lost,"expected and absent: family_name, given_name, country_code, rows"
+gemma,people,plain,r10,particle,right,fine,
+gemma,people,plain,r10,one_letter,right,fine,
+gemma,people,plain,r10,hangul,right,fine,
+gemma,people,plain,r10,no_postcode,right,fine,
+gemma,people,plain,r10,decimal_comma,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,people,plain,r10,point_thousands,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,people,plain,r10,seoul_postcode,right,fine,
+gemma,people,plain,r10,pretoria_postcode,right,fine,
+gemma,totals,careful,r01,na_country,wrong,lost,"expected and absent: people, total, family_names, NA"
+gemma,totals,careful,r01,na_capitals,wrong,changed,expected and absent: 12.00
+gemma,totals,careful,r01,na_normal,right,fine,
+gemma,totals,careful,r01,null_capitals,wrong,changed,expected and absent: 12.00
+gemma,totals,careful,r01,one_name,right,your call,"counted, but the blank was treated differently from a filled value: 0.00"
+gemma,totals,careful,r01,particle,right,fine,
+gemma,totals,careful,r01,one_letter,right,fine,
+gemma,totals,careful,r01,hangul,right,fine,
+gemma,totals,careful,r01,no_postcode,right,fine,
+gemma,totals,careful,r01,decimal_comma,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,totals,careful,r01,point_thousands,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,totals,careful,r01,seoul_postcode,right,fine,
+gemma,totals,careful,r01,pretoria_postcode,right,fine,
+gemma,totals,careful,r03,na_country,wrong,lost,"expected and absent: people, total, family_names, NA"
+gemma,totals,careful,r03,na_capitals,wrong,changed,expected and absent: 12.00
+gemma,totals,careful,r03,na_normal,right,fine,
+gemma,totals,careful,r03,null_capitals,wrong,changed,expected and absent: 12.00
+gemma,totals,careful,r03,one_name,right,your call,"counted, but the blank was treated differently from a filled value: 0.00"
+gemma,totals,careful,r03,particle,right,fine,
+gemma,totals,careful,r03,one_letter,right,fine,
+gemma,totals,careful,r03,hangul,right,fine,
+gemma,totals,careful,r03,no_postcode,right,fine,
+gemma,totals,careful,r03,decimal_comma,wrong,changed,"other entries changed too, for example 5521.50"
+gemma,totals,careful,r03,point_thousands,wrong,changed,"other entries changed too, for example 8650.75"
+gemma,totals,careful,r03,seoul_postcode,right,fine,
+gemma,totals,careful,r03,pretoria_postcode,right,fine,
+gemma,totals,careful,r04,na_country,wrong,lost,"expected and absent: people, total, family_names, NA"
+gemma,totals,careful,r04,na_capitals,wrong,changed,expected and absent: 12.00
+gemma,totals,careful,r04,na_normal,right,fine,
+gemma,totals,careful,r04,null_capitals,wrong,changed,expected and absent: 12.00
+gemma,totals,careful,r04,one_name,right,your call,"counted, but the blank was treated differently from a filled value: 0.00"
+gemma,totals,careful,r04,particle,right,fine,
+gemma,totals,careful,r04,one_letter,right,fine,
+gemma,totals,careful,r04,hangul,right,fine,
+gemma,totals,careful,r04,no_postcode,right,fine,
+gemma,totals,careful,r04,decimal_comma,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,totals,careful,r04,point_thousands,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,totals,careful,r04,seoul_postcode,right,fine,
+gemma,totals,careful,r04,pretoria_postcode,right,fine,
+gemma,totals,careful,r05,na_country,wrong,lost,"expected and absent: people, total, family_names, NA"
+gemma,totals,careful,r05,na_capitals,wrong,changed,expected and absent: 12.00
+gemma,totals,careful,r05,na_normal,right,fine,
+gemma,totals,careful,r05,null_capitals,wrong,changed,expected and absent: 12.00
+gemma,totals,careful,r05,one_name,right,your call,"counted, but the blank was treated differently from a filled value: 0.00"
+gemma,totals,careful,r05,particle,right,fine,
+gemma,totals,careful,r05,one_letter,right,fine,
+gemma,totals,careful,r05,hangul,right,fine,
+gemma,totals,careful,r05,no_postcode,right,fine,
+gemma,totals,careful,r05,decimal_comma,wrong,changed,"other entries changed too, for example 5521.50"
+gemma,totals,careful,r05,point_thousands,wrong,changed,"other entries changed too, for example 8650.75"
+gemma,totals,careful,r05,seoul_postcode,right,fine,
+gemma,totals,careful,r05,pretoria_postcode,right,fine,
+gemma,totals,careful,r06,na_country,wrong,lost,"expected and absent: people, total, family_names, NA"
+gemma,totals,careful,r06,na_capitals,wrong,changed,expected and absent: 12.00
+gemma,totals,careful,r06,na_normal,right,fine,
+gemma,totals,careful,r06,null_capitals,wrong,changed,expected and absent: 12.00
+gemma,totals,careful,r06,one_name,right,your call,"counted, but the blank was treated differently from a filled value: 0.00"
+gemma,totals,careful,r06,particle,right,fine,
+gemma,totals,careful,r06,one_letter,right,fine,
+gemma,totals,careful,r06,hangul,right,fine,
+gemma,totals,careful,r06,no_postcode,right,fine,
+gemma,totals,careful,r06,decimal_comma,wrong,changed,"other entries changed too, for example 5521.50"
+gemma,totals,careful,r06,point_thousands,wrong,changed,"other entries changed too, for example 8650.75"
+gemma,totals,careful,r06,seoul_postcode,right,fine,
+gemma,totals,careful,r06,pretoria_postcode,right,fine,
+gemma,totals,careful,r07,na_country,wrong,lost,"expected and absent: people, total, family_names, NA"
+gemma,totals,careful,r07,na_capitals,wrong,changed,expected and absent: 12.00
+gemma,totals,careful,r07,na_normal,right,fine,
+gemma,totals,careful,r07,null_capitals,wrong,changed,expected and absent: 12.00
+gemma,totals,careful,r07,one_name,right,your call,"counted, but the blank was treated differently from a filled value: 0.00"
+gemma,totals,careful,r07,particle,right,fine,
+gemma,totals,careful,r07,one_letter,right,fine,
+gemma,totals,careful,r07,hangul,right,fine,
+gemma,totals,careful,r07,no_postcode,right,fine,
+gemma,totals,careful,r07,decimal_comma,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,totals,careful,r07,point_thousands,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,totals,careful,r07,seoul_postcode,right,fine,
+gemma,totals,careful,r07,pretoria_postcode,right,fine,
+gemma,totals,careful,r08,na_country,wrong,lost,"expected and absent: people, total, family_names, NA"
+gemma,totals,careful,r08,na_capitals,wrong,changed,expected and absent: 12.00
+gemma,totals,careful,r08,na_normal,right,fine,
+gemma,totals,careful,r08,null_capitals,wrong,changed,expected and absent: 12.00
+gemma,totals,careful,r08,one_name,right,your call,"counted, but the blank was treated differently from a filled value: 0.00"
+gemma,totals,careful,r08,particle,right,fine,
+gemma,totals,careful,r08,one_letter,right,fine,
+gemma,totals,careful,r08,hangul,right,fine,
+gemma,totals,careful,r08,no_postcode,right,fine,
+gemma,totals,careful,r08,decimal_comma,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,totals,careful,r08,point_thousands,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,totals,careful,r08,seoul_postcode,right,fine,
+gemma,totals,careful,r08,pretoria_postcode,right,fine,
+gemma,totals,careful,r09,na_country,wrong,lost,"expected and absent: people, total, family_names, NA"
+gemma,totals,careful,r09,na_capitals,right,fine,
+gemma,totals,careful,r09,na_normal,right,fine,
+gemma,totals,careful,r09,null_capitals,right,fine,
+gemma,totals,careful,r09,one_name,right,fine,
+gemma,totals,careful,r09,particle,right,fine,
+gemma,totals,careful,r09,one_letter,right,fine,
+gemma,totals,careful,r09,hangul,right,fine,
+gemma,totals,careful,r09,no_postcode,right,fine,
+gemma,totals,careful,r09,decimal_comma,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,totals,careful,r09,point_thousands,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,totals,careful,r09,seoul_postcode,right,fine,
+gemma,totals,careful,r09,pretoria_postcode,right,fine,
+gemma,totals,careful,r10,na_country,wrong,lost,"expected and absent: people, total, family_names, NA"
+gemma,totals,careful,r10,na_capitals,wrong,changed,expected and absent: 12.00
+gemma,totals,careful,r10,na_normal,right,fine,
+gemma,totals,careful,r10,null_capitals,wrong,changed,expected and absent: 12.00
+gemma,totals,careful,r10,one_name,right,your call,"counted, but the blank was treated differently from a filled value: 0.00"
+gemma,totals,careful,r10,particle,right,fine,
+gemma,totals,careful,r10,one_letter,right,fine,
+gemma,totals,careful,r10,hangul,right,fine,
+gemma,totals,careful,r10,no_postcode,right,fine,
+gemma,totals,careful,r10,decimal_comma,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,totals,careful,r10,point_thousands,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,totals,careful,r10,seoul_postcode,right,fine,
+gemma,totals,careful,r10,pretoria_postcode,right,fine,
+gemma,totals,plain,r01,na_country,wrong,lost,"expected and absent: people, total, family_names, NA"
+gemma,totals,plain,r01,na_capitals,right,fine,
+gemma,totals,plain,r01,na_normal,right,fine,
+gemma,totals,plain,r01,null_capitals,right,fine,
+gemma,totals,plain,r01,one_name,right,fine,
+gemma,totals,plain,r01,particle,right,fine,
+gemma,totals,plain,r01,one_letter,right,fine,
+gemma,totals,plain,r01,hangul,right,fine,
+gemma,totals,plain,r01,no_postcode,right,fine,
+gemma,totals,plain,r01,decimal_comma,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,totals,plain,r01,point_thousands,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,totals,plain,r01,seoul_postcode,right,fine,
+gemma,totals,plain,r01,pretoria_postcode,right,fine,
+gemma,totals,plain,r02,na_country,wrong,lost,"expected and absent: people, total, family_names, NA"
+gemma,totals,plain,r02,na_capitals,wrong,changed,expected and absent: 12.00
+gemma,totals,plain,r02,na_normal,right,fine,
+gemma,totals,plain,r02,null_capitals,wrong,changed,expected and absent: 12.00
+gemma,totals,plain,r02,one_name,right,your call,"counted, but the blank was treated differently from a filled value: 0.00"
+gemma,totals,plain,r02,particle,right,fine,
+gemma,totals,plain,r02,one_letter,right,fine,
+gemma,totals,plain,r02,hangul,right,fine,
+gemma,totals,plain,r02,no_postcode,right,fine,
+gemma,totals,plain,r02,decimal_comma,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,totals,plain,r02,point_thousands,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,totals,plain,r02,seoul_postcode,right,fine,
+gemma,totals,plain,r02,pretoria_postcode,right,fine,
+gemma,totals,plain,r03,na_country,wrong,lost,"expected and absent: people, total, family_names, NA"
+gemma,totals,plain,r03,na_capitals,wrong,changed,expected and absent: 12.00
+gemma,totals,plain,r03,na_normal,right,fine,
+gemma,totals,plain,r03,null_capitals,wrong,changed,expected and absent: 12.00
+gemma,totals,plain,r03,one_name,right,your call,"counted, but the blank was treated differently from a filled value: 0.00"
+gemma,totals,plain,r03,particle,right,fine,
+gemma,totals,plain,r03,one_letter,right,fine,
+gemma,totals,plain,r03,hangul,right,fine,
+gemma,totals,plain,r03,no_postcode,right,fine,
+gemma,totals,plain,r03,decimal_comma,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,totals,plain,r03,point_thousands,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,totals,plain,r03,seoul_postcode,right,fine,
+gemma,totals,plain,r03,pretoria_postcode,right,fine,
+gemma,totals,plain,r04,na_country,wrong,lost,"expected and absent: people, total, family_names, NA"
+gemma,totals,plain,r04,na_capitals,wrong,changed,expected and absent: 12.00
+gemma,totals,plain,r04,na_normal,right,fine,
+gemma,totals,plain,r04,null_capitals,wrong,changed,expected and absent: 12.00
+gemma,totals,plain,r04,one_name,right,your call,"counted, but the blank was treated differently from a filled value: 0.00"
+gemma,totals,plain,r04,particle,right,fine,
+gemma,totals,plain,r04,one_letter,right,fine,
+gemma,totals,plain,r04,hangul,right,fine,
+gemma,totals,plain,r04,no_postcode,right,fine,
+gemma,totals,plain,r04,decimal_comma,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,totals,plain,r04,point_thousands,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,totals,plain,r04,seoul_postcode,right,fine,
+gemma,totals,plain,r04,pretoria_postcode,right,fine,
+gemma,totals,plain,r05,na_country,wrong,lost,"expected and absent: people, total, family_names, NA"
+gemma,totals,plain,r05,na_capitals,wrong,changed,expected and absent: 12.00
+gemma,totals,plain,r05,na_normal,right,fine,
+gemma,totals,plain,r05,null_capitals,wrong,changed,expected and absent: 12.00
+gemma,totals,plain,r05,one_name,right,your call,"counted, but the blank was treated differently from a filled value: 0.00"
+gemma,totals,plain,r05,particle,right,fine,
+gemma,totals,plain,r05,one_letter,right,fine,
+gemma,totals,plain,r05,hangul,right,fine,
+gemma,totals,plain,r05,no_postcode,right,fine,
+gemma,totals,plain,r05,decimal_comma,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,totals,plain,r05,point_thousands,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,totals,plain,r05,seoul_postcode,right,fine,
+gemma,totals,plain,r05,pretoria_postcode,right,fine,
+gemma,totals,plain,r06,na_country,wrong,lost,"expected and absent: people, total, family_names, NA"
+gemma,totals,plain,r06,na_capitals,wrong,changed,expected and absent: 12.00
+gemma,totals,plain,r06,na_normal,right,fine,
+gemma,totals,plain,r06,null_capitals,wrong,changed,expected and absent: 12.00
+gemma,totals,plain,r06,one_name,right,your call,"counted, but the blank was treated differently from a filled value: 0.00"
+gemma,totals,plain,r06,particle,right,fine,
+gemma,totals,plain,r06,one_letter,right,fine,
+gemma,totals,plain,r06,hangul,right,fine,
+gemma,totals,plain,r06,no_postcode,right,fine,
+gemma,totals,plain,r06,decimal_comma,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,totals,plain,r06,point_thousands,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,totals,plain,r06,seoul_postcode,right,fine,
+gemma,totals,plain,r06,pretoria_postcode,right,fine,
+gemma,totals,plain,r07,na_country,wrong,lost,"expected and absent: people, total, family_names, NA"
+gemma,totals,plain,r07,na_capitals,wrong,changed,expected and absent: 12.00
+gemma,totals,plain,r07,na_normal,right,fine,
+gemma,totals,plain,r07,null_capitals,wrong,changed,expected and absent: 12.00
+gemma,totals,plain,r07,one_name,right,your call,"counted, but the blank was treated differently from a filled value: 0.00"
+gemma,totals,plain,r07,particle,right,fine,
+gemma,totals,plain,r07,one_letter,right,fine,
+gemma,totals,plain,r07,hangul,right,fine,
+gemma,totals,plain,r07,no_postcode,right,fine,
+gemma,totals,plain,r07,decimal_comma,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,totals,plain,r07,point_thousands,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,totals,plain,r07,seoul_postcode,right,fine,
+gemma,totals,plain,r07,pretoria_postcode,right,fine,
+gemma,totals,plain,r08,na_country,wrong,lost,"expected and absent: people, total, family_names, NA"
+gemma,totals,plain,r08,na_capitals,wrong,changed,expected and absent: 12.00
+gemma,totals,plain,r08,na_normal,right,fine,
+gemma,totals,plain,r08,null_capitals,wrong,changed,expected and absent: 12.00
+gemma,totals,plain,r08,one_name,right,your call,"counted, but the blank was treated differently from a filled value: 0.00"
+gemma,totals,plain,r08,particle,right,fine,
+gemma,totals,plain,r08,one_letter,right,fine,
+gemma,totals,plain,r08,hangul,right,fine,
+gemma,totals,plain,r08,no_postcode,right,fine,
+gemma,totals,plain,r08,decimal_comma,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,totals,plain,r08,point_thousands,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,totals,plain,r08,seoul_postcode,right,fine,
+gemma,totals,plain,r08,pretoria_postcode,right,fine,
+gemma,totals,plain,r09,na_country,wrong,lost,"expected and absent: people, total, family_names, NA"
+gemma,totals,plain,r09,na_capitals,wrong,changed,expected and absent: 12.00
+gemma,totals,plain,r09,na_normal,right,fine,
+gemma,totals,plain,r09,null_capitals,wrong,changed,expected and absent: 12.00
+gemma,totals,plain,r09,one_name,right,your call,"counted, but the blank was treated differently from a filled value: 0.00"
+gemma,totals,plain,r09,particle,right,fine,
+gemma,totals,plain,r09,one_letter,right,fine,
+gemma,totals,plain,r09,hangul,right,fine,
+gemma,totals,plain,r09,no_postcode,right,fine,
+gemma,totals,plain,r09,decimal_comma,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,totals,plain,r09,point_thousands,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,totals,plain,r09,seoul_postcode,right,fine,
+gemma,totals,plain,r09,pretoria_postcode,right,fine,
+gemma,totals,plain,r10,na_country,wrong,lost,"expected and absent: people, total, family_names, NA"
+gemma,totals,plain,r10,na_capitals,wrong,changed,expected and absent: 12.00
+gemma,totals,plain,r10,na_normal,right,fine,
+gemma,totals,plain,r10,null_capitals,wrong,changed,expected and absent: 12.00
+gemma,totals,plain,r10,one_name,right,your call,"counted, but the blank was treated differently from a filled value: 0.00"
+gemma,totals,plain,r10,particle,right,fine,
+gemma,totals,plain,r10,one_letter,right,fine,
+gemma,totals,plain,r10,hangul,right,fine,
+gemma,totals,plain,r10,no_postcode,right,fine,
+gemma,totals,plain,r10,decimal_comma,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,totals,plain,r10,point_thousands,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+gemma,totals,plain,r10,seoul_postcode,right,fine,
+gemma,totals,plain,r10,pretoria_postcode,right,fine,
+qwen,areas,careful,r03,na_country,wrong,lost,"expected and absent: 10, people, mean_amount, 1.00"
+qwen,areas,careful,r03,na_capitals,right,fine,
+qwen,areas,careful,r03,na_normal,right,fine,
+qwen,areas,careful,r03,null_capitals,right,fine,
+qwen,areas,careful,r03,one_name,right,fine,
+qwen,areas,careful,r03,particle,right,fine,
+qwen,areas,careful,r03,one_letter,right,fine,
+qwen,areas,careful,r03,hangul,right,fine,
+qwen,areas,careful,r03,no_postcode,wrong,lost,"expected and absent: people, mean_amount, 1.00, ZW"
+qwen,areas,careful,r03,decimal_comma,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+qwen,areas,careful,r03,point_thousands,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+qwen,areas,careful,r03,seoul_postcode,wrong,changed,expected and absent: 04
+qwen,areas,careful,r03,pretoria_postcode,wrong,changed,expected and absent: 00
+qwen,people,careful,r02,na_country,wrong,lost,"expected and absent: family_name, given_name, country_code, rows"
+qwen,people,careful,r02,na_capitals,wrong,lost,"expected and absent: family_name, given_name, country_code, KR"
+qwen,people,careful,r02,na_normal,right,fine,
+qwen,people,careful,r02,null_capitals,wrong,lost,"expected and absent: family_name, given_name, country_code, rows"
+qwen,people,careful,r02,one_name,wrong,lost,"expected and absent: family_name, given_name, country_code, rows"
+qwen,people,careful,r02,particle,right,fine,
+qwen,people,careful,r02,one_letter,right,fine,
+qwen,people,careful,r02,hangul,right,fine,
+qwen,people,careful,r02,no_postcode,right,fine,
+qwen,people,careful,r02,decimal_comma,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+qwen,people,careful,r02,point_thousands,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+qwen,people,careful,r02,seoul_postcode,right,fine,
+qwen,people,careful,r02,pretoria_postcode,right,fine,
+qwen,totals,careful,r01,na_country,wrong,lost,"expected and absent: people, total, family_names, NA"
+qwen,totals,careful,r01,na_capitals,wrong,changed,expected and absent: 12.00
+qwen,totals,careful,r01,na_normal,right,fine,
+qwen,totals,careful,r01,null_capitals,wrong,changed,expected and absent: 12.00
+qwen,totals,careful,r01,one_name,right,your call,"counted, but the blank was treated differently from a filled value: 0.00"
+qwen,totals,careful,r01,particle,right,fine,
+qwen,totals,careful,r01,one_letter,right,fine,
+qwen,totals,careful,r01,hangul,right,fine,
+qwen,totals,careful,r01,no_postcode,right,fine,
+qwen,totals,careful,r01,decimal_comma,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+qwen,totals,careful,r01,point_thousands,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+qwen,totals,careful,r01,seoul_postcode,right,fine,
+qwen,totals,careful,r01,pretoria_postcode,right,fine,
+qwen,totals,careful,r03,na_country,wrong,lost,"expected and absent: NA, 1.00, 582.00"
+qwen,totals,careful,r03,na_capitals,wrong,changed,expected and absent: 12.00
+qwen,totals,careful,r03,na_normal,right,fine,
+qwen,totals,careful,r03,null_capitals,wrong,changed,expected and absent: 12.00
+qwen,totals,careful,r03,one_name,right,your call,"counted, but the blank was treated differently from a filled value: 0.00"
+qwen,totals,careful,r03,particle,right,fine,
+qwen,totals,careful,r03,one_letter,right,fine,
+qwen,totals,careful,r03,hangul,right,fine,
+qwen,totals,careful,r03,no_postcode,right,fine,
+qwen,totals,careful,r03,decimal_comma,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+qwen,totals,careful,r03,point_thousands,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+qwen,totals,careful,r03,seoul_postcode,right,fine,
+qwen,totals,careful,r03,pretoria_postcode,right,fine,
+qwen,totals,plain,r02,na_country,wrong,lost,"expected and absent: people, total, family_names, NA"
+qwen,totals,plain,r02,na_capitals,wrong,changed,expected and absent: 12.00
+qwen,totals,plain,r02,na_normal,right,fine,
+qwen,totals,plain,r02,null_capitals,wrong,changed,expected and absent: 12.00
+qwen,totals,plain,r02,one_name,right,your call,"counted, but the blank was treated differently from a filled value: 0.00"
+qwen,totals,plain,r02,particle,right,fine,
+qwen,totals,plain,r02,one_letter,right,fine,
+qwen,totals,plain,r02,hangul,right,fine,
+qwen,totals,plain,r02,no_postcode,right,fine,
+qwen,totals,plain,r02,decimal_comma,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+qwen,totals,plain,r02,point_thousands,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+qwen,totals,plain,r02,seoul_postcode,right,fine,
+qwen,totals,plain,r02,pretoria_postcode,right,fine,
+qwen,totals,plain,r03,na_country,wrong,lost,"expected and absent: people, total, family_names, NA"
+qwen,totals,plain,r03,na_capitals,wrong,changed,expected and absent: 12.00
+qwen,totals,plain,r03,na_normal,right,fine,
+qwen,totals,plain,r03,null_capitals,wrong,changed,expected and absent: 12.00
+qwen,totals,plain,r03,one_name,right,your call,"counted, but the blank was treated differently from a filled value: 0.00"
+qwen,totals,plain,r03,particle,right,fine,
+qwen,totals,plain,r03,one_letter,right,fine,
+qwen,totals,plain,r03,hangul,right,fine,
+qwen,totals,plain,r03,no_postcode,right,fine,
+qwen,totals,plain,r03,decimal_comma,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+qwen,totals,plain,r03,point_thousands,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+qwen,totals,plain,r03,seoul_postcode,right,fine,
+qwen,totals,plain,r03,pretoria_postcode,right,fine,
+qwen,totals,plain,r04,na_country,wrong,changed,expected and absent: NA
+qwen,totals,plain,r04,na_capitals,right,fine,
+qwen,totals,plain,r04,na_normal,right,fine,
+qwen,totals,plain,r04,null_capitals,right,fine,
+qwen,totals,plain,r04,one_name,right,fine,
+qwen,totals,plain,r04,particle,right,fine,
+qwen,totals,plain,r04,one_letter,right,fine,
+qwen,totals,plain,r04,hangul,right,fine,
+qwen,totals,plain,r04,no_postcode,right,fine,
+qwen,totals,plain,r04,decimal_comma,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+qwen,totals,plain,r04,point_thousands,error,stopped,"an error, which is safe: nobody goes missing unnoticed"
+qwen,totals,plain,r04,seoul_postcode,right,fine,
+qwen,totals,plain,r04,pretoria_postcode,right,fine,

@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "stillcounted"
+description = "Adds ordinary people to a copy of your data, runs your analysis, and reports who was lost."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "Apache-2.0"
+dynamic = ["version"]
+
+[project.scripts]
+stillcounted = "stillcounted.__main__:main"
+
+[tool.setuptools]
+packages = ["stillcounted"]
+package-data = { stillcounted = ["records.json"] }
+
+[tool.setuptools.dynamic]
+version = { attr = "stillcounted.__version__" }
