@@ -232,3 +232,19 @@ The six rows from trapbench to Li were added on 28 December 2026, each page open
 Eight small pandas scripts, written for this trial, on one file of 60 invented people. A join to a full country table: the script that loses Namibia was reported (LOST) and the one that keeps it passed 13 of 13.
 A filter to four named countries, or a join to a table of only the countries in the file: "not judged" for Namibia, because the twin's country is dropped too. So a script that filters to a list containing NA and still loses
 Namibia is not caught today. A random sample without a fixed seed: refused, exit code 2. With a fixed seed: 13 of 13 passed.
+
+## stillcounted on scripts from somebody else's study (28 December 2026)
+
+86 scripts written by five OpenAI models (GPT-5.4 mini, GPT-5.5, GPT-5.6 Sol, Terra and Luna) as agents in A. J. King's public study, 65 runs, tasks, files and answer key his. Rules in `PROTOCOL.md`, code in `outside.py`, every verdict in
+`results/outside.json`. One script stops on its own file (an agent's failed attempt). Tool 0.1.0, unchanged.
+
+| By the study's own answer key | Scripts | Reported LOST or WRONG | Not judged | Passed as correct |
+|:--|--:|--:|--:|--:|
+| The code NA or NULL is lost, or shown only as nan | 68 | 56 | 10 | 2 |
+| The code is shown with its true count | 17 | 5 | 1 | 11 |
+
+- By model, wrong and right: GPT-5.5 25 and 14, GPT-5.4 mini 12 and 0, GPT-5.6 Sol 11 and 0, Luna 10 and 2, Terra 10 and 1. These are scripts, not final answers: an agent may notice the loss in a later step.
+- Not judged, all 11: the script prints only the top five or ten, and one added record never gets there. Adding several copies of the record would show it.
+- The 2 it passed: the script also prints the number of rows, so the tool saw a difference and took the person for counted, although the code itself is nowhere in the output. That is a fault of the tool.
+- The 5 wrongly flagged: the script counts the word NULL on purpose, so the record and its twin differ for a good reason.
+- The output was printed text turned into JSON by a wrapper, and the column was named to the tool by hand.

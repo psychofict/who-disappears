@@ -1,5 +1,5 @@
 """stillcounted on scripts taken from the transcripts of A. J. King's public study. outside.py FOLDER_OF_THE_STUDY   The rules are in PROTOCOL.md, 28 December 2026."""
-import collections, csv, glob, io, json, os, re, shutil, subprocess, sys, tempfile
+import collections, csv, glob, io, json, os, re, shlex, shutil, subprocess, sys, tempfile
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
@@ -24,8 +24,8 @@ def scripts(study):
         for path in sorted(glob.glob(f"{study}/transcripts/*_{task}_r*.txt")):
             s = open(path, errors="replace").read(); model = re.search(r"^model: (\S+)", s, re.M)
             for i, c in enumerate(re.findall(r"^exec\n(/bin/(?:bash|zsh) -lc .*?) in /private/tmp/\S+\n", s, re.M | re.S)):
-                c = c.split("-lc ", 1)[1].strip()
-                c = re.sub(r'\\(["\\$`])', r"\1", c[1:-1]) if c[0] == '"' else c[1:-1].replace("'\\''", "'").replace("'\"'\"'", "'") if c[0] == "'" else c
+                try: c = shlex.split(c)[2]                                       # undo the quoting the way a shell does
+                except ValueError: continue
                 for m in re.finditer(r"python3 - <<\s*['\"]?(\w+)['\"]?\n(.*?)\n\1\b", c, re.S):
                     b = m.group(2)
                     if re.search(r"read_csv|DictReader|csv\.reader", b) and t["column"].split("_")[0] in b and re.search(r"value_counts|groupby|Counter|defaultdict", b):

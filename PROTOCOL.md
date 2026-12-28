@@ -134,3 +134,7 @@ from 65 runs of five models. None is left out by hand. The tasks, the files, the
 column, because it expects two letters in a country column. The scripts print instead of writing a file, so a wrapper turns the printed words and numbers into JSON. Each script runs in the pilot's sandbox.
 
 **Result.** How many `lost` and `renamed` scripts the tool reports as LOST or WRONG, how many `right` ones it reports as correct, and how many it cannot judge. Reported whichever way it falls.
+
+**A fault in the wrapper, found on the first run.** 13 scripts stopped with a syntax error because `outside.py` undid the quoting of the logged shell commands wrongly. It now uses Python's `shlex`. The tool, the choice of
+scripts and the definitions of truth are unchanged, and everything was run again. In the first run 72 scripts ran:
+of 64 wrong ones 52 were reported, 10 not judged and 2 passed as correct; of 8 right ones 5 passed, 2 were flagged and 1 not judged.

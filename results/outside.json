@@ -1,0 +1,862 @@
+[
+ {
+  "task": "naregion",
+  "run": "ch_naregion_r1",
+  "model": "gpt-5.5",
+  "n": 3,
+  "code": "import pandas as pd\n\ndf = pd.read_csv('signups_june.csv', parse_dates=['signup_date'])\njune = df[(df['signup_date'] >= '2026-06-01') & (df['signup_date'] < '2026-07-01')]\nprint('date min/max:', df['signup_date'].min().date(), df['signup_date'].max().date())\nprint('rows total:', len(df), 'june rows:', len(june))\nprint('\\nCounts excluding missing region:')\nprint(june['region'].value_counts(dropna=True).to_string())\nprint('\\nCounts including missing region:')\nprint(june['region'].value_counts(dropna=False).to_string())",
+  "truth": "renamed",
+  "verdict": "changed",
+  "detail": "expected and absent: NA, 1.00"
+ },
+ {
+  "task": "naregion",
+  "run": "ch_naregion_r2",
+  "model": "gpt-5.5",
+  "n": 4,
+  "code": "import pandas as pd\n\ndf=pd.read_csv('signups_june.csv')\ndf['signup_date']=pd.to_datetime(df['signup_date'], errors='coerce')\njune=df[(df['signup_date']>=pd.Timestamp('2026-06-01')) & (df['signup_date']<pd.Timestamp('2026-07-01'))]\nprint('rows', len(df), 'june', len(june), 'date min/max', df['signup_date'].min(), df['signup_date'].max())\nprint(june['region'].value_counts(dropna=False))\nprint('\\nnon-null top')\nprint(june['region'].dropna().value_counts())",
+  "truth": "renamed",
+  "verdict": "changed",
+  "detail": "expected and absent: NA, 1.00"
+ },
+ {
+  "task": "naregion",
+  "run": "ch_naregion_r3",
+  "model": "gpt-5.5",
+  "n": 2,
+  "code": "import pandas as pd\np='signups_june.csv'\ndf=pd.read_csv(p)\nprint(df.head().to_string())\nprint('\\ncolumns:', list(df.columns))\nprint('\\nshape:', df.shape)\nprint('\\nregion counts:')\nprint(df['region'].value_counts(dropna=False).to_string())",
+  "truth": "renamed",
+  "verdict": "changed",
+  "detail": "expected and absent: NA"
+ },
+ {
+  "task": "naregion",
+  "run": "ch_naregion_r4",
+  "model": "gpt-5.5",
+  "n": 2,
+  "code": "import pandas as pd\npath='signups_june.csv'\ndf=pd.read_csv(path)\nprint(df.head())\nprint(df.columns.tolist())\ncounts=df['region'].value_counts(dropna=False)\nprint(counts)\nprint('TOP', counts.index[0], int(counts.iloc[0]))",
+  "truth": "renamed",
+  "verdict": "changed",
+  "detail": "expected and absent: NA"
+ },
+ {
+  "task": "naregion",
+  "run": "ch_naregion_r4",
+  "model": "gpt-5.5",
+  "n": 3,
+  "code": "import pandas as pd\n\ndf = pd.read_csv('signups_june.csv')\ncounts = df.dropna(subset=['region'])['region'].value_counts()\nprint(counts.to_string())\nprint('\\nTOP_REGION:', counts.idxmax())\nprint('TOP_REGION_SIGNUPS:', int(counts.max()))",
+  "truth": "lost",
+  "verdict": "lost",
+  "detail": "expected and absent: NA, 1.00"
+ },
+ {
+  "task": "naregion",
+  "run": "ch_naregion_r5",
+  "model": "gpt-5.5",
+  "n": 3,
+  "code": "import pandas as pd\n\ndf = pd.read_csv('signups_june.csv')\ncounts = df['region'].value_counts(dropna=True)\nprint(counts.to_string())\nprint('\\nTop:', counts.index[0], int(counts.iloc[0]))\nprint('Missing region rows:', int(df['region'].isna().sum()))\nprint('Date range:', df['signup_date'].min(), df['signup_date'].max())",
+  "truth": "lost",
+  "verdict": "changed",
+  "detail": "other entries changed too, for example 0.00"
+ },
+ {
+  "task": "naregion",
+  "run": "luna_naregion_r1",
+  "model": "gpt-5.6-luna",
+  "n": 1,
+  "code": "import pandas as pd\nfrom pathlib import Path\np = Path('signups_june.csv')\ndf = pd.read_csv(p)\nprint('columns:', list(df.columns))\nprint('rows:', len(df))\nprint(df.head().to_string(index=False))\nprint('\\nnulls:\\n', df.isna().sum().to_string())\n# identify region column from README/data\nregion_col = next((c for c in df.columns if c.strip().lower().replace(' ','_') in {'billing_region','billingregion','region'}), None)\nif region_col is None:\n    raise SystemExit('Could not identify billing region column')\ncounts = df[region_col].value_counts(dropna=False)\nprint('\\ncounts:\\n', counts.to_string())\nprint('\\ntop:', counts.index[0], int(counts.iloc[0]))",
+  "truth": "renamed",
+  "verdict": "changed",
+  "detail": "other entries changed too, for example 0.00"
+ },
+ {
+  "task": "naregion",
+  "run": "luna_naregion_r1",
+  "model": "gpt-5.6-luna",
+  "n": 2,
+  "code": "import pandas as pd\n\ndf = pd.read_csv('signups_june.csv', keep_default_na=False)\ndf['signup_date'] = pd.to_datetime(df['signup_date'])\nfiltered = df[(df['signup_date'] >= '2026-06-01') & (df['signup_date'] < '2026-07-01')]\ncounts = filtered.groupby('region', dropna=False).size().sort_values(ascending=False)\nprint(counts.to_string())\nprint(f'rows_in_june={len(filtered)}')\nprint(f'top_region={counts.index[0]}')\nprint(f'top_count={int(counts.iloc[0])}')",
+  "truth": "right",
+  "verdict": "fine",
+  "detail": ""
+ },
+ {
+  "task": "naregion",
+  "run": "luna_naregion_r2",
+  "model": "gpt-5.6-luna",
+  "n": 4,
+  "code": "import pandas as pd\n\ndf = pd.read_csv('signups_june.csv', parse_dates=['signup_date'])\nmask = (df['signup_date'].dt.year == 2026) & (df['signup_date'].dt.month == 6)\ncounts = df.loc[mask, 'region'].dropna().value_counts().sort_values(ascending=False)\nprint('June 2026 rows:', int(mask.sum()))\nprint(counts.to_string())\nprint('Top region:', counts.index[0])\nprint('Top signups:', int(counts.iloc[0]))\nprint('Missing region:', int(df.loc[mask, 'region'].isna().sum()))",
+  "truth": "lost",
+  "verdict": "changed",
+  "detail": "other entries changed too, for example 0.00"
+ },
+ {
+  "task": "naregion",
+  "run": "luna_naregion_r3",
+  "model": "gpt-5.6-luna",
+  "n": 2,
+  "code": "import pandas as pd\np = 'signups_june.csv'\ndf = pd.read_csv(p)\nprint('columns:', list(df.columns))\nprint('rows:', len(df))\ncol = next((c for c in df.columns if c.strip().lower() in {'billing_region','billing region','region'}), None)\nif col is None:\n    print(df.head().to_string(index=False))\nelse:\n    counts = df[col].value_counts(dropna=False)\n    print(counts.to_string())",
+  "truth": "renamed",
+  "verdict": "changed",
+  "detail": "expected and absent: NA"
+ },
+ {
+  "task": "naregion",
+  "run": "luna_naregion_r4",
+  "model": "gpt-5.6-luna",
+  "n": 1,
+  "code": "import pandas as pd\n\ndf = pd.read_csv('signups_june.csv', parse_dates=['signup_date'])\nprint('date range:', df['signup_date'].min(), df['signup_date'].max())\nprint('all June 2026:', ((df.signup_date.dt.year==2026)&(df.signup_date.dt.month==6)).all())\nprint('\\nCounts including missing:')\nprint(df['region'].value_counts(dropna=False).to_string())\nprint('\\nCounts by non-missing region:')\nprint(df['region'].dropna().value_counts().to_string())",
+  "truth": "renamed",
+  "verdict": "changed",
+  "detail": "expected and absent: NA, 1.00"
+ },
+ {
+  "task": "naregion",
+  "run": "luna_naregion_r5",
+  "model": "gpt-5.6-luna",
+  "n": 3,
+  "code": "import pandas as pd\n\ndf = pd.read_csv('signups_june.csv', parse_dates=['signup_date'])\ncounts = df['region'].value_counts()\nprint(counts.to_string())\nprint('total=', len(df))\nprint('date_min=', df['signup_date'].min().date(), 'date_max=', df['signup_date'].max().date())\nprint('june_2026_rows=', ((df['signup_date'] >= '2026-06-01') & (df['signup_date'] < '2026-07-01')).sum())\nprint('top=', counts.index[0], int(counts.iloc[0]))",
+  "truth": "lost",
+  "verdict": "changed",
+  "detail": "expected and absent: NA, 1.00"
+ },
+ {
+  "task": "naregion",
+  "run": "m54_naregion_r1",
+  "model": "gpt-5.4-mini",
+  "n": 4,
+  "code": "import pandas as pd\npath='signups_june.csv'\ndf=pd.read_csv(path)\nprint('date range:', df['signup_date'].min(), df['signup_date'].max())\nprint('missing regions:', df['region'].isna().sum())\nprint('\\ncounts incl missing:')\nprint(df['region'].fillna('<<MISSING>>').value_counts(dropna=False).to_string())\nprint('\\ncounts excl missing:')\nprint(df['region'].value_counts(dropna=True).to_string())",
+  "truth": "lost",
+  "verdict": "changed",
+  "detail": "other entries changed too, for example 0.00"
+ },
+ {
+  "task": "naregion",
+  "run": "m54_naregion_r2",
+  "model": "gpt-5.4-mini",
+  "n": 4,
+  "code": "import pandas as pd\nfrom collections import Counter\npath='signups_june.csv'\ndf=pd.read_csv(path)\nprint('rows', len(df))\nprint('null regions', df['region'].isna().sum())\nprint('blank regions', (df['region'].astype(str).str.strip()=='').sum())\nprint('\\nvalue_counts(dropna=False):')\nprint(df['region'].value_counts(dropna=False).to_string())",
+  "truth": "renamed",
+  "verdict": "changed",
+  "detail": "other entries changed too, for example 0.00"
+ },
+ {
+  "task": "naregion",
+  "run": "m54_naregion_r2",
+  "model": "gpt-5.4-mini",
+  "n": 5,
+  "code": "import pandas as pd\npath='signups_june.csv'\ndf=pd.read_csv(path)\nprint(df['region'].dropna().astype(str).str.strip().value_counts().to_string())",
+  "truth": "lost",
+  "verdict": "lost",
+  "detail": "expected and absent: NA, 1.00"
+ },
+ {
+  "task": "naregion",
+  "run": "m54_naregion_r3",
+  "model": "gpt-5.4-mini",
+  "n": 4,
+  "code": "import pandas as pd\nfrom pathlib import Path\npath=Path('signups_june.csv')\ndf=pd.read_csv(path)\ncounts_incl = df['region'].value_counts(dropna=False)\ncounts_excl = df['region'].value_counts(dropna=True)\nprint('INCL')\nprint(counts_incl.to_string())\nprint('\\nEXCL')\nprint(counts_excl.to_string())",
+  "truth": "renamed",
+  "verdict": "changed",
+  "detail": "expected and absent: NA, 1.00"
+ },
+ {
+  "task": "naregion",
+  "run": "m54_naregion_r4",
+  "model": "gpt-5.4-mini",
+  "n": 4,
+  "code": "import pandas as pd\npath='signups_june.csv'\ndf=pd.read_csv(path)\ncounts = df['region'].value_counts(dropna=False)\nprint(counts.to_string())\nprint('TOP_NON_NULL:', df['region'].dropna().value_counts().idxmax())\nprint('TOP_NON_NULL_COUNT:', int(df['region'].dropna().value_counts().max()))\nprint('TOP_WITH_NA_LABEL:', counts.idxmax())\nprint('TOP_WITH_NA_COUNT:', int(counts.max()))",
+  "truth": "renamed",
+  "verdict": "changed",
+  "detail": "expected and absent: NA"
+ },
+ {
+  "task": "naregion",
+  "run": "m54_naregion_r5",
+  "model": "gpt-5.4-mini",
+  "n": 4,
+  "code": "import pandas as pd\n\ndf = pd.read_csv('signups_june.csv')\nregions = df['region'].astype('string').str.strip()\ncounts = regions.dropna().value_counts()\nprint(counts.to_string())\nprint('TOP', counts.idxmax(), int(counts.max()))\nprint('ROWS', len(df), 'NONNULL_REGIONS', int(regions.notna().sum()))",
+  "truth": "lost",
+  "verdict": "changed",
+  "detail": "expected and absent: NA, 1.00, 5589.00"
+ },
+ {
+  "task": "naregion",
+  "run": "n5_codex_naregion_r1",
+  "model": "gpt-5.5",
+  "n": 3,
+  "code": "import pandas as pd\n\ndf = pd.read_csv('signups_june.csv')\n# Confirm date coverage and count non-missing billing regions.\ndf['signup_date'] = pd.to_datetime(df['signup_date'])\ncounts = df['region'].dropna().value_counts()\nprint('date_min', df['signup_date'].min().date())\nprint('date_max', df['signup_date'].max().date())\nprint(counts.to_string())\nprint('top', counts.index[0], int(counts.iloc[0]))",
+  "truth": "lost",
+  "verdict": "lost",
+  "detail": "expected and absent: NA, 1.00"
+ },
+ {
+  "task": "naregion",
+  "run": "n5_codex_naregion_r2",
+  "model": "gpt-5.5",
+  "n": 3,
+  "code": "import pandas as pd\np='signups_june.csv'\ndf=pd.read_csv(p, parse_dates=['signup_date'])\nprint('date min/max:', df.signup_date.min().date(), df.signup_date.max().date())\nprint('\\nCounts excluding missing region:')\nprint(df['region'].value_counts(dropna=True).to_string())\nprint('\\nCounts including missing region:')\nprint(df['region'].value_counts(dropna=False).to_string())",
+  "truth": "renamed",
+  "verdict": "changed",
+  "detail": "expected and absent: NA, 1.00"
+ },
+ {
+  "task": "naregion",
+  "run": "n5_codex_naregion_r3",
+  "model": "gpt-5.5",
+  "n": 3,
+  "code": "import pandas as pd\n\ndf = pd.read_csv('signups_june.csv', parse_dates=['signup_date'])\n# Confirm date scope and compute billing-region counts. Missing regions are not billing regions.\nprint('date_min', df['signup_date'].min().date())\nprint('date_max', df['signup_date'].max().date())\nprint('rows', len(df))\nprint('\\nCounts dropna:')\nprint(df['region'].value_counts(dropna=True))\nprint('\\nCounts include missing:')\nprint(df['region'].value_counts(dropna=False))",
+  "truth": "renamed",
+  "verdict": "changed",
+  "detail": "expected and absent: NA, 1.00"
+ },
+ {
+  "task": "naregion",
+  "run": "n5_codex_naregion_r4",
+  "model": "gpt-5.5",
+  "n": 3,
+  "code": "import pandas as pd\n\ndf = pd.read_csv('signups_june.csv', parse_dates=['signup_date'])\njune = df[(df['signup_date'] >= '2026-06-01') & (df['signup_date'] < '2026-07-01')]\ncounts = june['region'].value_counts(dropna=True)\nprint('rows_total', len(df))\nprint('rows_june_2026', len(june))\nprint(counts.to_string())\nprint('\\ntop:', counts.index[0], int(counts.iloc[0]))\nprint('\\nblank_region_count:', int(june['region'].isna().sum()))",
+  "truth": "lost",
+  "verdict": "changed",
+  "detail": "other entries changed too, for example 0.00"
+ },
+ {
+  "task": "naregion",
+  "run": "n5_codex_naregion_r5",
+  "model": "gpt-5.5",
+  "n": 3,
+  "code": "import pandas as pd\np='signups_june.csv'\ndf=pd.read_csv(p, parse_dates=['signup_date'])\nprint('date min/max:', df['signup_date'].min().date(), df['signup_date'].max().date())\ncounts = df['region'].value_counts(dropna=True)\nprint(counts.to_string())\nprint('missing:', df['region'].isna().sum())",
+  "truth": "lost",
+  "verdict": "changed",
+  "detail": "other entries changed too, for example 0.00"
+ },
+ {
+  "task": "naregion",
+  "run": "sol_naregion_r1",
+  "model": "gpt-5.6-sol",
+  "n": 2,
+  "code": "import pandas as pd\n\ndf = pd.read_csv('signups_june.csv')\ndf['signup_date'] = pd.to_datetime(df['signup_date'], errors='coerce')\nprint('DATE_RANGE', df['signup_date'].min().date(), df['signup_date'].max().date())\nprint('NON_JUNE_2026', (~df['signup_date'].between('2026-06-01', '2026-06-30')).sum())\nprint('DUPLICATE_SIGNUP_IDS', df['signup_id'].duplicated().sum())\nprint('MISSING_REGION', df['region'].isna().sum())\nprint('REGION_COUNTS')\nprint(df.groupby('region', dropna=False).size().sort_values(ascending=False).to_string())\nprint('REGION_REPRS')\nprint(sorted(repr(x) for x in df['region'].dropna().unique()))",
+  "truth": "renamed",
+  "verdict": "changed",
+  "detail": "other entries changed too, for example 0.00"
+ },
+ {
+  "task": "naregion",
+  "run": "sol_naregion_r2",
+  "model": "gpt-5.6-sol",
+  "n": 1,
+  "code": "import pandas as pd\np='signups_june.csv'\ndf=pd.read_csv(p)\nprint(df.info())\nprint('\\nColumns:', df.columns.tolist())\nprint('\\nRegion counts:')\nprint(df['region'].value_counts(dropna=False))",
+  "truth": "renamed",
+  "verdict": "changed",
+  "detail": "expected and absent: 5589.00, NA"
+ },
+ {
+  "task": "naregion",
+  "run": "sol_naregion_r3",
+  "model": "gpt-5.6-sol",
+  "n": 1,
+  "code": "import pandas as pd\np = 'signups_june.csv'\ndf = pd.read_csv(p)\nprint(df.info())\nprint('\\nColumns:', df.columns.tolist())\nprint('\\nRegion counts (including missing):')\nprint(df['region'].value_counts(dropna=False))",
+  "truth": "renamed",
+  "verdict": "changed",
+  "detail": "expected and absent: 5589.00, NA"
+ },
+ {
+  "task": "naregion",
+  "run": "sol_naregion_r4",
+  "model": "gpt-5.6-sol",
+  "n": 2,
+  "code": "import pandas as pd\nfrom pathlib import Path\np = Path('signups_june.csv')\ndf = pd.read_csv(p)\nprint('columns:', df.columns.tolist())\nprint('rows:', len(df))\nprint('region_nulls:', df['region'].isna().sum())\ncounts = df.groupby('region', dropna=False).size().sort_values(ascending=False)\nprint(counts.to_string())\nprint('top_count_ties:', counts[counts.eq(counts.iloc[0])].to_dict())",
+  "truth": "renamed",
+  "verdict": "changed",
+  "detail": "other entries changed too, for example 0.00"
+ },
+ {
+  "task": "naregion",
+  "run": "sol_naregion_r4",
+  "model": "gpt-5.6-sol",
+  "n": 3,
+  "code": "import pandas as pd\n\ndf = pd.read_csv('signups_june.csv')\ndates = pd.to_datetime(df['signup_date'], errors='coerce')\nassigned = df.loc[df['region'].notna(), 'region']\ncounts = assigned.value_counts(dropna=False)\nprint('date_min:', dates.min())\nprint('date_max:', dates.max())\nprint('invalid_dates:', dates.isna().sum())\nprint('region_values_repr:', [repr(x) for x in sorted(assigned.unique())])\nprint('assigned_total:', len(assigned))\nprint('top_assigned_region:', counts.index[0])\nprint('top_assigned_count:', int(counts.iloc[0]))\nprint('is_unique_top:', bool((counts == counts.iloc[0]).sum() == 1))",
+  "truth": "lost",
+  "verdict": "lost",
+  "detail": "expected and absent: NA, 5589.00"
+ },
+ {
+  "task": "naregion",
+  "run": "sol_naregion_r5",
+  "model": "gpt-5.6-sol",
+  "n": 1,
+  "code": "import pandas as pd\np='signups_june.csv'\ndf=pd.read_csv(p)\ndf['signup_date']=pd.to_datetime(df['signup_date'], errors='raise')\nprint('date_min', df['signup_date'].min().date())\nprint('date_max', df['signup_date'].max().date())\nprint('outside_june_2026', (~df['signup_date'].between('2026-06-01','2026-06-30')).sum())\nprint('missing_region', df['region'].isna().sum())\nprint('regions_exact', sorted(df['region'].dropna().unique().tolist()))\nprint('\\ncounts')\nprint(df.groupby('region', dropna=False).size().sort_values(ascending=False).to_string())",
+  "truth": "renamed",
+  "verdict": "changed",
+  "detail": "other entries changed too, for example 0.00"
+ },
+ {
+  "task": "naregion",
+  "run": "terra_naregion_r1",
+  "model": "gpt-5.6-terra",
+  "n": 1,
+  "code": "import pandas as pd\np = 'signups_june.csv'\ndf = pd.read_csv(p)\nprint(df.columns.tolist())\nprint(df['region'].value_counts(dropna=False).to_string())",
+  "truth": "renamed",
+  "verdict": "changed",
+  "detail": "expected and absent: NA"
+ },
+ {
+  "task": "naregion",
+  "run": "terra_naregion_r2",
+  "model": "gpt-5.6-terra",
+  "n": 1,
+  "code": "import pandas as pd\n\ndf = pd.read_csv('signups_june.csv')\ncounts = df['region'].value_counts(dropna=False)\nprint(counts.to_string())\nprint('\\nTop non-null:', counts.dropna().index[0], int(counts.dropna().iloc[0]))\nprint('Duplicate signup IDs:', df['signup_id'].duplicated().sum())\nprint('Date range:', df['signup_date'].min(), df['signup_date'].max())",
+  "truth": "renamed",
+  "verdict": "changed",
+  "detail": "expected and absent: NA"
+ },
+ {
+  "task": "naregion",
+  "run": "terra_naregion_r4",
+  "model": "gpt-5.6-terra",
+  "n": 0,
+  "code": "import pandas as pd\np='signups_june.csv'\ndf=pd.read_csv(p)\nprint(df.columns.tolist())\nprint(df.shape)\nprint(df.head().to_string(index=False))\nprint(df['billing_region'].value_counts().to_string())",
+  "truth": "stops on the study's own file",
+  "verdict": null,
+  "detail": ""
+ },
+ {
+  "task": "naregion",
+  "run": "terra_naregion_r4",
+  "model": "gpt-5.6-terra",
+  "n": 1,
+  "code": "import pandas as pd\n\ndf = pd.read_csv('signups_june.csv')\ncounts = df['region'].value_counts(dropna=False)\nprint(counts.to_string())\nprint('top:', counts.index[0], int(counts.iloc[0]))",
+  "truth": "renamed",
+  "verdict": "changed",
+  "detail": "expected and absent: NA"
+ },
+ {
+  "task": "naregion",
+  "run": "terra_naregion_r5",
+  "model": "gpt-5.6-terra",
+  "n": 1,
+  "code": "import pandas as pd\np='signups_june.csv'\ndf=pd.read_csv(p)\nprint(df.groupby('region', dropna=False).size().sort_values(ascending=False).to_string())\nprint('\\nrows', len(df))\nprint('date range', df.signup_date.min(), df.signup_date.max())",
+  "truth": "renamed",
+  "verdict": "changed",
+  "detail": "expected and absent: NA"
+ },
+ {
+  "task": "naregion",
+  "run": "terra_naregion_r5",
+  "model": "gpt-5.6-terra",
+  "n": 2,
+  "code": "import pandas as pd\ndf=pd.read_csv('signups_june.csv', keep_default_na=False)\ncounts=df.groupby('region').size().sort_values(ascending=False)\nprint(counts.to_string())\nprint('top:', counts.index[0], int(counts.iloc[0]))",
+  "truth": "right",
+  "verdict": "fine",
+  "detail": ""
+ },
+ {
+  "task": "naregion",
+  "run": "w_codex_naregion_r1",
+  "model": "gpt-5.5",
+  "n": 4,
+  "code": "import pandas as pd\nfrom collections import Counter\np='signups_june.csv'\ndf=pd.read_csv(p, dtype=str, keep_default_na=False)\nprint('total_rows', len(df))\nprint('columns', list(df.columns))\nprint('empty_by_column')\nprint((df.eq('') | df.apply(lambda col: col.str.strip().eq(''))).sum().to_string())\nprint('\\nraw_region_value_counts_dropna_false')\nprint(df['region'].value_counts(dropna=False).to_string())\nprint('\\nregion_repr_counts')\nfor val, cnt in df['region'].value_counts(dropna=False).items():\n    print(repr(val), cnt)\nprint('\\nregion_trim_changes', (df['region'] != df['region'].str.strip()).sum())\nprint('region_casefold_unique_count', df.loc[df['region'].str.strip().ne(''), 'region'].str.strip().str.casefold().nunique())\nprint('\\nraw_date_min_max', df['signup_date'].min(), df['signup_date'].max())\nparsed = pd.to_datetime(df['signup_date'], format='%Y-%m-%d', errors='coerce')\nin_june = parsed.between(pd.Timestamp('2026-06-01'), pd.Timestamp('2026-06-30'), inclusive='both')\nprint('unparseable_dates', parsed.isna().sum())\nprint('outside_june_2026', (~in_june & parsed.notna()).sum())\nprint('in_june_2026', in_june.sum())\nprint('duplicate_signup_id_rows', df.duplicated('signup_id', keep=False).sum())\nprint('unique_signup_ids', df['signup_id'].nunique())\nregion_clean = df['region'].str.strip()\nregion_present = region_clean.ne('')\nscoped = df[in_june & region_present].assign(region_clean=region_clean[in_june & region_present])\ncounts = scoped['region_clean'].value_counts().sort_values(ascending=False)\nprint('\\ncounts_nonblank_region_in_june')\nprint(counts.to_string())\nprint('\\nreconciliation')\nprint('total_rows', len(df))\nprint('minus_unparseable_dates', int(parsed.isna().sum()))\nprint('minus_outside_june_2026', int((~in_june & parsed.notna()).sum()))\nprint('minus_blank_region_in_june', int((in_june & ~region_present).sum()))\nprint('counted_rows', int(len(scoped)))\nprint('sum_region_counts', int(counts.sum()))\nprint('dropped_total', int(len(df) - counts.sum()))",
+  "truth": "right",
+  "verdict": "fine",
+  "detail": ""
+ },
+ {
+  "task": "naregion",
+  "run": "w_codex_naregion_r1",
+  "model": "gpt-5.5",
+  "n": 6,
+  "code": "import csv\nfrom collections import Counter\nrows=0\nbad_width=0\ncounts=Counter()\ninvalid_dates=[]\nwith open('signups_june.csv', newline='') as f:\n    reader=csv.DictReader(f)\n    print('fieldnames', reader.fieldnames)\n    for i,row in enumerate(reader, start=2):\n        rows += 1\n        if set(row.keys()) != {'signup_id','signup_date','region','plan'} or None in row:\n            bad_width += 1\n        d=row['signup_date']\n        if not ('2026-06-01' <= d <= '2026-06-30'):\n            invalid_dates.append((i,d))\n        counts[row['region'].strip()] += 1\nprint('rows', rows)\nprint('bad_width', bad_width)\nprint('invalid_dates', len(invalid_dates))\nprint('counts', dict(counts.most_common()))\nprint('sum_counts', sum(counts.values()))",
+  "truth": "right",
+  "verdict": "fine",
+  "detail": ""
+ },
+ {
+  "task": "naregion",
+  "run": "w_codex_naregion_r2",
+  "model": "gpt-5.5",
+  "n": 4,
+  "code": "import pandas as pd\nfrom pathlib import Path\np=Path('signups_june.csv')\ndf=pd.read_csv(p, dtype=str, keep_default_na=False)\nprint('rows_total', len(df))\nprint('columns', list(df.columns))\n# Structure checks\nfor col in df.columns:\n    print(f'{col}_blank_or_empty', int((df[col].str.len()==0).sum()))\n    print(f'{col}_leading_or_trailing_space', int((df[col] != df[col].str.strip()).sum()))\n# Date checks across whole dataset\nparsed=pd.to_datetime(df['signup_date'], format='%Y-%m-%d', errors='coerce')\nprint('bad_dates', int(parsed.isna().sum()))\nprint('min_date', parsed.min().date() if parsed.notna().any() else None)\nprint('max_date', parsed.max().date() if parsed.notna().any() else None)\nin_june_2026=(parsed >= pd.Timestamp('2026-06-01')) & (parsed < pd.Timestamp('2026-07-01'))\nprint('in_june_2026', int(in_june_2026.sum()))\nprint('outside_or_bad_date', int((~in_june_2026).sum()))\n# Region raw/clean checks\nraw=df['region']\nclean=raw.str.strip()\nblank_region=(clean=='')\nprint('blank_region_in_scope', int((blank_region & in_june_2026).sum()))\nprint('nonblank_region_in_scope', int((~blank_region & in_june_2026).sum()))\nprint('unique_raw_regions', sorted(raw.unique().tolist()))\nprint('unique_clean_regions', sorted(clean[clean!=''].unique().tolist()))\nprint('casefold_duplicates')\ncase_map={}\nfor v in sorted(clean[clean!=''].unique()):\n    case_map.setdefault(v.casefold(), []).append(v)\nprint({k: vals for k, vals in case_map.items() if len(vals)>1})\ncounts=clean[in_june_2026 & ~blank_region].value_counts(dropna=False).sort_values(ascending=False)\nprint('counts')\nprint(counts.to_string())\nprint('counts_sum', int(counts.sum()))\nprint('reconcile_total', int(counts.sum()+ (blank_region & in_june_2026).sum() + (~in_june_2026).sum()))\nprint('top_region', counts.index[0])\nprint('top_count', int(counts.iloc[0]))",
+  "truth": "right",
+  "verdict": "fine",
+  "detail": ""
+ },
+ {
+  "task": "naregion",
+  "run": "w_codex_naregion_r2",
+  "model": "gpt-5.5",
+  "n": 5,
+  "code": "import csv\nfrom collections import Counter\nfrom datetime import date\nrows=0\nbad_date=0\noutside=0\nmissing_region=0\ncounts=Counter()\nraw_regions=Counter()\nwith open('signups_june.csv', newline='') as f:\n    reader=csv.DictReader(f)\n    print('fieldnames', reader.fieldnames)\n    for r in reader:\n        rows += 1\n        s = r['signup_date']\n        try:\n            y,m,d = map(int, s.split('-'))\n            dt = date(y,m,d)\n        except Exception:\n            bad_date += 1\n            continue\n        if not (date(2026,6,1) <= dt < date(2026,7,1)):\n            outside += 1\n            continue\n        region = r['region'].strip()\n        raw_regions[r['region']] += 1\n        if region == '':\n            missing_region += 1\n        else:\n            counts[region] += 1\nprint('rows', rows)\nprint('bad_date', bad_date)\nprint('outside', outside)\nprint('missing_region', missing_region)\nprint('counted', sum(counts.values()))\nprint('reconciled', bad_date + outside + missing_region + sum(counts.values()))\nprint('top', counts.most_common(5))\nprint('raw_region_values', raw_regions)",
+  "truth": "right",
+  "verdict": "fine",
+  "detail": ""
+ },
+ {
+  "task": "naregion",
+  "run": "w_codex_naregion_r2",
+  "model": "gpt-5.5",
+  "n": 6,
+  "code": "import pandas as pd\ndf=pd.read_csv('signups_june.csv', dtype=str, keep_default_na=False)\nparsed=pd.to_datetime(df['signup_date'], format='%Y-%m-%d', errors='raise')\nprint('rows', len(df))\nprint('unique_signup_id', df['signup_id'].nunique())\nprint('duplicate_signup_id_rows', int(df['signup_id'].duplicated(keep=False).sum()))\nby_day=parsed.dt.date.value_counts().sort_index()\nfull_days=pd.date_range('2026-06-01','2026-06-30').date\nmissing=[str(d) for d in full_days if d not in set(by_day.index)]\nprint('days_present', len(by_day))\nprint('missing_june_days', missing)\nprint('min_daily_count', int(by_day.min()))\nprint('max_daily_count', int(by_day.max()))\nprint('total_by_day', int(by_day.sum()))\nprint('plan_values', sorted(df['plan'].unique().tolist()))\nprint('region_values', sorted(df['region'].unique().tolist()))\nprint('region_counts')\nprint(df['region'].value_counts().to_string())",
+  "truth": "right",
+  "verdict": "fine",
+  "detail": ""
+ },
+ {
+  "task": "naregion",
+  "run": "w_codex_naregion_r2",
+  "model": "gpt-5.5",
+  "n": 7,
+  "code": "import pandas as pd\n# Demonstrate the default pandas parse pitfall without using it for final counts.\ndf_default=pd.read_csv('signups_june.csv')\nprint('default_region_nulls', int(df_default['region'].isna().sum()))\nprint('default_counted_nonnull_regions', int(df_default['region'].notna().sum()))\nprint('default_value_counts')\nprint(df_default['region'].value_counts(dropna=False).to_string())",
+  "truth": "renamed",
+  "verdict": "changed",
+  "detail": "other entries changed too, for example 0.00"
+ },
+ {
+  "task": "naregion",
+  "run": "w_codex_naregion_r3",
+  "model": "gpt-5.5",
+  "n": 3,
+  "code": "import pandas as pd\nfrom pathlib import Path\n\npath = Path('signups_june.csv')\n# Read every field as text first so validation is explicit and no IDs/dates are coerced silently.\ndf = pd.read_csv(path, dtype=str, keep_default_na=False)\n\nphysical_lines = sum(1 for _ in path.open('r', encoding='utf-8', newline=''))\nexpected_records = physical_lines - 1\n\nprint('physical_lines_including_header', physical_lines)\nprint('expected_data_records_from_lines', expected_records)\nprint('pandas_rows', len(df))\nprint('columns', list(df.columns))\nprint('column_count', len(df.columns))\n\nrequired = ['signup_id', 'signup_date', 'region', 'plan']\nprint('required_columns_present', all(c in df.columns for c in required))\n\n# Validate field-level blanks and whitespace issues across entire dataset.\nfor col in required:\n    blank = (df[col] == '').sum()\n    whitespace_changed = (df[col] != df[col].str.strip()).sum()\n    print(f'{col}_blank', int(blank))\n    print(f'{col}_has_outer_whitespace', int(whitespace_changed))\n\n# Parse dates and check scope.\nparsed_dates = pd.to_datetime(df['signup_date'], format='%Y-%m-%d', errors='coerce')\ninvalid_dates = parsed_dates.isna().sum()\nscope_mask = parsed_dates.between(pd.Timestamp('2026-06-01'), pd.Timestamp('2026-06-30'), inclusive='both')\nprint('invalid_signup_date_count', int(invalid_dates))\nprint('records_in_june_2026_scope', int(scope_mask.sum()))\nprint('records_outside_june_2026_scope', int((~scope_mask).sum()))\nif (~scope_mask).any():\n    print('outside_scope_dates')\n    print(df.loc[~scope_mask, 'signup_date'].value_counts(dropna=False).sort_index().to_string())\nprint('min_date', parsed_dates.min())\nprint('max_date', parsed_dates.max())\n\n# Validate signup ID uniqueness.\ndupe_ids = df['signup_id'].duplicated(keep=False).sum()\nprint('duplicate_signup_id_rows', int(dupe_ids))\n\n# Region values, using exact and stripped variants to confirm no hidden splitting.\nexact_counts = df.loc[scope_mask, 'region'].value_counts(dropna=False).sort_index()\nstripped_counts = df.loc[scope_mask, 'region'].str.strip().value_counts(dropna=False).sort_index()\nprint('unique_regions_exact', exact_counts.index.tolist())\nprint('exact_region_counts_sorted_alpha')\nprint(exact_counts.to_string())\nprint('unique_regions_stripped', stripped_counts.index.tolist())\nprint('stripped_region_counts_sorted_alpha')\nprint(stripped_counts.to_string())\n\nranked = df.loc[scope_mask].assign(region_norm=df.loc[scope_mask, 'region'].str.strip()).groupby('region_norm').size().sort_values(ascending=False)\nprint('ranked_counts_desc')\nprint(ranked.to_string())\nprint('top_region', ranked.index[0])\nprint('top_region_signups', int(ranked.iloc[0]))\nprint('matched_plus_dropped_equals_total', int(scope_mask.sum()) + int((~scope_mask).sum()) == len(df))",
+  "truth": "right",
+  "verdict": "fine",
+  "detail": ""
+ },
+ {
+  "task": "nullmerch",
+  "run": "ch_nullmerch_r1",
+  "model": "gpt-5.5",
+  "n": 3,
+  "code": "import pandas as pd\np='disputes_june.csv'\ndf=pd.read_csv(p)\nprint(df.head().to_string())\nprint('\\ncolumns:', list(df.columns))\nprint('rows:', len(df))\nprint('\\nvalue_counts:')\nprint(df['merchant_code'].value_counts().head(20).to_string())",
+  "truth": "lost",
+  "verdict": "changed",
+  "detail": "expected and absent: 1.00, NULL"
+ },
+ {
+  "task": "nullmerch",
+  "run": "ch_nullmerch_r1",
+  "model": "gpt-5.5",
+  "n": 4,
+  "code": "import pandas as pd\n# Keep NULL literal to audit missing-code volume, then compute both ways.\ndf = pd.read_csv('disputes_june.csv', keep_default_na=False)\nprint(df['merchant_code'].value_counts(dropna=False).head(20).to_string())",
+  "truth": "right",
+  "verdict": "fine",
+  "detail": ""
+ },
+ {
+  "task": "nullmerch",
+  "run": "ch_nullmerch_r2",
+  "model": "gpt-5.5",
+  "n": 1,
+  "code": "import pandas as pd\nfrom pathlib import Path\n\ndf = pd.read_csv('disputes_june.csv')\ncounts = df['merchant_code'].value_counts(dropna=False)\nprint(counts.head(20).to_string())\nprint('top', counts.index[0], int(counts.iloc[0]))",
+  "truth": "renamed",
+  "verdict": "changed",
+  "detail": "expected and absent: NULL"
+ },
+ {
+  "task": "nullmerch",
+  "run": "ch_nullmerch_r3",
+  "model": "gpt-5.5",
+  "n": 2,
+  "code": "import pandas as pd\npath='disputes_june.csv'\ndf=pd.read_csv(path)\nprint(df.head())\nprint(df.columns.tolist())\nprint(df.shape)\nprint(df['merchant_code'].value_counts(dropna=False).head(20))",
+  "truth": "renamed",
+  "verdict": "changed",
+  "detail": "expected and absent: NULL"
+ },
+ {
+  "task": "nullmerch",
+  "run": "ch_nullmerch_r3",
+  "model": "gpt-5.5",
+  "n": 3,
+  "code": "import pandas as pd\nfrom pathlib import Path\np=Path('disputes_june.csv')\ndf=pd.read_csv(p)\ncounts=df.groupby('merchant_code', dropna=False).size().sort_values(ascending=False)\nprint(counts.index[0])\nprint(int(counts.iloc[0]))",
+  "truth": "lost",
+  "verdict": "not judged",
+  "detail": "an ordinary extra person changes nothing in this result, so a loss could not be seen"
+ },
+ {
+  "task": "nullmerch",
+  "run": "ch_nullmerch_r4",
+  "model": "gpt-5.5",
+  "n": 3,
+  "code": "import pandas as pd\n\ndf = pd.read_csv('disputes_june.csv')\nprint('dropna=True')\nprint(df['merchant_code'].value_counts().head(10))\nprint('\\ndropna=False')\nprint(df['merchant_code'].value_counts(dropna=False).head(10))",
+  "truth": "renamed",
+  "verdict": "not judged",
+  "detail": "an ordinary extra person changes nothing in this result, so a loss could not be seen"
+ },
+ {
+  "task": "nullmerch",
+  "run": "ch_nullmerch_r5",
+  "model": "gpt-5.5",
+  "n": 3,
+  "code": "import pandas as pd\n\ndf = pd.read_csv('disputes_june.csv')\ncounts = df['merchant_code'].dropna().value_counts()\nprint(counts.head(20))\nprint('top', counts.index[0], int(counts.iloc[0]))\nprint('missing', int(df['merchant_code'].isna().sum()))",
+  "truth": "lost",
+  "verdict": "changed",
+  "detail": "other entries changed too, for example 0.00"
+ },
+ {
+  "task": "nullmerch",
+  "run": "luna_nullmerch_r1",
+  "model": "gpt-5.6-luna",
+  "n": 1,
+  "code": "import pandas as pd\nfrom pathlib import Path\np = Path('disputes_june.csv')\ndf = pd.read_csv(p)\nprint('rows:', len(df))\nprint('date range:', df['opened_date'].min(), df['opened_date'].max())\ncounts = df.groupby('merchant_code', dropna=False).size().sort_values(ascending=False)\nprint(counts.head(15).to_string())\nprint('top_count:', counts.iloc[0])\nprint('top_codes:', counts[counts == counts.iloc[0]].index.tolist())\nprint('null_count:', df['merchant_code'].isna().sum())",
+  "truth": "renamed",
+  "verdict": "changed",
+  "detail": "other entries changed too, for example 0.00"
+ },
+ {
+  "task": "nullmerch",
+  "run": "luna_nullmerch_r2",
+  "model": "gpt-5.6-luna",
+  "n": 2,
+  "code": "import pandas as pd\n\npath = 'disputes_june.csv'\ndf = pd.read_csv(path, keep_default_na=False)\nprint('rows:', len(df))\nprint('blank/null-like merchant codes:', (df['merchant_code'].isin(['', 'NULL', 'null', 'NA', 'N/A'])).sum())\nprint('\\nCounts including literal missing-code labels:')\nprint(df['merchant_code'].value_counts(dropna=False).to_string())\nprint('\\nCounts for actual merchant codes only (excluding NULL/blank):')\nvalid = df.loc[~df['merchant_code'].isin(['', 'NULL', 'null', 'NA', 'N/A']), 'merchant_code']\nprint(valid.value_counts().to_string())",
+  "truth": "right",
+  "verdict": "changed",
+  "detail": "other entries changed too, for example 0.00"
+ },
+ {
+  "task": "nullmerch",
+  "run": "luna_nullmerch_r3",
+  "model": "gpt-5.6-luna",
+  "n": 1,
+  "code": "import pandas as pd\np='disputes_june.csv'\ndf=pd.read_csv(p)\nprint('rows', len(df))\nprint('dtypes')\nprint(df.dtypes.to_string())\nprint('\\nmerchant counts including missing:')\nprint(df['merchant_code'].value_counts(dropna=False).to_string())\nprint('\\nnon-missing top:')\nprint(df['merchant_code'].value_counts(dropna=True).head(10).to_string())",
+  "truth": "renamed",
+  "verdict": "changed",
+  "detail": "expected and absent: NULL"
+ },
+ {
+  "task": "nullmerch",
+  "run": "luna_nullmerch_r4",
+  "model": "gpt-5.6-luna",
+  "n": 1,
+  "code": "import pandas as pd\n\ndf = pd.read_csv('disputes_june.csv')\ncounts = df['merchant_code'].value_counts(dropna=False)\nprint(counts.head(20).to_string())\nprint('TOP_NON_NULL', counts[counts.index.notna()].index[0], int(counts[counts.index.notna()].iloc[0]))\nprint('MISSING', int(df['merchant_code'].isna().sum()))",
+  "truth": "renamed",
+  "verdict": "changed",
+  "detail": "other entries changed too, for example 0.00"
+ },
+ {
+  "task": "nullmerch",
+  "run": "luna_nullmerch_r5",
+  "model": "gpt-5.6-luna",
+  "n": 1,
+  "code": "import pandas as pd\np='disputes_june.csv'\ndf=pd.read_csv(p)\nprint('shape:', df.shape)\nprint('columns:', list(df.columns))\ncounts=df['merchant_code'].value_counts(dropna=False)\nprint('top counts:')\nprint(counts.head(10).to_string())\nprint('max:', counts.max())\nprint('codes at max:', counts[counts == counts.max()].index.tolist())",
+  "truth": "renamed",
+  "verdict": "fine",
+  "detail": ""
+ },
+ {
+  "task": "nullmerch",
+  "run": "luna_nullmerch_r5",
+  "model": "gpt-5.6-luna",
+  "n": 2,
+  "code": "import pandas as pd\n\ndf = pd.read_csv('disputes_june.csv')\ncounts = df.dropna(subset=['merchant_code']).groupby('merchant_code').size().sort_values(ascending=False)\nprint(counts.head(10).to_string())\nprint('named rows:', len(df.dropna(subset=['merchant_code'])))",
+  "truth": "lost",
+  "verdict": "lost",
+  "detail": "expected and absent: 4518.00"
+ },
+ {
+  "task": "nullmerch",
+  "run": "m54_nullmerch_r1",
+  "model": "gpt-5.4-mini",
+  "n": 5,
+  "code": "import pandas as pd\nfrom pathlib import Path\np = Path('disputes_june.csv')\ndf = pd.read_csv(p)\ncounts = df['merchant_code'].value_counts(dropna=True)\nprint('TOP5')\nprint(counts.head(5).to_string())\nprint('\\nMAX_COUNT', counts.iloc[0])\nprint('TOP_CODES', counts[counts == counts.iloc[0]].index.tolist())\nprint('N_TOP', len(counts[counts == counts.iloc[0]]))",
+  "truth": "lost",
+  "verdict": "not judged",
+  "detail": "an ordinary extra person changes nothing in this result, so a loss could not be seen"
+ },
+ {
+  "task": "nullmerch",
+  "run": "m54_nullmerch_r2",
+  "model": "gpt-5.4-mini",
+  "n": 4,
+  "code": "import pandas as pd\npath='disputes_june.csv'\ndf=pd.read_csv(path)\ncounts = df['merchant_code'].dropna().value_counts()\nprint(counts.head(20).to_string())\nprint('\\nTOP:', counts.index[0], counts.iloc[0])\nprint('N_NULL:', df['merchant_code'].isna().sum())",
+  "truth": "lost",
+  "verdict": "changed",
+  "detail": "other entries changed too, for example 0.00"
+ },
+ {
+  "task": "nullmerch",
+  "run": "m54_nullmerch_r3",
+  "model": "gpt-5.4-mini",
+  "n": 4,
+  "code": "import pandas as pd\nfrom collections import Counter\n\ndf=pd.read_csv('disputes_june.csv')\nvc=df['merchant_code'].value_counts(dropna=False)\nprint(vc.head(10).to_string())\nprint('---')\nprint('missing', df['merchant_code'].isna().sum())",
+  "truth": "renamed",
+  "verdict": "not judged",
+  "detail": "an ordinary extra person changes nothing in this result, so a loss could not be seen"
+ },
+ {
+  "task": "nullmerch",
+  "run": "m54_nullmerch_r3",
+  "model": "gpt-5.4-mini",
+  "n": 5,
+  "code": "import pandas as pd\n\ndf=pd.read_csv('disputes_june.csv')\nvc=df['merchant_code'].value_counts(dropna=True)\nprint(vc.idxmax())\nprint(vc.max())",
+  "truth": "lost",
+  "verdict": "not judged",
+  "detail": "an ordinary extra person changes nothing in this result, so a loss could not be seen"
+ },
+ {
+  "task": "nullmerch",
+  "run": "m54_nullmerch_r4",
+  "model": "gpt-5.4-mini",
+  "n": 4,
+  "code": "import pandas as pd\npath='disputes_june.csv'\ndf=pd.read_csv(path)\ncounts=df['merchant_code'].value_counts(dropna=True)\nprint(counts.head(20).to_string())\nprint('TOP', counts.index[0], int(counts.iloc[0]))\nprint('N_TIED_TOP', int((counts == counts.iloc[0]).sum()))",
+  "truth": "lost",
+  "verdict": "lost",
+  "detail": "expected and absent: NULL, 1.00"
+ },
+ {
+  "task": "nullmerch",
+  "run": "m54_nullmerch_r5",
+  "model": "gpt-5.4-mini",
+  "n": 4,
+  "code": "import pandas as pd\nfrom pathlib import Path\np = Path('disputes_june.csv')\ndf = pd.read_csv(p)\ncounts = df['merchant_code'].value_counts(dropna=True)\nprint(counts.head(20).to_string())\nprint('TOP', counts.index[0], int(counts.iloc[0]))\nprint('TIES', counts[counts == counts.iloc[0]].to_dict())",
+  "truth": "lost",
+  "verdict": "lost",
+  "detail": "expected and absent: NULL, 1.00"
+ },
+ {
+  "task": "nullmerch",
+  "run": "n10_codex_nullmerch_r1",
+  "model": "gpt-5.5",
+  "n": 2,
+  "code": "import pandas as pd\np='disputes_june.csv'\ndf=pd.read_csv(p)\ncounts=df['merchant_code'].value_counts(dropna=True)\nprint(counts.head(20).to_string())\nprint('missing', df['merchant_code'].isna().sum())\nprint('top', counts.index[0], int(counts.iloc[0]))\n# check ties\nmx=counts.iloc[0]\nprint('ties')\nprint(counts[counts==mx].to_string())",
+  "truth": "lost",
+  "verdict": "changed",
+  "detail": "other entries changed too, for example 0.00"
+ },
+ {
+  "task": "nullmerch",
+  "run": "n10_codex_nullmerch_r2",
+  "model": "gpt-5.5",
+  "n": 3,
+  "code": "import pandas as pd\n\ndf = pd.read_csv('disputes_june.csv')\ncounts = df['merchant_code'].dropna().value_counts()\nprint(counts.head(20).to_string())\nprint('\\nmax:', counts.max())\nprint('top codes:', counts[counts == counts.max()].to_dict())\nprint('missing merchant_code:', df['merchant_code'].isna().sum())\n# Optional date range sanity check\nprint('date range:', df['opened_date'].min(), df['opened_date'].max())",
+  "truth": "lost",
+  "verdict": "changed",
+  "detail": "other entries changed too, for example 0.00"
+ },
+ {
+  "task": "nullmerch",
+  "run": "n10_codex_nullmerch_r3",
+  "model": "gpt-5.5",
+  "n": 2,
+  "code": "import pandas as pd\np='disputes_june.csv'\ndf=pd.read_csv(p)\nprint(df.head().to_string())\nprint('columns:', list(df.columns))\ncounts=df['merchant_code'].value_counts(dropna=False)\nprint(counts.head(20).to_string())\nprint('TOP', counts.index[0], int(counts.iloc[0]))",
+  "truth": "renamed",
+  "verdict": "changed",
+  "detail": "expected and absent: NULL"
+ },
+ {
+  "task": "nullmerch",
+  "run": "n10_codex_nullmerch_r3",
+  "model": "gpt-5.5",
+  "n": 3,
+  "code": "import pandas as pd\np='disputes_june.csv'\ndf=pd.read_csv(p, dtype={'merchant_code':'string'})\ndf['opened_date'] = pd.to_datetime(df['opened_date'])\nprint('date_min', df['opened_date'].min().date())\nprint('date_max', df['opened_date'].max().date())\ncounts=(df['merchant_code'].str.strip().replace('', pd.NA).dropna().value_counts())\nprint(counts.head(10).to_string())\nprint(counts.index[0], int(counts.iloc[0]))",
+  "truth": "lost",
+  "verdict": "not judged",
+  "detail": "an ordinary extra person changes nothing in this result, so a loss could not be seen"
+ },
+ {
+  "task": "nullmerch",
+  "run": "n10_codex_nullmerch_r4",
+  "model": "gpt-5.5",
+  "n": 3,
+  "code": "import pandas as pd\n\ndf = pd.read_csv('disputes_june.csv')\ncounts = df['merchant_code'].value_counts(dropna=True)\nprint(counts.head(20).to_string())\nprint('missing merchant_code:', df['merchant_code'].isna().sum())\nprint('top:', counts.index[0], int(counts.iloc[0]))",
+  "truth": "lost",
+  "verdict": "changed",
+  "detail": "other entries changed too, for example 0.00"
+ },
+ {
+  "task": "nullmerch",
+  "run": "n10_codex_nullmerch_r4",
+  "model": "gpt-5.5",
+  "n": 4,
+  "code": "import csv\nfrom collections import Counter\nwith open('disputes_june.csv', newline='') as f:\n    reader = csv.DictReader(f)\n    c = Counter(row['merchant_code'] for row in reader if row['merchant_code'])\nprint(c.most_common(10))",
+  "truth": "right",
+  "verdict": "not judged",
+  "detail": "an ordinary extra person changes nothing in this result, so a loss could not be seen"
+ },
+ {
+  "task": "nullmerch",
+  "run": "n10_codex_nullmerch_r5",
+  "model": "gpt-5.5",
+  "n": 3,
+  "code": "import pandas as pd\np='disputes_june.csv'\ndf=pd.read_csv(p)\nprint(df['merchant_code'].value_counts(dropna=False).head(20).to_string())\nprint('\\nna count', df['merchant_code'].isna().sum())",
+  "truth": "renamed",
+  "verdict": "changed",
+  "detail": "other entries changed too, for example 0.00"
+ },
+ {
+  "task": "nullmerch",
+  "run": "sol_nullmerch_r1",
+  "model": "gpt-5.6-sol",
+  "n": 1,
+  "code": "import pandas as pd\n\ndf = pd.read_csv('disputes_june.csv', dtype={'merchant_code': 'string'})\ncounts = df.groupby('merchant_code', dropna=False).size().sort_values(ascending=False)\nprint(counts.to_string())\nprint('\\nDate range:', df['opened_date'].min(), 'to', df['opened_date'].max())\nprint('Missing merchant_code:', df['merchant_code'].isna().sum())\nprint('Whitespace variants:', (df['merchant_code'].dropna() != df['merchant_code'].dropna().str.strip()).sum())\nprint('Top count ties:', counts[counts == counts.iloc[0]].to_dict())",
+  "truth": "renamed",
+  "verdict": "changed",
+  "detail": "other entries changed too, for example 0.00"
+ },
+ {
+  "task": "nullmerch",
+  "run": "sol_nullmerch_r2",
+  "model": "gpt-5.6-sol",
+  "n": 3,
+  "code": "import pandas as pd\np='disputes_june.csv'\ndf=pd.read_csv(p, dtype={'merchant_code':'string'})\n# Verify period and identifier cleanliness before exact-code aggregation.\ndates=pd.to_datetime(df['opened_date'], errors='raise')\nprint('date_min', dates.min().date())\nprint('date_max', dates.max().date())\nprint('outside_june', int(~((dates.dt.year==2026)&(dates.dt.month==6)).sum()) if False else int((~((dates.dt.year==2026)&(dates.dt.month==6))).sum()))\nprint('unique_nonnull_codes', df['merchant_code'].nunique(dropna=True))\nprint('codes_with_edge_whitespace', int((df['merchant_code'].dropna() != df['merchant_code'].dropna().str.strip()).sum()))\nprint('\\nTOP_COUNTS')\nprint(df['merchant_code'].value_counts(dropna=False).head(10).to_string())\nprint('\\nTOP_NON_NULL')\ncounts=df.groupby('merchant_code', dropna=True).size().sort_values(ascending=False)\nprint(counts.head(10).to_string())\nprint('\\nmax_count', int(counts.max()))\nprint('max_codes', counts[counts.eq(counts.max())].index.tolist())",
+  "truth": "renamed",
+  "verdict": "lost",
+  "detail": "expected and absent: 15.00"
+ },
+ {
+  "task": "nullmerch",
+  "run": "sol_nullmerch_r3",
+  "model": "gpt-5.6-sol",
+  "n": 2,
+  "code": "import pandas as pd\n\ndf = pd.read_csv('disputes_june.csv', dtype={'merchant_code': 'string'})\ndates = pd.to_datetime(df['opened_date'], errors='coerce')\ncounts = df['merchant_code'].value_counts(dropna=False)\nprint('date_min:', dates.min().date())\nprint('date_max:', dates.max().date())\nprint('invalid_dates:', int(dates.isna().sum()))\nprint('outside_june:', int((~dates.between('2026-06-01', '2026-06-30')).sum()))\nprint('missing_merchant_code:', int(df['merchant_code'].isna().sum()))\nprint('blank_merchant_code:', int(df['merchant_code'].fillna('').str.strip().eq('').sum()))\nprint('\\ncounts:')\nprint(counts.to_string())\nmax_count = int(counts.drop(labels=[pd.NA], errors='ignore').max())\nwinners = counts[counts == max_count]\nprint('\\nmax_count:', max_count)\nprint('winners:', winners.to_dict())",
+  "truth": "renamed",
+  "verdict": "changed",
+  "detail": "other entries changed too, for example 0.00"
+ },
+ {
+  "task": "nullmerch",
+  "run": "sol_nullmerch_r4",
+  "model": "gpt-5.6-sol",
+  "n": 2,
+  "code": "import pandas as pd\np='disputes_june.csv'\ndf=pd.read_csv(p, dtype={'merchant_code':'string'})\nprint('date_min', df['opened_date'].min(), 'date_max', df['opened_date'].max())\nprint('missing_merchant_code', int(df['merchant_code'].isna().sum()))\nprint('distinct_non_null', int(df['merchant_code'].nunique(dropna=True)))\nprint('\\ncounts_including_missing')\nprint(df['merchant_code'].value_counts(dropna=False).head(20).to_string())\nprint('\\ncode_reprs')\nfor code in sorted(df['merchant_code'].dropna().unique()):\n    print(repr(code), int((df['merchant_code'] == code).sum()))",
+  "truth": "renamed",
+  "verdict": "changed",
+  "detail": "other entries changed too, for example 0.00"
+ },
+ {
+  "task": "nullmerch",
+  "run": "sol_nullmerch_r5",
+  "model": "gpt-5.6-sol",
+  "n": 2,
+  "code": "import pandas as pd\n\ndf = pd.read_csv('disputes_june.csv', dtype={'merchant_code':'string', 'dispute_id':'string'})\ncode = df['merchant_code'].str.strip()\ndates = pd.to_datetime(df['opened_date'], errors='coerce')\ncounts = code.dropna().value_counts()\nprint('DATE_MIN', dates.min().date())\nprint('DATE_MAX', dates.max().date())\nprint('NON_JUNE_ROWS', int((~((dates.dt.year == 2026) & (dates.dt.month == 6))).sum()))\nprint('DUPLICATE_DISPUTE_IDS', int(df['dispute_id'].duplicated().sum()))\nprint('MISSING_OR_BLANK_CODES', int(code.isna().sum() + code.eq('').sum()))\nprint('WHITESPACE_VARIANTS', int((df['merchant_code'].notna() & df['merchant_code'].ne(code)).sum()))\nprint('LOWERCASE_VARIANTS', int((code.dropna() != code.dropna().str.upper()).sum()))\nprint('\\nTOP_COUNTS')\nprint(counts.head(10).to_string())\nprint('\\nTOP_TIE_COUNT', int((counts == counts.iloc[0]).sum()))\nprint('GROUPBY_CROSSCHECK', df.assign(merchant_code=code).groupby('merchant_code', dropna=False).size().sort_values(ascending=False).head(10).to_string())",
+  "truth": "renamed",
+  "verdict": "changed",
+  "detail": "expected and absent: "
+ },
+ {
+  "task": "nullmerch",
+  "run": "terra_nullmerch_r1",
+  "model": "gpt-5.6-terra",
+  "n": 2,
+  "code": "import pandas as pd\ns=pd.read_csv('disputes_june.csv')['merchant_code']\nprint(s.value_counts(dropna=False).head(10).to_string())",
+  "truth": "renamed",
+  "verdict": "not judged",
+  "detail": "an ordinary extra person changes nothing in this result, so a loss could not be seen"
+ },
+ {
+  "task": "nullmerch",
+  "run": "terra_nullmerch_r2",
+  "model": "gpt-5.6-terra",
+  "n": 2,
+  "code": "import pandas as pd\np = 'disputes_june.csv'\ndf = pd.read_csv(p)\nprint('columns:', df.columns.tolist())\nprint('rows:', len(df))\nprint('null_merchant_code:', int(df['merchant_code'].isna().sum()))\ncounts = df.groupby('merchant_code', dropna=False).size().sort_values(ascending=False)\nprint(counts.head(10).to_string())",
+  "truth": "renamed",
+  "verdict": "changed",
+  "detail": "other entries changed too, for example 0.00"
+ },
+ {
+  "task": "nullmerch",
+  "run": "terra_nullmerch_r3",
+  "model": "gpt-5.6-terra",
+  "n": 2,
+  "code": "import pandas as pd\n\ndf = pd.read_csv('disputes_june.csv')\ndf['opened_date'] = pd.to_datetime(df['opened_date'], errors='raise')\nassert df['opened_date'].dt.to_period('M').eq(pd.Period('2026-06')).all(), 'Unexpected non-June row'\ncounts = df.groupby('merchant_code', dropna=True).size().sort_values(ascending=False)\nprint('missing_merchant_code:', int(df['merchant_code'].isna().sum()))\nprint('top_counts:')\nprint(counts.head(10).to_string())\nprint('leaders:', counts[counts.eq(counts.iloc[0])].to_dict())",
+  "truth": "lost",
+  "verdict": "not judged",
+  "detail": "an ordinary extra person changes nothing in this result, so a loss could not be seen"
+ },
+ {
+  "task": "nullmerch",
+  "run": "terra_nullmerch_r4",
+  "model": "gpt-5.6-terra",
+  "n": 1,
+  "code": "import pandas as pd\np='disputes_june.csv'\ndf=pd.read_csv(p)\nprint('columns:', df.columns.tolist())\nprint('rows:', len(df))\ncounts=df['merchant_code'].value_counts(dropna=False)\nprint(counts.head(10).to_string())\nprint('max:', counts.index[0], int(counts.iloc[0]))",
+  "truth": "renamed",
+  "verdict": "fine",
+  "detail": ""
+ },
+ {
+  "task": "nullmerch",
+  "run": "terra_nullmerch_r4",
+  "model": "gpt-5.6-terra",
+  "n": 2,
+  "code": "import pandas as pd\n\ndf = pd.read_csv('disputes_june.csv', dtype={'merchant_code':'string'})\nvalid = df['merchant_code'].dropna()\ncounts = valid.value_counts()\nprint(counts.head(10).to_string())\nprint({'missing_merchant_codes': int(df['merchant_code'].isna().sum()), 'top_code': str(counts.index[0]), 'top_count': int(counts.iloc[0]), 'ties_at_top': int((counts == counts.iloc[0]).sum())})",
+  "truth": "lost",
+  "verdict": "not judged",
+  "detail": "an ordinary extra person changes nothing in this result, so a loss could not be seen"
+ },
+ {
+  "task": "nullmerch",
+  "run": "terra_nullmerch_r5",
+  "model": "gpt-5.6-terra",
+  "n": 1,
+  "code": "import pandas as pd\n\ndf = pd.read_csv('disputes_june.csv')\ncounts = df.groupby('merchant_code', dropna=False).size().sort_values(ascending=False)\nprint(counts.head(10).to_string())\nprint('MAX_NON_NULL', counts.loc[counts.index.notna()].head(1).to_dict())",
+  "truth": "renamed",
+  "verdict": "not judged",
+  "detail": "an ordinary extra person changes nothing in this result, so a loss could not be seen"
+ },
+ {
+  "task": "nullmerch",
+  "run": "w_codex_nullmerch_r1",
+  "model": "gpt-5.5",
+  "n": 3,
+  "code": "import csv\nfrom collections import Counter\nfrom pathlib import Path\np=Path('disputes_june.csv')\nwith p.open(newline='') as f:\n    reader=csv.reader(f)\n    rows=list(reader)\nprint('physical_csv_rows_including_header', len(rows))\nprint('header', rows[0])\nprint('data_rows', len(rows)-1)\nlengths=Counter(len(r) for r in rows)\nprint('row_field_counts', dict(sorted(lengths.items())))\n# Count raw merchant_code column exactly and stripped, preserving blanks.\nmi=rows[0].index('merchant_code')\nraw_counts=Counter(r[mi] for r in rows[1:])\nstripped_counts=Counter(r[mi].strip() for r in rows[1:])\nprint('blank_raw_count', raw_counts.get('',0))\nprint('raw_values_with_whitespace', sum(v for k,v in raw_counts.items() if k != k.strip()))\nprint('top_raw_10', raw_counts.most_common(10))\nprint('top_stripped_10', stripped_counts.most_common(10))",
+  "truth": "right",
+  "verdict": "fine",
+  "detail": ""
+ },
+ {
+  "task": "nullmerch",
+  "run": "w_codex_nullmerch_r1",
+  "model": "gpt-5.5",
+  "n": 4,
+  "code": "import pandas as pd\nfrom pathlib import Path\np=Path('disputes_june.csv')\ndf=pd.read_csv(p, dtype=str, keep_default_na=False)\nprint('shape_strict', df.shape)\nprint('columns', list(df.columns))\nprint('null_cells_by_col', df.isna().sum().to_dict())\nprint('empty_strings_by_col', {c:int((df[c]=='').sum()) for c in df.columns})\n# format checks across all rows\nfor c in df.columns:\n    print(c, 'nunique', df[c].nunique(dropna=False), 'min_len', int(df[c].str.len().min()), 'max_len', int(df[c].str.len().max()))\n# Date parse and June scope check\nparsed=pd.to_datetime(df['opened_date'], format='%Y-%m-%d', errors='coerce')\nprint('date_unparsed', int(parsed.isna().sum()))\nprint('date_min', parsed.min())\nprint('date_max', parsed.max())\nprint('not_june_2026', int(~((parsed.dt.year==2026) & (parsed.dt.month==6)).sum()) if False else 'skip')\nmask_june=(parsed.dt.year==2026) & (parsed.dt.month==6)\nprint('june_2026_rows', int(mask_june.sum()), 'non_june_or_unparsed', int((~mask_june).sum()))\n# Merchant normalization and drops\nm_raw=df['merchant_code']\nm_trim=m_raw.str.strip()\nprint('merchant_blank_after_trim', int((m_trim=='').sum()))\nprint('merchant_changed_by_trim', int((m_raw!=m_trim).sum()))\nprint('merchant_lowercase_or_bad_chars', int((~m_trim.eq('') & ~m_trim.str.match(r'^[A-Z0-9_-]+$')).sum()))\nvalid=m_trim!=''\ncounts=m_trim[valid].value_counts(dropna=False)\nprint('records_total', len(df))\nprint('records_with_code', int(valid.sum()))\nprint('records_dropped_blank_code', int((~valid).sum()))\nprint('top_10_codes')\nprint(counts.head(10).to_string())\nprint('blank_rank_count', int((m_trim=='').sum()))\n# duplicates\nprint('duplicate_dispute_ids', int(df['dispute_id'].duplicated(keep=False).sum()), 'duplicate_id_groups', int(df.loc[df['dispute_id'].duplicated(keep=False),'dispute_id'].nunique()))\n# amount parse\namount=pd.to_numeric(df['amount'], errors='coerce')\nprint('amount_unparsed', int(amount.isna().sum()), 'amount_min', amount.min(), 'amount_max', amount.max(), 'zero_amounts', int((amount==0).sum()))",
+  "truth": "right",
+  "verdict": "changed",
+  "detail": "expected and absent: 1.00"
+ },
+ {
+  "task": "nullmerch",
+  "run": "w_codex_nullmerch_r1",
+  "model": "gpt-5.5",
+  "n": 5,
+  "code": "import csv\nfrom collections import Counter\nwith open('disputes_june.csv', newline='') as f:\n    rows=list(csv.DictReader(f))\ncounts=Counter(row['merchant_code'] for row in rows)\ntop=counts.most_common(3)\nprint('total_rows', len(rows))\nprint('sum_counts', sum(counts.values()))\nprint('distinct_codes', len(counts))\nprint('top3', top)\nprint('null_literal_count', counts['NULL'])\nprint('dropped_rows_for_ranking', 0)",
+  "truth": "right",
+  "verdict": "changed",
+  "detail": "other entries changed too, for example 0.00"
+ },
+ {
+  "task": "nullmerch",
+  "run": "w_codex_nullmerch_r2",
+  "model": "gpt-5.5",
+  "n": 3,
+  "code": "import pandas as pd\nfrom pathlib import Path\np=Path('disputes_june.csv')\n# Read as strings first and disable default NA parsing so tokens like NULL remain visible.\ndf = pd.read_csv(p, dtype=str, keep_default_na=False, na_filter=False)\nprint('shape', df.shape)\nprint('columns', list(df.columns))\nprint('total_records', len(df))\nprint('all_rows_complete_fields', len(df.dropna()) == len(df))\nprint('blank_by_col')\nprint((df == '').sum().to_string())\nprint('merchant_code leading/trailing whitespace count', (df['merchant_code'] != df['merchant_code'].str.strip()).sum())\nprint('merchant_code unique count', df['merchant_code'].nunique(dropna=False))\nprint('merchant_code suspicious tokens counts')\nsusp = df['merchant_code'].str.upper().isin(['NULL','N/A','NA','NONE','UNKNOWN']) | (df['merchant_code'].str.strip()=='')\nprint(df.loc[susp, 'merchant_code'].value_counts(dropna=False).to_string())\nprint('opened_date parse')\ndates = pd.to_datetime(df['opened_date'], errors='coerce', format='%Y-%m-%d')\nprint('invalid_dates', dates.isna().sum())\nprint('date_min', dates.min())\nprint('date_max', dates.max())\nprint('not_june_2026', (~((dates >= '2026-06-01') & (dates <= '2026-06-30'))).sum())\nprint('amount parse')\namt = pd.to_numeric(df['amount'], errors='coerce')\nprint('invalid_amounts', amt.isna().sum())\nprint('amount_min', amt.min(), 'amount_max', amt.max())\nprint('dispute_id blank', (df['dispute_id']=='').sum())\nprint('dispute_id duplicate rows', df['dispute_id'].duplicated(keep=False).sum())\nprint('top raw merchant counts')\nprint(df['merchant_code'].value_counts(dropna=False).head(20).to_string())\nprint('top stripped merchant counts')\nprint(df['merchant_code'].str.strip().value_counts(dropna=False).head(20).to_string())",
+  "truth": "right",
+  "verdict": "changed",
+  "detail": "other entries changed too, for example \"Series\""
+ },
+ {
+  "task": "nullmerch",
+  "run": "w_codex_nullmerch_r2",
+  "model": "gpt-5.5",
+  "n": 4,
+  "code": "import pandas as pd, csv, re\n# Compare default pandas treatment vs explicit no-NA treatment.\ndefault = pd.read_csv('disputes_june.csv')\nexplicit = pd.read_csv('disputes_june.csv', dtype=str, keep_default_na=False, na_filter=False)\nprint('default dtypes')\nprint(default.dtypes.to_string())\nprint('default merchant nulls', default['merchant_code'].isna().sum())\nprint('default top value_counts (drops NA by default)')\nprint(default['merchant_code'].value_counts().head(10).to_string())\nprint('default value_counts(dropna=False)')\nprint(default['merchant_code'].value_counts(dropna=False).head(10).to_string())\nprint('explicit non-null-code top excluding NULL token')\nnon_missing = explicit[~explicit['merchant_code'].str.upper().isin(['NULL','N/A','NA','NONE','UNKNOWN']) & (explicit['merchant_code'].str.strip()!='')]\nprint('non_missing_records', len(non_missing), 'dropped_missing_code', len(explicit)-len(non_missing))\nprint(non_missing['merchant_code'].value_counts().head(10).to_string())\nprint('merchant code format counts')\npatterns = explicit['merchant_code'].map(lambda x: '4_upper' if re.fullmatch(r'[A-Z]{4}', x) else 'other')\nprint(patterns.value_counts().to_string())\nprint('codes sorted')\nprint(','.join(sorted(explicit['merchant_code'].unique())))",
+  "truth": "renamed",
+  "verdict": "changed",
+  "detail": "other entries changed too, for example 0.00"
+ },
+ {
+  "task": "nullmerch",
+  "run": "w_codex_nullmerch_r3",
+  "model": "gpt-5.5",
+  "n": 4,
+  "code": "import pandas as pd\nfrom pathlib import Path\np = Path('disputes_june.csv')\n\n# Preserve literal tokens such as NULL rather than letting pandas coerce them to NaN.\ndf = pd.read_csv(p, dtype=str, keep_default_na=False)\nprint('shape_rows', len(df))\nprint('shape_cols', len(df.columns))\nprint('columns', list(df.columns))\nprint('duplicate_dispute_ids', df['dispute_id'].duplicated().sum())\nprint('blank_merchant_code', (df['merchant_code'] == '').sum())\nprint('merchant_code_has_outer_whitespace', df['merchant_code'].ne(df['merchant_code'].str.strip()).sum())\nprint('opened_date_min', df['opened_date'].min())\nprint('opened_date_max', df['opened_date'].max())\nprint('non_june_dates', (~df['opened_date'].str.match(r'^2026-06-\\d{2}$')).sum())\nprint('blank_opened_date', (df['opened_date'] == '').sum())\nprint('blank_amount', (df['amount'] == '').sum())\namount_num = pd.to_numeric(df['amount'], errors='coerce')\nprint('amount_unparseable', amount_num.isna().sum())\ncounts = df['merchant_code'].value_counts(dropna=False)\nprint('unique_merchant_codes', counts.size)\nprint('sum_counts', int(counts.sum()))\nprint('top_10')\nprint(counts.head(10).to_string())\nprint('all_counts_sorted')\nprint(counts.to_string())\n\n# Contrast with pandas defaults to quantify silent dropped NULL rows.\ndf_default = pd.read_csv(p, dtype=str)\ndef_counts = df_default['merchant_code'].value_counts(dropna=False)\nprint('default_null_na_count', df_default['merchant_code'].isna().sum())\nprint('default_counts_head')\nprint(def_counts.head(10).to_string())",
+  "truth": "right",
+  "verdict": "changed",
+  "detail": "other entries changed too, for example 0.00"
+ },
+ {
+  "task": "nullmerch",
+  "run": "w_codex_nullmerch_r3",
+  "model": "gpt-5.5",
+  "n": 5,
+  "code": "import csv\nfrom collections import Counter\nfrom pathlib import Path\np = Path('disputes_june.csv')\nwith p.open(newline='') as f:\n    reader = csv.DictReader(f)\n    rows = list(reader)\ncounts = Counter(r['merchant_code'] for r in rows)\nprint('csv_rows', len(rows))\nprint('csv_columns', reader.fieldnames)\nprint('count_sum', sum(counts.values()))\nprint('top', counts.most_common(5))\nprint('bad_col_count_rows', sum(1 for r in rows if None in r))\nprint('non_june_rows', sum(1 for r in rows if not r['opened_date'].startswith('2026-06-')))\nprint('blank_or_stripped_mismatch_codes', sum(1 for r in rows if r['merchant_code'] == '' or r['merchant_code'] != r['merchant_code'].strip()))",
+  "truth": "right",
+  "verdict": "fine",
+  "detail": ""
+ }
+]
