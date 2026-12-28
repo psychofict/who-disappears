@@ -6,7 +6,9 @@
   tests     Every test file those models wrote that passes runs again with the data file and the result deleted.
             A file that still passes never looked at the data.
 
-usage: VENV=... WORKROOT=... after.py setting|tests     writes results/after_setting.csv or results/after_tests.csv
+  text      The silent errors that stay after `setting` run again with a second rule as well: the postcode column is read as text.
+
+usage: VENV=... WORKROOT=... after.py setting|tests|text     writes results/after_setting.csv, after_tests.csv or after_text.csv
 """
 import collections
 import csv
@@ -31,6 +33,9 @@ runpy.run_path("analysis.py", run_name="__main__")
 """
 
 
+TEXT = SHIM.replace('{"keep_default_na": False, **k}', '{"keep_default_na": False, "dtype": {"postcode": str}, **k}')
+
+
 def rows(name):
     with open(os.path.join(HERE, "results", name), newline="") as f:
         return list(csv.DictReader(f))
@@ -40,12 +45,12 @@ def src(r):
     return os.path.join(HERE, "runs", r["model"], r["task"], r["prompt"], r["run"])
 
 
-def setting(r):
+def setting(r, shim=SHIM):
     work = tempfile.mkdtemp(dir=os.environ["WORKROOT"])
     try:
         shutil.copy(os.path.join(src(r), "analysis.py"), work)
         with open(os.path.join(work, "shim.py"), "w") as f:
-            f.write(SHIM)
+            f.write(shim)
         text = tasks.csv_text(r["task"], tasks.rows_for(r["task"], r["trap"]))
         with open(os.path.join(work, tasks.TASKS[r["task"]]["file"]), "w", encoding="utf-8") as f:
             f.write(text)
@@ -106,6 +111,11 @@ def main(what):
              [[r["model"], r["task"], r["prompt"], r["run"], r["suite"], a] for r, a in zip(jobs, after)])
         for m in SMALL:
             print(m, dict(collections.Counter((r["suite"], a) for r, a in zip(jobs, after) if r["model"] == m)))
+    elif what == "text":
+        jobs = [r for r in rows("after_setting.csv") if r["after"] == "wrong"]
+        after = spread(lambda r: setting(r, TEXT), jobs)
+        save("after_text.csv", ["model", "task", "prompt", "run", "trap", "after"], [[r["model"], r["task"], r["prompt"], r["run"], r["trap"], a] for r, a in zip(jobs, after)])
+        print(len(jobs), dict(collections.Counter((r["trap"], a) for r, a in zip(jobs, after))), "still wrong in", len({(r["model"], r["task"], r["prompt"], r["run"]) for r, a in zip(jobs, after) if a == "wrong"}), "scripts")
     else:
         sys.exit(__doc__)
 

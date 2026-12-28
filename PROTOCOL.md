@@ -138,3 +138,10 @@ column, because it expects two letters in a country column. The scripts print in
 **A fault in the wrapper, found on the first run.** 13 scripts stopped with a syntax error because `outside.py` undid the quoting of the logged shell commands wrongly. It now uses Python's `shlex`. The tool, the choice of
 scripts and the definitions of truth are unchanged, and everything was run again. In the first run 72 scripts ran:
 of 64 wrong ones 52 were reported, 10 not judged and 2 passed as correct; of 8 right ones 5 passed, 2 were flagged and 1 not judged.
+
+## Added 28 December 2026, 12:15, before either was run
+
+**Two rules, `after.py text`.** The 48 silent errors left after the first setting are 30 on postcodes and 18 on amounts. The same scripts run again on those 48 with a second rule as well: the postcode column is read as text. How many of the 48 are still wrong?
+
+**Several copies, `copies.py`.** The 11 scripts from King's study that the tool could not judge print only the largest groups. The tool runs on them again with one change: it adds as many copies of the person, and of the twin, as the largest group has rows, plus one.
+How many of the 11 does it now judge, and rightly by King's answer key? These scripts showed the fault, so this tests a repair and is not a fresh test. Reported whichever way it falls.
