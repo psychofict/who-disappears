@@ -187,7 +187,7 @@ written. Afterwards only the wording of the message for the middle column change
 All 28 scripts lost or garbled the Namibian record. The 5 left to the user are a person with one name who came out as "nan, Sari" or similar.
 
 What this does not show: the same person wrote the tool, the tasks and the 13 records, one model wrote all the new scripts, every script was short and in
-Python, and each file was clean. R is not installed on this PC, so nothing in R has been tried with the tool.
+Python, and each file was clean. The R environment used on 24 December was temporary and is gone, so nothing in R has been tried with the tool.
 
 ## Changes from the protocol
 
