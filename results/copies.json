@@ -1,0 +1,112 @@
+[
+ {
+  "task": "nullmerch",
+  "run": "ch_nullmerch_r3",
+  "model": "gpt-5.5",
+  "n": 3,
+  "code": "import pandas as pd\nfrom pathlib import Path\np=Path('disputes_june.csv')\ndf=pd.read_csv(p)\ncounts=df.groupby('merchant_code', dropna=False).size().sort_values(ascending=False)\nprint(counts.index[0])\nprint(int(counts.iloc[0]))",
+  "truth": "lost",
+  "verdict": "changed",
+  "detail": "expected and absent: NULL"
+ },
+ {
+  "task": "nullmerch",
+  "run": "ch_nullmerch_r4",
+  "model": "gpt-5.5",
+  "n": 3,
+  "code": "import pandas as pd\n\ndf = pd.read_csv('disputes_june.csv')\nprint('dropna=True')\nprint(df['merchant_code'].value_counts().head(10))\nprint('\\ndropna=False')\nprint(df['merchant_code'].value_counts(dropna=False).head(10))",
+  "truth": "renamed",
+  "verdict": "changed",
+  "detail": "expected and absent: NULL, 495.00"
+ },
+ {
+  "task": "nullmerch",
+  "run": "m54_nullmerch_r1",
+  "model": "gpt-5.4-mini",
+  "n": 5,
+  "code": "import pandas as pd\nfrom pathlib import Path\np = Path('disputes_june.csv')\ndf = pd.read_csv(p)\ncounts = df['merchant_code'].value_counts(dropna=True)\nprint('TOP5')\nprint(counts.head(5).to_string())\nprint('\\nMAX_COUNT', counts.iloc[0])\nprint('TOP_CODES', counts[counts == counts.iloc[0]].index.tolist())\nprint('N_TOP', len(counts[counts == counts.iloc[0]]))",
+  "truth": "lost",
+  "verdict": "lost",
+  "detail": "expected and absent: NULL, 495.00"
+ },
+ {
+  "task": "nullmerch",
+  "run": "m54_nullmerch_r3",
+  "model": "gpt-5.4-mini",
+  "n": 4,
+  "code": "import pandas as pd\nfrom collections import Counter\n\ndf=pd.read_csv('disputes_june.csv')\nvc=df['merchant_code'].value_counts(dropna=False)\nprint(vc.head(10).to_string())\nprint('---')\nprint('missing', df['merchant_code'].isna().sum())",
+  "truth": "renamed",
+  "verdict": "changed",
+  "detail": "other entries changed too, for example 0.00"
+ },
+ {
+  "task": "nullmerch",
+  "run": "m54_nullmerch_r3",
+  "model": "gpt-5.4-mini",
+  "n": 5,
+  "code": "import pandas as pd\n\ndf=pd.read_csv('disputes_june.csv')\nvc=df['merchant_code'].value_counts(dropna=True)\nprint(vc.idxmax())\nprint(vc.max())",
+  "truth": "lost",
+  "verdict": "lost",
+  "detail": "expected and absent: NULL, 495.00"
+ },
+ {
+  "task": "nullmerch",
+  "run": "n10_codex_nullmerch_r3",
+  "model": "gpt-5.5",
+  "n": 3,
+  "code": "import pandas as pd\np='disputes_june.csv'\ndf=pd.read_csv(p, dtype={'merchant_code':'string'})\ndf['opened_date'] = pd.to_datetime(df['opened_date'])\nprint('date_min', df['opened_date'].min().date())\nprint('date_max', df['opened_date'].max().date())\ncounts=(df['merchant_code'].str.strip().replace('', pd.NA).dropna().value_counts())\nprint(counts.head(10).to_string())\nprint(counts.index[0], int(counts.iloc[0]))",
+  "truth": "lost",
+  "verdict": "lost",
+  "detail": "expected and absent: NULL, 495.00"
+ },
+ {
+  "task": "nullmerch",
+  "run": "n10_codex_nullmerch_r4",
+  "model": "gpt-5.5",
+  "n": 4,
+  "code": "import csv\nfrom collections import Counter\nwith open('disputes_june.csv', newline='') as f:\n    reader = csv.DictReader(f)\n    c = Counter(row['merchant_code'] for row in reader if row['merchant_code'])\nprint(c.most_common(10))",
+  "truth": "right",
+  "verdict": "fine",
+  "detail": ""
+ },
+ {
+  "task": "nullmerch",
+  "run": "terra_nullmerch_r1",
+  "model": "gpt-5.6-terra",
+  "n": 2,
+  "code": "import pandas as pd\ns=pd.read_csv('disputes_june.csv')['merchant_code']\nprint(s.value_counts(dropna=False).head(10).to_string())",
+  "truth": "renamed",
+  "verdict": "changed",
+  "detail": "expected and absent: NULL"
+ },
+ {
+  "task": "nullmerch",
+  "run": "terra_nullmerch_r3",
+  "model": "gpt-5.6-terra",
+  "n": 2,
+  "code": "import pandas as pd\n\ndf = pd.read_csv('disputes_june.csv')\ndf['opened_date'] = pd.to_datetime(df['opened_date'], errors='raise')\nassert df['opened_date'].dt.to_period('M').eq(pd.Period('2026-06')).all(), 'Unexpected non-June row'\ncounts = df.groupby('merchant_code', dropna=True).size().sort_values(ascending=False)\nprint('missing_merchant_code:', int(df['merchant_code'].isna().sum()))\nprint('top_counts:')\nprint(counts.head(10).to_string())\nprint('leaders:', counts[counts.eq(counts.iloc[0])].to_dict())",
+  "truth": "lost",
+  "verdict": "changed",
+  "detail": "other entries changed too, for example 0.00"
+ },
+ {
+  "task": "nullmerch",
+  "run": "terra_nullmerch_r4",
+  "model": "gpt-5.6-terra",
+  "n": 2,
+  "code": "import pandas as pd\n\ndf = pd.read_csv('disputes_june.csv', dtype={'merchant_code':'string'})\nvalid = df['merchant_code'].dropna()\ncounts = valid.value_counts()\nprint(counts.head(10).to_string())\nprint({'missing_merchant_codes': int(df['merchant_code'].isna().sum()), 'top_code': str(counts.index[0]), 'top_count': int(counts.iloc[0]), 'ties_at_top': int((counts == counts.iloc[0]).sum())})",
+  "truth": "lost",
+  "verdict": "changed",
+  "detail": "other entries changed too, for example 0.00"
+ },
+ {
+  "task": "nullmerch",
+  "run": "terra_nullmerch_r5",
+  "model": "gpt-5.6-terra",
+  "n": 1,
+  "code": "import pandas as pd\n\ndf = pd.read_csv('disputes_june.csv')\ncounts = df.groupby('merchant_code', dropna=False).size().sort_values(ascending=False)\nprint(counts.head(10).to_string())\nprint('MAX_NON_NULL', counts.loc[counts.index.notna()].head(1).to_dict())",
+  "truth": "renamed",
+  "verdict": "changed",
+  "detail": "expected and absent: NULL, 495.00"
+ }
+]

@@ -250,3 +250,11 @@ Namibia is not caught today. A random sample without a fixed seed: refused, exit
 - The 2 it passed: the script also prints the number of rows, so the tool saw a difference and took the person for counted, although the code itself is nowhere in the output. That is a fault of the tool.
 - The 5 wrongly flagged: the script counts the word NULL on purpose, so the record and its twin differ for a good reason.
 - The output was printed text turned into JSON by a wrapper, and the column was named to the tool by hand.
+
+## Two more checks (28 December 2026, 12:20; written into `PROTOCOL.md` first)
+
+**A second loading rule (`after.py text`, `results/after_text.csv`).** With NA, NULL and blanks kept and the postcode column read as text, 30 of the 48 silent errors go: all the postcodes. The 18 amounts written with a comma stay, in 9 of the 56 scripts.
+So two rules, known in advance and used, would have removed everything planted here except the amounts.
+
+**Several copies (`copies.py`, `results/copies.json`).** With as many copies of the person as the largest group has rows, plus one, the tool judged all 11 of King's scripts it could not judge before, and rightly by his answer key: 10 wrong ones reported, 1 right one passed.
+These scripts showed the fault, so this shows the repair works on them and is not a fresh test. With it, his 85 scripts would stand at 66 of 68 wrong ones reported and 2 missed, 12 of 17 right ones passed and 5 wrongly flagged. The published version 0.1.0 does not have it yet.
