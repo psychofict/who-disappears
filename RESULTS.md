@@ -226,3 +226,9 @@ Python, and each file was clean. The R environment used on 24 December was tempo
 | CheckList (Ribeiro and others, ACL 2020) | Tests a language model's behaviour, not a script's result. |
 
 The six rows from trapbench to Li were added on 28 December 2026, each page opened that day. No tool that plants such records with a known fate into a user's data and runs any program turned up in these searches, so the stop rule for existing work was not met.
+
+## Three script types that could mislead the twin (28 December 2026)
+
+Eight small pandas scripts, written for this trial, on one file of 60 invented people. A join to a full country table: the script that loses Namibia was reported (LOST) and the one that keeps it passed 13 of 13.
+A filter to four named countries, or a join to a table of only the countries in the file: "not judged" for Namibia, because the twin's country is dropped too. So a script that filters to a list containing NA and still loses
+Namibia is not caught today. A random sample without a fixed seed: refused, exit code 2. With a fixed seed: 13 of 13 passed.

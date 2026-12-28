@@ -121,3 +121,16 @@ Test: for each planted record whose kind of column exists, copy an existing row 
 ## Limits known before the run
 
 Traps chosen by me. Each planted alone, so combinations are not measured. A 150-row file, English prompts, one temperature. Local models with thinking off. Claude is used through its command-line tool with a plain system prompt, not as a coding agent that can run and inspect its own work, which might do better.
+
+## Added 28 December 2026, before any run of it: stillcounted on scripts from somebody else's study
+
+**Scripts.** A. J. King's public study (github.com/AlexanderJulianKing/silent-precondition-traps, MIT licence) keeps the transcripts of agents that were asked for the top billing region, where one region is coded NA, and for the
+top merchant, where one is coded NULL. From every transcript of these two tasks that shows its commands, all from OpenAI models, `outside.py` takes each Python heredoc that reads the CSV and counts by region or merchant: 86 scripts
+from 65 runs of five models. None is left out by hand. The tasks, the files, the scripts and the answer key are King's.
+
+**Truth.** From King's own file, without the tool: a script is `right` if it prints the code (NA or NULL) next to the true number of its rows, `renamed` if it prints that number only under another label such as nan, and `lost` otherwise.
+
+**Test.** stillcounted 0.1.0, unchanged. The rows with the code are first removed from the file, as if the analyst had never met one. The tool then adds one such record and its twin. The two columns are named to it as the family
+column, because it expects two letters in a country column. The scripts print instead of writing a file, so a wrapper turns the printed words and numbers into JSON. Each script runs in the pilot's sandbox.
+
+**Result.** How many `lost` and `renamed` scripts the tool reports as LOST or WRONG, how many `right` ones it reports as correct, and how many it cannot judge. Reported whichever way it falls.
