@@ -39,7 +39,7 @@ On 85 scripts it had not seen, taken from OpenAI agents' runs in [A. J. King's s
 
 Scripts written by models run only inside `sandbox.sh`. Do the same if you rerun them.
 
-A coding assistant (Claude Code) helped run the pilot and wrote most of the code. All the people are invented.
+All the people are invented.
 
 ## Licence
 
